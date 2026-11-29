@@ -1,0 +1,11 @@
+# Render Blueprint: free Docker web service for the zero-LLM backend.
+# HF Docker Spaces now require PRO; Render free is the $0 path (plan N7).
+services:
+  - type: web
+    name: recsys-backend
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    dockerContext: backend
+    dockerfilePath: backend/Dockerfile

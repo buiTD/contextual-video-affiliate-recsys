@@ -16,6 +16,6 @@ RUN uv sync --no-dev
 
 COPY app ./app
 
-# Hugging Face Spaces expects port 7860
+# Render injects PORT; fall back to 7860 for HF-style hosts.
 EXPOSE 7860
-CMD ["uv", "run", "uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "7860"]
+CMD ["sh", "-c", "uv run uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-7860}"]
