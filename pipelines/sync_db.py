@@ -15,7 +15,8 @@ from supabase import Client, create_client
 
 from pipelines.crawlers.product_loader import load_and_validate_products
 from pipelines.crawlers.script_loader import load_curated_scripts
-from pipelines.embedder import DIM, MEAN_VERSION
+from pipelines.embedder import DIM, MEAN_VERSION, active_embed_model
+from pipelines.net import configure_tls
 
 BATCH = 100
 
@@ -97,19 +98,41 @@ def build_script_rows(root: Path) -> list[dict]:
 def upsert_rows(client: Client, table: str, rows: list[dict]) -> int:
     """Upsert on the primary key in batches, so a re-run updates instead of duplicating."""
     for i in range(0, len(rows), BATCH):
-        client.table(table).upsert(rows[i : i + BATCH], on_conflict="id").execute()
+        client.table(table).upsert(
+            rows[i : i + BATCH], on_conflict="id", returning="minimal"
+        ).execute()
     return len(rows)
 
 
 def main(root: Path | None = None) -> None:
     if root is None:
         root = Path(__file__).resolve().parents[1]
+    configure_tls()
+    meta_path = root / "data" / "processed" / "embed_meta.json"
+    embed_model = "unknown"
+    if meta_path.exists():
+        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        embed_model = meta["model"]
+        configured = active_embed_model()
+        if configured != embed_model:
+            raise ValueError(
+                f"active embed model {configured!r} != embed_meta.json ({embed_model!r})"
+            )
     client = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SERVICE_ROLE_KEY"])
     products = build_product_rows(root)
     scripts = build_script_rows(root)
     upsert_rows(client, "products", products)
     upsert_rows(client, "scripts", scripts)
-    print("products", len(products), "scripts", len(scripts), "mean_version", MEAN_VERSION)
+    print(
+        "products",
+        len(products),
+        "scripts",
+        len(scripts),
+        "mean_version",
+        MEAN_VERSION,
+        "model",
+        embed_model,
+    )
 
 
 if __name__ == "__main__":

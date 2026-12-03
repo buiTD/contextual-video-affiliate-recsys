@@ -95,6 +95,7 @@ def test_main_writes_outputs(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) ->
     proc.mkdir(parents=True)
     products = [
         {"id": "p0", "name": "A", "category": "book", "price": 1, "description": "d"},
+        {"id": "pbad", "name": "", "category": "book", "price": 1, "description": "d"},
         {"id": "p1", "name": "B", "category": "tech", "price": 2, "description": "d"},
     ]
     enriched = [
@@ -122,6 +123,42 @@ def test_main_writes_outputs(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) ->
     assert np.load(proc / "product_emb_centered.npy").shape == (2, em.DIM)
     assert np.load(proc / "script_emb.npy").shape == (1, em.DIM)
     assert (proc / "item_mean_v1.npy").exists()
+    meta = json.loads((proc / "embed_meta.json").read_text(encoding="utf-8"))
+    assert meta == {"model": "gemini-embedding-001", "dim": em.DIM, "mean_version": em.MEAN_VERSION}
+
+
+def test_embed_empty_list_keeps_2d_shape() -> None:
+    out = em.embed_batch_l2([], "RETRIEVAL_QUERY")
+    assert out.shape == (0, em.DIM)
+
+
+def test_embed_retries_503_and_network_error(monkeypatch: pytest.MonkeyPatch) -> None:
+    class Err503(Exception):
+        code = 503
+
+    calls: list[int] = []
+
+    class Models:
+        def embed_content(self, model: str, contents: list[str], config: object) -> SimpleNamespace:
+            calls.append(1)
+            if len(calls) == 1:
+                raise Err503()
+            if len(calls) == 2:
+                raise em.httpx.ConnectError("blip")
+            return SimpleNamespace(
+                embeddings=[SimpleNamespace(values=[1.0] * em.DIM) for _ in contents]
+            )
+
+    class Client:
+        models = Models()
+
+    monkeypatch.setattr(em, "_client", lambda: Client())
+    slept: list[int] = []
+    monkeypatch.setattr(em.time, "sleep", lambda s: slept.append(s))
+    out = em.embed_batch_l2(["a"], "RETRIEVAL_DOCUMENT")
+    assert out.shape == (1, em.DIM)
+    assert slept == [1, 2]
+    assert len(calls) == 3
 
 
 def test_jina_fallback_task_mapping(monkeypatch: pytest.MonkeyPatch) -> None:

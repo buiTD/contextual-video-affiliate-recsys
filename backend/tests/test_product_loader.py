@@ -61,3 +61,14 @@ def test_non_array_top_level_raises(tmp_path: Path) -> None:
     path.write_text('{"not": "an array"}', encoding="utf-8")
     with pytest.raises(ValueError):
         load_and_validate_products(path)
+
+
+def test_drops_blank_fields_and_duplicate_ids(tmp_path: Path) -> None:
+    rows = [
+        {"id": "", "name": "No ID", "category": "book", "price": 10},
+        {"id": "1", "name": "   ", "category": "book", "price": 10},
+        {"id": "1", "name": "Book A", "category": "book", "price": 10},
+        {"id": "1", "name": "Book B", "category": "book", "price": 12},
+    ]
+    products = load_and_validate_products(_write(tmp_path, rows))
+    assert [(p.id, p.name) for p in products] == [("1", "Book A")]

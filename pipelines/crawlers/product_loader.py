@@ -19,8 +19,8 @@ Category = Literal["book", "tech", "cosmetics", "health", "perfume", "fashion"]
 class RawProduct(BaseModel):
     """A single raw catalog row before LLM enrichment."""
 
-    id: str
-    name: str
+    id: str = Field(min_length=1)
+    name: str = Field(min_length=1)
     category: Category
     price: float = Field(gt=0)
     description: str = ""
@@ -41,12 +41,13 @@ def load_and_validate_products(raw_path: Path) -> list[RawProduct]:
         raw_path: Path to a JSON array of raw product objects.
 
     Returns:
-        Valid products, NFC-normalized, unique by case-folded name.
+        Valid products, NFC-normalized, unique by id and case-folded name.
     """
     rows = json.loads(raw_path.read_text(encoding="utf-8"))
     if not isinstance(rows, list):
         raise ValueError("expected a JSON array of products")
-    seen: set[str] = set()
+    seen_ids: set[str] = set()
+    seen_names: set[str] = set()
     products: list[RawProduct] = []
     for row in rows:
         try:
@@ -54,8 +55,9 @@ def load_and_validate_products(raw_path: Path) -> list[RawProduct]:
         except ValidationError:
             continue
         key = product.name.casefold()
-        if key in seen:
+        if product.id in seen_ids or key in seen_names:
             continue
-        seen.add(key)
+        seen_ids.add(product.id)
+        seen_names.add(key)
         products.append(product)
     return products

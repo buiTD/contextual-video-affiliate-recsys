@@ -13,7 +13,9 @@ DIM = 768
 
 
 def _parse_vectors(rows: list[dict], key: str) -> np.ndarray:
-    return np.asarray([json.loads(r[key]) for r in rows], dtype=np.float64)
+    if not rows:
+        return np.empty((0, DIM), dtype=np.float32)
+    return np.asarray([json.loads(r[key]) for r in rows], dtype=np.float32)
 
 
 @dataclass
@@ -22,9 +24,9 @@ class CatalogIndex:
     names: list[str] = field(default_factory=list)
     categories: list[str] = field(default_factory=list)
     prices: list[float] = field(default_factory=list)
-    emb_raw: np.ndarray = field(default_factory=lambda: np.empty((0, DIM)))
-    emb_ctx: np.ndarray = field(default_factory=lambda: np.empty((0, DIM)))
-    emb_centered: np.ndarray = field(default_factory=lambda: np.empty((0, DIM)))
+    emb_raw: np.ndarray = field(default_factory=lambda: np.empty((0, DIM), dtype=np.float32))
+    emb_ctx: np.ndarray = field(default_factory=lambda: np.empty((0, DIM), dtype=np.float32))
+    emb_centered: np.ndarray = field(default_factory=lambda: np.empty((0, DIM), dtype=np.float32))
 
     def __len__(self) -> int:
         return len(self.ids)
@@ -42,11 +44,20 @@ class CatalogIndex:
         )
 
     @classmethod
-    def load(cls, client: Client) -> CatalogIndex:
-        rows = (
-            client.table("products")
-            .select("id,name,category,price,emb_raw,emb_ctx,emb_centered")
-            .execute()
-            .data
-        )
+    def load(cls, client: Client, page_size: int = 1000) -> CatalogIndex:
+        rows: list[dict] = []
+        offset = 0
+        while True:
+            batch = (
+                client.table("products")
+                .select("id,name,category,price,emb_raw,emb_ctx,emb_centered")
+                .order("id")
+                .range(offset, offset + page_size - 1)
+                .execute()
+                .data
+            )
+            rows.extend(batch)
+            if len(batch) < page_size:
+                break
+            offset += page_size
         return cls.from_rows(rows)

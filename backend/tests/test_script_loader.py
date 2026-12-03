@@ -69,3 +69,13 @@ def test_non_array_top_level_raises(tmp_path: Path) -> None:
     path.write_text('{"not": "array"}', encoding="utf-8")
     with pytest.raises(ValueError):
         load_curated_scripts(path)
+
+
+def test_blank_required_fields_raise(tmp_path: Path) -> None:
+    bad_hook = _script("a", "feed", "   ")
+    with pytest.raises(ValueError):
+        load_curated_scripts(_write(tmp_path, [bad_hook]))
+    bad_scene = _script("b", "feed")
+    bad_scene["scenes"] = ["  "]
+    with pytest.raises(ValueError):
+        load_curated_scripts(_write(tmp_path, [bad_scene]))

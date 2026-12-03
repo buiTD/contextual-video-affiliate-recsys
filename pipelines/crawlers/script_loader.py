@@ -9,7 +9,7 @@ from __future__ import annotations
 import json
 import unicodedata
 from pathlib import Path
-from typing import Literal
+from typing import Annotated, Literal
 
 from pydantic import BaseModel, Field, ValidationError, field_validator
 
@@ -21,13 +21,13 @@ Split = Literal["feed", "dev", "test"]
 class RawScript(BaseModel):
     """A structured short-video script before LLM enrichment."""
 
-    id: str
+    id: str = Field(min_length=1)
     split: Split
     category: Category
-    hook: str
-    scenes: list[str] = Field(min_length=1)
-    voiceover: str
-    visual_cue: str
+    hook: str = Field(min_length=1)
+    scenes: list[Annotated[str, Field(min_length=1)]] = Field(min_length=1)
+    voiceover: str = Field(min_length=1)
+    visual_cue: str = Field(min_length=1)
 
     @field_validator("id", "hook", "voiceover", "visual_cue", mode="before")
     @classmethod

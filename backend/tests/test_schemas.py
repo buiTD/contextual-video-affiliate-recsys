@@ -4,7 +4,8 @@ import pytest
 from pydantic import ValidationError
 
 from app.schemas.feed_schema import FeedResponse, ProductCard
-from app.schemas.sandbox_schema import SandboxRequest
+from app.schemas.sandbox_schema import SandboxRequest, SandboxResponse
+from app.schemas.telemetry_schema import TelemetryStats
 
 
 def test_product_card_rejects_nonpositive_price() -> None:
@@ -16,8 +17,19 @@ def test_sandbox_request_length_bounds() -> None:
     with pytest.raises(ValidationError):
         SandboxRequest(text="")
     with pytest.raises(ValidationError):
+        SandboxRequest(text="   \t\n  ")
+    with pytest.raises(ValidationError):
         SandboxRequest(text="x" * 2001)
     assert SandboxRequest(text="x" * 2000).text
+    assert SandboxRequest(text="  hello  ").text == "hello"
+
+
+def test_sandbox_response_and_telemetry_defaults() -> None:
+    resp = SandboxResponse(cache_state="degraded")
+    assert resp.cache_state == "degraded"
+    stats = TelemetryStats()
+    assert stats.latency.p95_ms == 0.0
+    assert stats.requests == 0
 
 
 def test_feed_response_roundtrip() -> None:

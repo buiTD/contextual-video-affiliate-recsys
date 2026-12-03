@@ -67,22 +67,26 @@ class FakeClient:
     """Captures upsert calls instead of talking to PostgREST."""
 
     def __init__(self) -> None:
-        self.calls: list[tuple[str, list[dict], str]] = []
+        self.calls: list[tuple[str, list[dict], str, str]] = []
         self._table = ""
         self._rows: list[dict] = []
         self._conflict = ""
+        self._returning = ""
 
     def table(self, name: str) -> FakeClient:
         self._table = name
         return self
 
-    def upsert(self, rows: list[dict], on_conflict: str) -> FakeClient:
+    def upsert(
+        self, rows: list[dict], on_conflict: str, returning: str = "representation"
+    ) -> FakeClient:
         self._rows = rows
         self._conflict = on_conflict
+        self._returning = returning
         return self
 
     def execute(self) -> None:
-        self.calls.append((self._table, self._rows, self._conflict))
+        self.calls.append((self._table, self._rows, self._conflict, self._returning))
 
 
 def test_product_rows_align_vectors_by_position(tmp_path: Path) -> None:
@@ -153,6 +157,7 @@ def test_upsert_batches_on_primary_key() -> None:
     assert [len(call[1]) for call in client.calls] == [100, 100, 50]
     assert {call[0] for call in client.calls} == {"products"}
     assert {call[2] for call in client.calls} == {"id"}
+    assert {call[3] for call in client.calls} == {"minimal"}
 
 
 def test_rerun_produces_identical_payload(tmp_path: Path) -> None:
@@ -161,3 +166,34 @@ def test_rerun_produces_identical_payload(tmp_path: Path) -> None:
     sync_db.upsert_rows(client, "products", sync_db.build_product_rows(root))
     sync_db.upsert_rows(client, "products", sync_db.build_product_rows(root))
     assert client.calls[0] == client.calls[1]
+
+
+def test_main_rejects_embed_meta_mismatch(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    root = _seed(tmp_path)
+    (root / "data" / "processed" / "embed_meta.json").write_text(
+        json.dumps({"model": "gemini-embedding-001", "dim": DIM, "mean_version": 1}),
+        encoding="utf-8",
+    )
+    monkeypatch.setenv("SUPABASE_URL", "https://example.supabase.co")
+    monkeypatch.setenv("SUPABASE_SERVICE_ROLE_KEY", "svc")
+    monkeypatch.setenv("JINA_API_KEY", "jina-key")
+    with pytest.raises(ValueError, match="embed_meta.json"):
+        sync_db.main(root)
+
+
+def test_main_accepts_matching_active_embed_model(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    root = _seed(tmp_path)
+    (root / "data" / "processed" / "embed_meta.json").write_text(
+        json.dumps({"model": "jina-embeddings-v3", "dim": DIM, "mean_version": 1}),
+        encoding="utf-8",
+    )
+    client = FakeClient()
+    monkeypatch.setenv("SUPABASE_URL", "https://example.supabase.co")
+    monkeypatch.setenv("SUPABASE_SERVICE_ROLE_KEY", "svc")
+    monkeypatch.setenv("EMBED_MODEL", "gemini-embedding-001")
+    monkeypatch.setenv("JINA_API_KEY", "jina-key")
+    monkeypatch.setattr(sync_db, "create_client", lambda url, key: client)
+    sync_db.main(root)
+    assert [table for table, *_ in client.calls] == ["products", "scripts"]

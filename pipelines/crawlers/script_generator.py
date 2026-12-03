@@ -296,13 +296,15 @@ COUNTS: dict[str, tuple[int, int, int]] = {
 
 def build_corpus() -> list[dict]:
     scripts: list[dict] = []
+    # Disjoint arc slices per split so dev/test never share a story arc with feed or each other.
+    arc_slices = {"feed": slice(0, 3), "dev": slice(3, 5), "test": slice(5, 6)}
     for category, arcs in ARCS.items():
         feed_n, dev_n, test_n = COUNTS[category]
-        combos = [(arc, angle) for arc in arcs for angle in ANGLES]
+        split_counts = (("feed", feed_n), ("dev", dev_n), ("test", test_n))
         idx = 0
-        for split, n in (("feed", feed_n), ("dev", dev_n), ("test", test_n)):
-            for _ in range(n):
-                arc, (prefix, suffix) = combos[idx]
+        for split, n in split_counts:
+            combos = [(arc, angle) for arc in arcs[arc_slices[split]] for angle in ANGLES]
+            for arc, (prefix, suffix) in combos[:n]:
                 hook, s1, s2, vo, visual = arc
                 scripts.append(
                     {
