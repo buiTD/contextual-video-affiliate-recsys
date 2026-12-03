@@ -19,15 +19,15 @@ import uuid
 from pathlib import Path
 
 import numpy as np
-import truststore
 from supabase import create_client
 
 from pipelines.crawlers.product_loader import load_and_validate_products
 from pipelines.crawlers.script_loader import load_curated_scripts
 from pipelines.embedder import DIM
+from pipelines.net import configure_tls
 from pipelines.sync_db import main as sync_main
 
-truststore.inject_into_ssl()  # corporate MITM CA lives in the OS store, not certifi
+configure_tls()
 
 ROOT = Path(__file__).resolve().parents[1]
 PASSED: list[str] = []
@@ -134,6 +134,20 @@ def main() -> int:
             .data
         ),
     )
+    denied(
+        "anon match_products denied",
+        lambda: (
+            anon.rpc(
+                "match_products",
+                {
+                    "query_emb": json.dumps(script_emb[0].astype(np.float32).tolist()),
+                    "match_count": 5,
+                },
+            )
+            .execute()
+            .data
+        ),
+    )
 
     print("== match_products bounds and parity ==")
     feed = [i for i, s in enumerate(scripts) if s.split == "feed"][:3]
@@ -146,6 +160,11 @@ def main() -> int:
         "huge match_count capped at 100",
         len(rpc({"query_emb": lit0, "match_count": 100000})) == 100,
     )
+    try:
+        neg = rpc({"query_emb": lit0, "match_count": -1})
+        check("negative match_count returns empty", neg == [], str(neg))
+    except Exception as exc:
+        check("negative match_count returns empty", False, str(exc)[:100])
     for i in feed:
         q = script_emb[i]
         lit = json.dumps(q.astype(np.float32).tolist())
@@ -176,87 +195,169 @@ def main() -> int:
     print("== impressions, feedback, guards ==")
     req, item = str(uuid.uuid4()), one["id"]
     script_id = next(r["id"] for r in db_scripts if r["split"] == "feed")
-    svc.table("impressions").insert(
-        {
-            "request_id": req,
-            "script_id": script_id,
-            "item_id": item,
-            "position": 1,
-            "propensity": 1.0,
-        }
-    ).execute()
 
     def item_counters() -> dict:
         row = svc.table("products").select("n_impr,n_click,n_dislike").eq("id", item).single()
         return row.execute().data
 
-    check("trigger bumps n_impr", item_counters()["n_impr"] == 1, str(item_counters()))
-    args = {"p_request_id": req, "p_item_id": item, "p_action": "click", "p_position": 1}
-    check("first feedback true", svc.rpc("record_feedback", args).execute().data is True)
-    check("replayed feedback false", svc.rpc("record_feedback", args).execute().data is False)
-    check("click not double-counted", item_counters()["n_click"] == 1, str(item_counters()))
-    svc.rpc("record_feedback", {**args, "p_action": "dislike"}).execute()
-    check("dislike counted", item_counters()["n_dislike"] == 1, str(item_counters()))
-    n_logs = len(svc.table("interaction_logs").select("id").eq("request_id", req).execute().data)
-    check("3 calls produce 2 log rows", n_logs == 2, str(n_logs))
-    raises(
-        "feedback without impression rejected",
-        lambda: svc.rpc(
-            "record_feedback",
-            {"p_request_id": str(uuid.uuid4()), "p_item_id": item, "p_action": "click"},
-        ).execute(),
-        "no impression",
-    )
-    raises(
-        "position 0 rejected",
-        lambda: (
+    item_before = item_counters()
+    probe: str | None = None
+    created_reqs: list[str] = []
+    created_impr_reqs: list[str] = []
+
+    try:
+        svc.table("impressions").insert(
+            {
+                "request_id": req,
+                "script_id": script_id,
+                "item_id": item,
+                "position": 1,
+                "propensity": 1.0,
+            }
+        ).execute()
+        created_impr_reqs.append(req)
+        created_reqs.append(req)
+
+        check(
+            "trigger bumps n_impr",
+            item_counters()["n_impr"] == item_before["n_impr"] + 1,
+            str(item_counters()),
+        )
+        args = {"p_request_id": req, "p_item_id": item, "p_action": "click"}
+        check("first feedback true", svc.rpc("record_feedback", args).execute().data is True)
+        check("replayed feedback false", svc.rpc("record_feedback", args).execute().data is False)
+        check(
+            "click not double-counted",
+            item_counters()["n_click"] == item_before["n_click"] + 1,
+            str(item_counters()),
+        )
+        svc.rpc("record_feedback", {**args, "p_action": "dislike"}).execute()
+        check(
+            "dislike counted",
+            item_counters()["n_dislike"] == item_before["n_dislike"] + 1,
+            str(item_counters()),
+        )
+        logs = (
             svc.table("interaction_logs")
-            .insert({"request_id": req, "item_id": item, "action": "like", "position": 0})
+            .select("id,position,script_id")
+            .eq("request_id", req)
             .execute()
-        ),
-        "23514",
-    )
-    before = counters()
+            .data
+        )
+        check("3 calls produce 2 log rows", len(logs) == 2, str(len(logs)))
+        check(
+            "feedback copies position and script_id from impression",
+            all(r["position"] == 1 and r["script_id"] == script_id for r in logs),
+            str(logs),
+        )
+        raises(
+            "feedback without impression rejected",
+            lambda: svc.rpc(
+                "record_feedback",
+                {"p_request_id": str(uuid.uuid4()), "p_item_id": item, "p_action": "click"},
+            ).execute(),
+            "no impression",
+        )
+        raises(
+            "position 0 rejected",
+            lambda: (
+                svc.table("interaction_logs")
+                .insert({"request_id": req, "item_id": item, "action": "like", "position": 0})
+                .execute()
+            ),
+            "23514",
+        )
+        print("== RLS own-row policy (probe user) ==")
+        email = f"n6-probe-{uuid.uuid4().hex[:8]}@example.com"
+        pw = uuid.uuid4().hex + "Aa1!"
+        created = svc.auth.admin.create_user(
+            {"email": email, "password": pw, "email_confirm": True}
+        )
+        probe = created.user.id
+        session = anon.auth.sign_in_with_password({"email": email, "password": pw})
+        user_client = create_client(url, os.environ["SUPABASE_ANON_KEY"])
+        user_client.postgrest.auth(session.session.access_token)
+        seen = user_client.table("interaction_logs").select("id").execute().data
+        check("probe cannot see NULL-owner logs", seen == [], str(seen))
+        own_req = str(uuid.uuid4())
+        svc.table("interaction_logs").insert(
+            {"request_id": own_req, "user_id": probe, "item_id": item, "action": "like"}
+        ).execute()
+        created_reqs.append(own_req)
+        svc.table("user_profiles").insert({"user_id": probe, "mean_version": 1}).execute()
+        own = user_client.table("interaction_logs").select("user_id").execute().data
+        check("probe sees only its own log", own == [{"user_id": probe}], str(own))
+        prof = user_client.table("user_profiles").select("user_id").execute().data
+        check("probe sees only its own profile", prof == [{"user_id": probe}], str(prof))
+        own_imp = str(uuid.uuid4())
+        svc.table("impressions").insert(
+            {
+                "request_id": own_imp,
+                "script_id": script_id,
+                "item_id": item,
+                "position": 1,
+                "propensity": 1.0,
+                "user_id": probe,
+            }
+        ).execute()
+        created_reqs.append(own_imp)
+        created_impr_reqs.append(own_imp)
+        raises(
+            "feedback owner mismatch rejected",
+            lambda: svc.rpc(
+                "record_feedback",
+                {
+                    "p_request_id": own_imp,
+                    "p_item_id": item,
+                    "p_action": "click",
+                    "p_user_id": str(uuid.uuid4()),
+                },
+            ).execute(),
+            "owner mismatch",
+        )
 
-    print("== RLS own-row policy (probe user) ==")
-    email = f"n6-probe-{uuid.uuid4().hex[:8]}@example.com"
-    pw = uuid.uuid4().hex + "Aa1!"
-    created = svc.auth.admin.create_user({"email": email, "password": pw, "email_confirm": True})
-    probe = created.user.id
-    session = anon.auth.sign_in_with_password({"email": email, "password": pw})
-    user_client = create_client(url, os.environ["SUPABASE_ANON_KEY"])
-    user_client.postgrest.auth(session.session.access_token)
-    seen = user_client.table("interaction_logs").select("id").execute().data
-    check("probe cannot see NULL-owner logs", seen == [], str(seen))
-    own_req = str(uuid.uuid4())
-    svc.table("interaction_logs").insert(
-        {"request_id": own_req, "user_id": probe, "item_id": item, "action": "like"}
-    ).execute()
-    svc.table("user_profiles").insert({"user_id": probe, "mean_version": 1}).execute()
-    own = user_client.table("interaction_logs").select("user_id").execute().data
-    check("probe sees only its own log", own == [{"user_id": probe}], str(own))
-    prof = user_client.table("user_profiles").select("user_id").execute().data
-    check("probe sees only its own profile", prof == [{"user_id": probe}], str(prof))
+        before = counters()
+        print("== sync idempotency ==")
+        sync_main(ROOT)
+        check("no duplicate products", len(json.loads(snapshot())) == len(ids))
+        check("catalog content unchanged", snapshot() == snap)
+        check("counters survive re-sync", counters() == before, f"{before} -> {counters()}")
+        n_scripts = svc.table("scripts").select("id", count="exact").execute().count
+        check("no duplicate scripts", n_scripts == len(scripts), str(n_scripts))
+    finally:
+        print("== cleanup ==")
+        if created_reqs:
+            svc.table("interaction_logs").delete().in_("request_id", created_reqs).execute()
+        if created_impr_reqs:
+            svc.table("impressions").delete().in_("request_id", created_impr_reqs).execute()
+            svc.table("products").update(item_before).eq("id", item).execute()
+        if probe is not None:
+            svc.auth.admin.delete_user(probe)
 
-    print("== sync idempotency ==")
-    sync_main(ROOT)
-    check("no duplicate products", len(json.loads(snapshot())) == len(ids))
-    check("catalog content unchanged", snapshot() == snap)
-    check("counters survive re-sync", counters() == before, f"{before} -> {counters()}")
-    n_scripts = svc.table("scripts").select("id", count="exact").execute().count
-    check("no duplicate scripts", n_scripts == len(scripts), str(n_scripts))
-
-    print("== cleanup ==")
-    svc.table("interaction_logs").delete().in_("request_id", [req, own_req]).execute()
-    svc.table("impressions").delete().eq("request_id", req).execute()
-    svc.table("products").update({"n_impr": 0, "n_click": 0, "n_dislike": 0}).eq(
-        "id", item
-    ).execute()
-    svc.auth.admin.delete_user(probe)
-    check("counters reset", counters() == (0, 0, 0), str(counters()))
-    check("logs empty", svc.table("interaction_logs").select("id").execute().data == [])
-    check("impressions empty", svc.table("impressions").select("id").execute().data == [])
-    check("profile cascaded", svc.table("user_profiles").select("user_id").execute().data == [])
+    check("counters restored", item_counters() == item_before, str(item_counters()))
+    if created_reqs:
+        remaining_logs = (
+            svc.table("interaction_logs")
+            .select("id")
+            .in_("request_id", created_reqs)
+            .execute()
+            .data
+        )
+        check("scratch logs cleaned", remaining_logs == [])
+    if created_impr_reqs:
+        remaining_impr = (
+            svc.table("impressions")
+            .select("id")
+            .in_("request_id", created_impr_reqs)
+            .execute()
+            .data
+        )
+        check("scratch impressions cleaned", remaining_impr == [])
+    if probe is not None:
+        remaining_prof = (
+            svc.table("user_profiles").select("user_id").eq("user_id", probe).execute().data
+        )
+        check("profile cascaded", remaining_prof == [])
     check("catalog intact", snapshot() == snap)
 
     print(f"\n{len(PASSED)} PASS / {len(FAILED)} FAIL")
