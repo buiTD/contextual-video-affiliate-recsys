@@ -157,3 +157,98 @@ def test_network_error_retries(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) 
     assert len(out) == 1
     assert slept == [1]
     assert fake.models.calls == 2
+
+
+def test_hallucinated_id_raises_without_infinite_recursion(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    fake = FakeClient([_results(["bogus"])])
+    monkeypatch.setattr(ie, "_client", lambda: fake)
+    with pytest.raises(ValueError, match="no requested ids"):
+        ie.extract_product_contexts(_items(2), tmp_path / "ck.jsonl")
+    assert fake.models.calls == 1
+
+
+def test_truncated_checkpoint_is_repaired_before_append(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    cp = tmp_path / "ck.jsonl"
+    good = {"id": "p0", "target_personas": [], "usage_scenarios": [], "solved_problems": []}
+    cp.write_text(json.dumps(good) + '\n{"id": "trunc', encoding="utf-8")
+    fake = FakeClient([_results(["p1"])])
+    monkeypatch.setattr(ie, "_client", lambda: fake)
+    out = ie.extract_product_contexts(_items(2), cp)
+    assert [r["id"] for r in out] == ["p0", "p1"]
+    reloaded, needs_rewrite = ie._load_done(cp)
+    assert sorted(reloaded) == ["p0", "p1"]
+    assert needs_rewrite is False
+
+
+def test_programming_error_does_not_retry(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    fake = FakeClient([KeyError("missing_key"), _results(["p0"])])
+    monkeypatch.setattr(ie, "_client", lambda: fake)
+    slept: list[int] = []
+    monkeypatch.setattr(ie.time, "sleep", lambda s: slept.append(s))
+    with pytest.raises(KeyError):
+        ie.extract_product_contexts(_items(1), tmp_path / "ck.jsonl")
+    assert slept == []
+    assert fake.models.calls == 1
+
+
+def test_extract_script_intents_validates_schema(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    payload = {
+        "results": [
+            {
+                "id": "s0",
+                "dominant_mood": "focused",
+                "latent_needs": ["quiet workspace"],
+                "recommended_categories": [{"category": "tech", "weight": 0.9}],
+                "bridge_copy": "Goi y tai nghe chong on.",
+            }
+        ]
+    }
+    fake = FakeClient([payload])
+    monkeypatch.setattr(ie, "_client", lambda: fake)
+    out = ie.extract_script_intents([{"id": "s0", "hook": "H"}], tmp_path / "s_ck.jsonl")
+    assert len(out) == 1
+    assert out[0]["recommended_categories"] == [{"category": "tech", "weight": 0.9}]
+
+
+def test_http_payload_uses_strict_schema(monkeypatch: pytest.MonkeyPatch) -> None:
+    captured: dict = {}
+
+    class Resp:
+        def raise_for_status(self) -> None:
+            return None
+
+        def json(self) -> dict:
+            content = (
+                '{"results":[{"id":"s0","dominant_mood":"focused","latent_needs":[],'
+                '"recommended_categories":[],"bridge_copy":"x"}]}'
+            )
+            return {"choices": [{"message": {"content": content}}]}
+
+    def fake_post(url: str, **kwargs: object) -> Resp:
+        captured.update(kwargs["json"])
+        return Resp()
+
+    monkeypatch.setattr(ie.httpx, "post", fake_post)
+    monkeypatch.setenv("LLM_BASE_URL", "https://example.test/v1")
+    monkeypatch.setenv("LLM_API_KEY", "k")
+    ie._call_http("prompt", ie.ScriptBatch)
+    fmt = captured["response_format"]["json_schema"]
+    assert fmt["strict"] is True
+
+    def objects(node: object):
+        if isinstance(node, dict):
+            if node.get("type") == "object":
+                yield node
+            for value in node.values():
+                yield from objects(value)
+        elif isinstance(node, list):
+            for value in node:
+                yield from objects(value)
+
+    assert all(o.get("additionalProperties") is False for o in objects(fmt["schema"]))
