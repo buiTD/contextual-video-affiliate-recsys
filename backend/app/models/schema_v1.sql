@@ -118,11 +118,17 @@ create table if not exists public.request_telemetry (
   user_id uuid,
   stage_ms jsonb not null default '{}'::jsonb,
   cold_start boolean not null default false,
-  cache_state text check (cache_state in ('hit_exact', 'hit_semantic', 'miss')),
+  cache_state text check (cache_state in ('hit_exact', 'hit_semantic', 'miss', 'degraded')),
   thinking_tokens integer not null default 0,
   shadow_cost_usd numeric(10, 6) not null default 0,
   created_at timestamptz not null default now()
 );
+
+-- The table may already exist in live projects, so re-apply the expanded constraint.
+alter table public.request_telemetry
+  drop constraint if exists request_telemetry_cache_state_check,
+  add constraint request_telemetry_cache_state_check
+    check (cache_state in ('hit_exact', 'hit_semantic', 'miss', 'degraded'));
 
 -- RLS: catalog is public-read, a user reads only their own rows, and all writes
 -- go through the backend with service_role (BYPASSRLS). Cache and telemetry have

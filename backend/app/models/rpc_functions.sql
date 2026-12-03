@@ -22,38 +22,57 @@ as $$
   where (filter_category is null or p.category = filter_category)
     and (exclude_category is null or p.category <> exclude_category)
   order by p.emb_ctx <=> query_emb
-  limit least(coalesce(match_count, 30), 100);
+  limit greatest(least(coalesce(match_count, 30), 100), 0);
 $$;
 
+revoke execute on function public.match_products(extensions.vector(768), integer, text, text)
+  from public, anon, authenticated;
+grant execute on function public.match_products(extensions.vector(768), integer, text, text)
+  to service_role;
+
 -- Returns false when this (request, item, action) was already logged, so counters
--- never double-count. Raises when no matching impression exists: a click on an item
--- that was never shown would push CTR above 1 and poison position/OPE statistics.
--- The revoke below is what blocks anon; INVOKER keeps RLS as a second wall in case
--- that EXECUTE grant ever leaks (Supabase grants it to anon by default on new functions).
+-- never double-count. Raises when no matching impression exists or the impression
+-- belongs to a different user, and copies script_id/position from the impression so
+-- position-CTR and OPE logs cannot be forged.
+-- The revoke below blocks anon; INVOKER keeps RLS as a second wall in case that
+-- EXECUTE grant ever leaks (Supabase grants it to anon by default on new functions).
+drop function if exists public.record_feedback(uuid, text, text, uuid, text, smallint);
+
 create or replace function public.record_feedback(
   p_request_id uuid,
   p_item_id text,
   p_action text,
-  p_user_id uuid default null,
-  p_script_id text default null,
-  p_position smallint default null
+  p_user_id uuid default null
 )
 returns boolean
 language plpgsql
 set search_path = public
 as $$
 declare
+  v_imp record;
   inserted integer;
 begin
-  if not exists (
-    select 1 from public.impressions
-    where request_id = p_request_id and item_id = p_item_id
-  ) then
+  select user_id, script_id, position into v_imp
+  from public.impressions
+  where request_id = p_request_id and item_id = p_item_id;
+
+  if not found then
     raise exception 'no impression for request % and item %', p_request_id, p_item_id;
   end if;
 
+  if v_imp.user_id is not null and v_imp.user_id is distinct from p_user_id then
+    raise exception 'impression owner mismatch for request % and item %', p_request_id, p_item_id;
+  end if;
+
   insert into public.interaction_logs (request_id, user_id, script_id, item_id, action, position)
-  values (p_request_id, p_user_id, p_script_id, p_item_id, p_action, p_position)
+  values (
+    p_request_id,
+    coalesce(v_imp.user_id, p_user_id),
+    v_imp.script_id,
+    p_item_id,
+    p_action,
+    v_imp.position
+  )
   on conflict (request_id, item_id, action) do nothing;
 
   get diagnostics inserted = row_count;
@@ -72,7 +91,7 @@ begin
 end;
 $$;
 
-revoke execute on function public.record_feedback(uuid, text, text, uuid, text, smallint)
+revoke execute on function public.record_feedback(uuid, text, text, uuid)
   from public, anon, authenticated;
-grant execute on function public.record_feedback(uuid, text, text, uuid, text, smallint)
+grant execute on function public.record_feedback(uuid, text, text, uuid)
   to service_role;
