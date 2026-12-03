@@ -11,8 +11,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Ping backend health
-        run: curl -fsS --max-time 60 "${{ secrets.BACKEND_HEALTH_URL }}" || true
-      - name: Ping Supabase REST
+        env:
+          BACKEND_HEALTH_URL: ${{ secrets.BACKEND_HEALTH_URL }}
         run: |
-          curl -fsS --max-time 30 "${{ secrets.SUPABASE_URL }}/rest/v1/" \
-            -H "apikey: ${{ secrets.SUPABASE_ANON_KEY }}" || true
+          test -n "$BACKEND_HEALTH_URL"
+          curl -fsS --max-time 60 "$BACKEND_HEALTH_URL"
+      - name: Ping Supabase REST
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          test -n "$SUPABASE_URL"
+          test -n "$SUPABASE_ANON_KEY"
+          curl -fsS --max-time 30 "$SUPABASE_URL/rest/v1/" \
+            -H "apikey: $SUPABASE_ANON_KEY"
