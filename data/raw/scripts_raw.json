@@ -159,36 +159,36 @@
     "id": "book-13",
     "split": "test",
     "category": "book",
-    "hook": "Quà tặng: Sách kỹ năng cho người mới đi làm.",
-    "scenes": [
-      "Nhân vật bối rối trước email đầu tiên.",
-      "Đọc xong, tự tin trả lời."
-    ],
-    "voiceover": "Kỹ năng không tự nhiên mà có. Gói lại là thành món quà tinh tế.",
-    "visual_cue": "Sách kỹ năng và laptop."
-  },
-  {
-    "id": "book-14",
-    "split": "test",
-    "category": "book",
-    "hook": "Tiết kiệm: Sách kỹ năng cho người mới đi làm.",
-    "scenes": [
-      "Nhân vật bối rối trước email đầu tiên.",
-      "Đọc xong, tự tin trả lời."
-    ],
-    "voiceover": "Kỹ năng không tự nhiên mà có. Chọn bản vừa túi tiền, vẫn đủ chất.",
-    "visual_cue": "Sách kỹ năng và laptop."
-  },
-  {
-    "id": "book-15",
-    "split": "test",
-    "category": "book",
     "hook": "Người mới: Mỗi tối hai mươi phút, một cuốn mỗi tháng.",
     "scenes": [
       "Đồng hồ chỉ 22h, đèn bàn bật.",
       "Chồng sách dày dần theo tuần."
     ],
     "voiceover": "Thói quen nhỏ, kết quả lớn. Bắt đầu từ cái nhỏ nhất.",
+    "visual_cue": "Đèn bàn và chồng sách."
+  },
+  {
+    "id": "book-14",
+    "split": "test",
+    "category": "book",
+    "hook": "Quà tặng: Mỗi tối hai mươi phút, một cuốn mỗi tháng.",
+    "scenes": [
+      "Đồng hồ chỉ 22h, đèn bàn bật.",
+      "Chồng sách dày dần theo tuần."
+    ],
+    "voiceover": "Thói quen nhỏ, kết quả lớn. Gói lại là thành món quà tinh tế.",
+    "visual_cue": "Đèn bàn và chồng sách."
+  },
+  {
+    "id": "book-15",
+    "split": "test",
+    "category": "book",
+    "hook": "Tiết kiệm: Mỗi tối hai mươi phút, một cuốn mỗi tháng.",
+    "scenes": [
+      "Đồng hồ chỉ 22h, đèn bàn bật.",
+      "Chồng sách dày dần theo tuần."
+    ],
+    "voiceover": "Thói quen nhỏ, kết quả lớn. Chọn bản vừa túi tiền, vẫn đủ chất.",
     "visual_cue": "Đèn bàn và chồng sách."
   },
   {
@@ -351,36 +351,36 @@
     "id": "tech-13",
     "split": "test",
     "category": "tech",
-    "hook": "Quà tặng: Webcam rõ nét cho họp online.",
-    "scenes": [
-      "Hình mờ khiến bạn thiếu chuyên nghiệp.",
-      "Webcam mới, hình sắc nét."
-    ],
-    "voiceover": "Ấn tượng đầu tiên qua camera. Gói lại là thành món quà tinh tế.",
-    "visual_cue": "Webcam và khung hình họp rõ."
-  },
-  {
-    "id": "tech-14",
-    "split": "test",
-    "category": "tech",
-    "hook": "Tiết kiệm: Webcam rõ nét cho họp online.",
-    "scenes": [
-      "Hình mờ khiến bạn thiếu chuyên nghiệp.",
-      "Webcam mới, hình sắc nét."
-    ],
-    "voiceover": "Ấn tượng đầu tiên qua camera. Chọn bản vừa túi tiền, vẫn đủ chất.",
-    "visual_cue": "Webcam và khung hình họp rõ."
-  },
-  {
-    "id": "tech-15",
-    "split": "test",
-    "category": "tech",
     "hook": "Người mới: Đèn màn hình chống mỏi mắt đêm khuya.",
     "scenes": [
       "Mắt mỏi dưới ánh đèn trắng.",
       "Đèn màn hình dịu, mắt dễ chịu."
     ],
     "voiceover": "Làm đêm không phải trả giá bằng mắt. Bắt đầu từ cái nhỏ nhất.",
+    "visual_cue": "Đèn screenbar và màn hình đêm."
+  },
+  {
+    "id": "tech-14",
+    "split": "test",
+    "category": "tech",
+    "hook": "Quà tặng: Đèn màn hình chống mỏi mắt đêm khuya.",
+    "scenes": [
+      "Mắt mỏi dưới ánh đèn trắng.",
+      "Đèn màn hình dịu, mắt dễ chịu."
+    ],
+    "voiceover": "Làm đêm không phải trả giá bằng mắt. Gói lại là thành món quà tinh tế.",
+    "visual_cue": "Đèn screenbar và màn hình đêm."
+  },
+  {
+    "id": "tech-15",
+    "split": "test",
+    "category": "tech",
+    "hook": "Tiết kiệm: Đèn màn hình chống mỏi mắt đêm khuya.",
+    "scenes": [
+      "Mắt mỏi dưới ánh đèn trắng.",
+      "Đèn màn hình dịu, mắt dễ chịu."
+    ],
+    "voiceover": "Làm đêm không phải trả giá bằng mắt. Chọn bản vừa túi tiền, vẫn đủ chất.",
     "visual_cue": "Đèn screenbar và màn hình đêm."
   },
   {
@@ -483,18 +483,6 @@
     "id": "cosmetics-08",
     "split": "dev",
     "category": "cosmetics",
-    "hook": "Tiết kiệm: Son lì màu trầm cho da ngăm.",
-    "scenes": [
-      "Thử son sáng màu, lệch tông.",
-      "Màu trầm tôn da ngăm."
-    ],
-    "voiceover": "Đúng màu quan trọng hơn màu hot. Chọn bản vừa túi tiền, vẫn đủ chất.",
-    "visual_cue": "Thỏi son lì và swatch trên tay."
-  },
-  {
-    "id": "cosmetics-09",
-    "split": "dev",
-    "category": "cosmetics",
     "hook": "Người mới: Toner cấp ẩm cho da khô bong tróc.",
     "scenes": [
       "Da khô căng sau rửa mặt.",
@@ -504,7 +492,7 @@
     "visual_cue": "Chai toner và bông cotton."
   },
   {
-    "id": "cosmetics-10",
+    "id": "cosmetics-09",
     "split": "dev",
     "category": "cosmetics",
     "hook": "Quà tặng: Toner cấp ẩm cho da khô bong tróc.",
@@ -516,7 +504,7 @@
     "visual_cue": "Chai toner và bông cotton."
   },
   {
-    "id": "cosmetics-11",
+    "id": "cosmetics-10",
     "split": "dev",
     "category": "cosmetics",
     "hook": "Tiết kiệm: Toner cấp ẩm cho da khô bong tróc.",
@@ -528,8 +516,8 @@
     "visual_cue": "Chai toner và bông cotton."
   },
   {
-    "id": "cosmetics-12",
-    "split": "test",
+    "id": "cosmetics-11",
+    "split": "dev",
     "category": "cosmetics",
     "hook": "Người mới: Kem dưỡng ẩm ban đêm phục hồi da.",
     "scenes": [
@@ -540,28 +528,40 @@
     "visual_cue": "Hũ kem đêm và ánh đèn ngủ."
   },
   {
+    "id": "cosmetics-12",
+    "split": "test",
+    "category": "cosmetics",
+    "hook": "Người mới: Sữa rửa mặt dịu nhẹ cho da nhạy cảm.",
+    "scenes": [
+      "Rửa mặt xong da rát đỏ.",
+      "Sữa rửa mặt dịu, da sạch không rát."
+    ],
+    "voiceover": "Sạch nhưng không bào mòn da. Bắt đầu từ cái nhỏ nhất.",
+    "visual_cue": "Tuýp sữa rửa mặt và bọt mịn."
+  },
+  {
     "id": "cosmetics-13",
     "split": "test",
     "category": "cosmetics",
-    "hook": "Quà tặng: Kem dưỡng ẩm ban đêm phục hồi da.",
+    "hook": "Quà tặng: Sữa rửa mặt dịu nhẹ cho da nhạy cảm.",
     "scenes": [
-      "Da mệt mỏi cuối ngày.",
-      "Thoa kem đêm, sáng da căng."
+      "Rửa mặt xong da rát đỏ.",
+      "Sữa rửa mặt dịu, da sạch không rát."
     ],
-    "voiceover": "Da phục hồi khi bạn ngủ. Gói lại là thành món quà tinh tế.",
-    "visual_cue": "Hũ kem đêm và ánh đèn ngủ."
+    "voiceover": "Sạch nhưng không bào mòn da. Gói lại là thành món quà tinh tế.",
+    "visual_cue": "Tuýp sữa rửa mặt và bọt mịn."
   },
   {
     "id": "cosmetics-14",
     "split": "test",
     "category": "cosmetics",
-    "hook": "Tiết kiệm: Kem dưỡng ẩm ban đêm phục hồi da.",
+    "hook": "Tiết kiệm: Sữa rửa mặt dịu nhẹ cho da nhạy cảm.",
     "scenes": [
-      "Da mệt mỏi cuối ngày.",
-      "Thoa kem đêm, sáng da căng."
+      "Rửa mặt xong da rát đỏ.",
+      "Sữa rửa mặt dịu, da sạch không rát."
     ],
-    "voiceover": "Da phục hồi khi bạn ngủ. Chọn bản vừa túi tiền, vẫn đủ chất.",
-    "visual_cue": "Hũ kem đêm và ánh đèn ngủ."
+    "voiceover": "Sạch nhưng không bào mòn da. Chọn bản vừa túi tiền, vẫn đủ chất.",
+    "visual_cue": "Tuýp sữa rửa mặt và bọt mịn."
   },
   {
     "id": "health-00",
@@ -663,18 +663,6 @@
     "id": "health-08",
     "split": "dev",
     "category": "health",
-    "hook": "Tiết kiệm: Gối công thái học cho giấc ngủ sâu.",
-    "scenes": [
-      "Trằn trọc vì gối quá cao.",
-      "Gối mới đỡ cổ, ngủ liền mạch."
-    ],
-    "voiceover": "Ngủ ngon bắt đầu từ cổ. Chọn bản vừa túi tiền, vẫn đủ chất.",
-    "visual_cue": "Gối công thái học và giường tối."
-  },
-  {
-    "id": "health-09",
-    "split": "dev",
-    "category": "health",
     "hook": "Người mới: Vitamin tổng hợp cho người ăn thất thường.",
     "scenes": [
       "Bữa ăn vội, thiếu chất.",
@@ -684,7 +672,7 @@
     "visual_cue": "Lọ vitamin và bữa ăn cân bằng."
   },
   {
-    "id": "health-10",
+    "id": "health-09",
     "split": "dev",
     "category": "health",
     "hook": "Quà tặng: Vitamin tổng hợp cho người ăn thất thường.",
@@ -696,7 +684,7 @@
     "visual_cue": "Lọ vitamin và bữa ăn cân bằng."
   },
   {
-    "id": "health-11",
+    "id": "health-10",
     "split": "dev",
     "category": "health",
     "hook": "Tiết kiệm: Vitamin tổng hợp cho người ăn thất thường.",
@@ -708,8 +696,8 @@
     "visual_cue": "Lọ vitamin và bữa ăn cân bằng."
   },
   {
-    "id": "health-12",
-    "split": "test",
+    "id": "health-11",
+    "split": "dev",
     "category": "health",
     "hook": "Người mới: Thảm yoga tại nhà cho người mới.",
     "scenes": [
@@ -720,28 +708,40 @@
     "visual_cue": "Thảm yoga và tư thế cây cầu."
   },
   {
+    "id": "health-12",
+    "split": "test",
+    "category": "health",
+    "hook": "Người mới: Máy khuếch tán tinh dầu thư giãn cuối ngày.",
+    "scenes": [
+      "Căng thẳng sau giờ làm.",
+      "Hương tinh dầu lan tỏa, thở sâu."
+    ],
+    "voiceover": "Thư giãn cũng là một kỹ năng. Bắt đầu từ cái nhỏ nhất.",
+    "visual_cue": "Máy khuếch tán và hơi sương."
+  },
+  {
     "id": "health-13",
     "split": "test",
     "category": "health",
-    "hook": "Quà tặng: Thảm yoga tại nhà cho người mới.",
+    "hook": "Quà tặng: Máy khuếch tán tinh dầu thư giãn cuối ngày.",
     "scenes": [
-      "Tập sàn cứng, đau đầu gối.",
-      "Thảm êm, tư thế vững."
+      "Căng thẳng sau giờ làm.",
+      "Hương tinh dầu lan tỏa, thở sâu."
     ],
-    "voiceover": "Bắt đầu nhẹ, đều mới thắng. Gói lại là thành món quà tinh tế.",
-    "visual_cue": "Thảm yoga và tư thế cây cầu."
+    "voiceover": "Thư giãn cũng là một kỹ năng. Gói lại là thành món quà tinh tế.",
+    "visual_cue": "Máy khuếch tán và hơi sương."
   },
   {
     "id": "health-14",
     "split": "test",
     "category": "health",
-    "hook": "Tiết kiệm: Thảm yoga tại nhà cho người mới.",
+    "hook": "Tiết kiệm: Máy khuếch tán tinh dầu thư giãn cuối ngày.",
     "scenes": [
-      "Tập sàn cứng, đau đầu gối.",
-      "Thảm êm, tư thế vững."
+      "Căng thẳng sau giờ làm.",
+      "Hương tinh dầu lan tỏa, thở sâu."
     ],
-    "voiceover": "Bắt đầu nhẹ, đều mới thắng. Chọn bản vừa túi tiền, vẫn đủ chất.",
-    "visual_cue": "Thảm yoga và tư thế cây cầu."
+    "voiceover": "Thư giãn cũng là một kỹ năng. Chọn bản vừa túi tiền, vẫn đủ chất.",
+    "visual_cue": "Máy khuếch tán và hơi sương."
   },
   {
     "id": "perfume-00",
@@ -843,18 +843,6 @@
     "id": "perfume-08",
     "split": "dev",
     "category": "perfume",
-    "hook": "Tiết kiệm: Nước hoa hoa cỏ nhẹ cho công sở.",
-    "scenes": [
-      "Hương nồng gây khó chịu phòng kín.",
-      "Hương hoa cỏ thoảng, dễ chịu."
-    ],
-    "voiceover": "Đi làm nên thơm vừa đủ. Chọn bản vừa túi tiền, vẫn đủ chất.",
-    "visual_cue": "Chai hoa cỏ và bàn làm việc."
-  },
-  {
-    "id": "perfume-09",
-    "split": "dev",
-    "category": "perfume",
     "hook": "Người mới: Mùi hương vanilla ngọt cho mùa đông.",
     "scenes": [
       "Gió lạnh, người co ro.",
@@ -864,7 +852,7 @@
     "visual_cue": "Chai vanilla và khăn len."
   },
   {
-    "id": "perfume-10",
+    "id": "perfume-09",
     "split": "dev",
     "category": "perfume",
     "hook": "Quà tặng: Mùi hương vanilla ngọt cho mùa đông.",
@@ -876,7 +864,7 @@
     "visual_cue": "Chai vanilla và khăn len."
   },
   {
-    "id": "perfume-11",
+    "id": "perfume-10",
     "split": "dev",
     "category": "perfume",
     "hook": "Tiết kiệm: Mùi hương vanilla ngọt cho mùa đông.",
@@ -888,8 +876,8 @@
     "visual_cue": "Chai vanilla và khăn len."
   },
   {
-    "id": "perfume-12",
-    "split": "test",
+    "id": "perfume-11",
+    "split": "dev",
     "category": "perfume",
     "hook": "Người mới: Nước hoa unisex cho cặp đôi.",
     "scenes": [
@@ -900,16 +888,28 @@
     "visual_cue": "Hai chai giống nhau và áo khoác."
   },
   {
+    "id": "perfume-12",
+    "split": "test",
+    "category": "perfume",
+    "hook": "Người mới: Nước hoa chính hãng cho người mới chơi.",
+    "scenes": [
+      "Sợ mua phải hàng fake.",
+      "Mua chính hãng, mã kiểm tra được."
+    ],
+    "voiceover": "Thơm phải thật, đừng thơm giả. Bắt đầu từ cái nhỏ nhất.",
+    "visual_cue": "Chai nước hoa và tem chính hãng."
+  },
+  {
     "id": "perfume-13",
     "split": "test",
     "category": "perfume",
-    "hook": "Quà tặng: Nước hoa unisex cho cặp đôi.",
+    "hook": "Quà tặng: Nước hoa chính hãng cho người mới chơi.",
     "scenes": [
-      "Hai người cùng một mùi hương.",
-      "Áo khoác thoảng hương chung."
+      "Sợ mua phải hàng fake.",
+      "Mua chính hãng, mã kiểm tra được."
     ],
-    "voiceover": "Mùi hương chung là kỷ niệm. Gói lại là thành món quà tinh tế.",
-    "visual_cue": "Hai chai giống nhau và áo khoác."
+    "voiceover": "Thơm phải thật, đừng thơm giả. Gói lại là thành món quà tinh tế.",
+    "visual_cue": "Chai nước hoa và tem chính hãng."
   },
   {
     "id": "fashion-00",
@@ -1011,18 +1011,6 @@
     "id": "fashion-08",
     "split": "dev",
     "category": "fashion",
-    "hook": "Tiết kiệm: Áo khoác gió nhẹ cho mùa mưa.",
-    "scenes": [
-      "Mưa bất chợt, áo ướt.",
-      "Áo khoác gió trượt nước."
-    ],
-    "voiceover": "Nhẹ mà chắn được mưa. Chọn bản vừa túi tiền, vẫn đủ chất.",
-    "visual_cue": "Áo khoác gió và giọt nước trượt."
-  },
-  {
-    "id": "fashion-09",
-    "split": "dev",
-    "category": "fashion",
     "hook": "Người mới: Váy hoa nhí cho buổi dạo phố.",
     "scenes": [
       "Phối đồ rối, không ra chất.",
@@ -1032,7 +1020,7 @@
     "visual_cue": "Váy hoa nhí và sandals."
   },
   {
-    "id": "fashion-10",
+    "id": "fashion-09",
     "split": "dev",
     "category": "fashion",
     "hook": "Quà tặng: Váy hoa nhí cho buổi dạo phố.",
@@ -1044,7 +1032,7 @@
     "visual_cue": "Váy hoa nhí và sandals."
   },
   {
-    "id": "fashion-11",
+    "id": "fashion-10",
     "split": "dev",
     "category": "fashion",
     "hook": "Tiết kiệm: Váy hoa nhí cho buổi dạo phố.",
@@ -1056,8 +1044,8 @@
     "visual_cue": "Váy hoa nhí và sandals."
   },
   {
-    "id": "fashion-12",
-    "split": "test",
+    "id": "fashion-11",
+    "split": "dev",
     "category": "fashion",
     "hook": "Người mới: Túi tote canvas đựng cả thế giới.",
     "scenes": [
@@ -1068,15 +1056,27 @@
     "visual_cue": "Túi tote canvas và laptop."
   },
   {
+    "id": "fashion-12",
+    "split": "test",
+    "category": "fashion",
+    "hook": "Người mới: Giày sneakers trắng dễ phối đồ.",
+    "scenes": [
+      "Giày màu khó phối.",
+      "Sneakers trắng cân mọi outfit."
+    ],
+    "voiceover": "Trắng là màu dễ tính nhất. Bắt đầu từ cái nhỏ nhất.",
+    "visual_cue": "Sneakers trắng và nhiều outfit."
+  },
+  {
     "id": "fashion-13",
     "split": "test",
     "category": "fashion",
-    "hook": "Quà tặng: Túi tote canvas đựng cả thế giới.",
+    "hook": "Quà tặng: Giày sneakers trắng dễ phối đồ.",
     "scenes": [
-      "Túi nhỏ không đựng nổi laptop.",
-      "Tote canvas đựng laptop và sổ."
+      "Giày màu khó phối.",
+      "Sneakers trắng cân mọi outfit."
     ],
-    "voiceover": "Đựng được nhiều, vẫn gọn. Gói lại là thành món quà tinh tế.",
-    "visual_cue": "Túi tote canvas và laptop."
+    "voiceover": "Trắng là màu dễ tính nhất. Gói lại là thành món quà tinh tế.",
+    "visual_cue": "Sneakers trắng và nhiều outfit."
   }
 ]
