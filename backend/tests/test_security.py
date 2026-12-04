@@ -49,9 +49,9 @@ def _token(pem: bytes, kid: str = "test-kid", **overrides) -> str:
 @pytest.fixture(autouse=True)
 def _isolated(monkeypatch: pytest.MonkeyPatch):
     monkeypatch.setattr(settings, "supabase_url", "https://test.supabase.co")
-    security._cache.update({"keys": {}, "at": 0.0, "rot_at": 0.0})
+    security._cache.update({"keys": {}, "at": 0.0, "rot_at": float("-inf")})
     yield
-    security._cache.update({"keys": {}, "at": 0.0, "rot_at": 0.0})
+    security._cache.update({"keys": {}, "at": 0.0, "rot_at": float("-inf")})
 
 
 @pytest.fixture
@@ -114,6 +114,21 @@ def test_unknown_kid_refetch_once_then_cooldown(
     assert len(calls) == 2
     with pytest.raises(security.AuthError, match="unknown kid"):
         security.verify_token(token)
+    assert len(calls) == 2
+
+
+def test_unknown_kid_refetches_on_fresh_boot(keys: bytes, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(security.time, "monotonic", lambda: 5.0)
+    calls: list[int] = []
+    inner = security._fetch_keys
+
+    def counting() -> dict:
+        calls.append(1)
+        return inner()
+
+    monkeypatch.setattr(security, "_fetch_keys", counting)
+    with pytest.raises(security.AuthError, match="unknown kid"):
+        security.verify_token(_token(keys, kid="ghost"))
     assert len(calls) == 2
 
 

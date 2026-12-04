@@ -18,7 +18,7 @@ _JWKS_TTL = 300.0
 _ROTATION_COOLDOWN = 30.0
 _SSL_CTX = truststore.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
 _bearer = HTTPBearer(auto_error=False)
-_cache: dict = {"keys": {}, "at": 0.0, "rot_at": 0.0}
+_cache: dict = {"keys": {}, "at": 0.0, "rot_at": float("-inf")}
 
 
 class AuthError(Exception):
