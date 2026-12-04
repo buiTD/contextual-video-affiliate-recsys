@@ -1,0 +1,19 @@
+meta {
+  name: auth-user
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{supabaseUrl}}/auth/v1/user
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+headers {
+  apikey: {{anonKey}}
+}

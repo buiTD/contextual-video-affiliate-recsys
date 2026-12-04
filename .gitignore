@@ -22,6 +22,7 @@ frontend/out/
 .env
 .env.*
 !.env.example
+bruno_collection/environments/local.bru
 
 # Large data & models — host on Hugging Face Datasets, not git
 data/processed/*
