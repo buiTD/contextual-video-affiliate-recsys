@@ -23,5 +23,5 @@ jobs:
         run: |
           test -n "$SUPABASE_URL"
           test -n "$SUPABASE_ANON_KEY"
-          curl -fsS --max-time 30 "$SUPABASE_URL/rest/v1/" \
+          curl -fsS --max-time 30 "$SUPABASE_URL/rest/v1/products?select=id&limit=1" \
             -H "apikey: $SUPABASE_ANON_KEY"
