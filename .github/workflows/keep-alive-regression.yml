@@ -1,6 +1,6 @@
 name: Keep-alive & Regression
 
-# Public repo: scheduled workflows are free. Pings keep HF Spaces / Supabase awake.
+# Public repo: scheduled workflows are free. Pings keep Render / Supabase awake.
 on:
   schedule:
     - cron: "*/10 * * * *"
@@ -15,8 +15,15 @@ jobs:
           BACKEND_HEALTH_URL: ${{ secrets.BACKEND_HEALTH_URL }}
         run: |
           test -n "$BACKEND_HEALTH_URL"
-          curl -fsS --max-time 60 "$BACKEND_HEALTH_URL"
+          for i in 1 2 3 4 5 6; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 60 "$BACKEND_HEALTH_URL" || true)
+            echo "attempt $i: HTTP $code"
+            if [ "$code" = 200 ]; then exit 0; fi
+            sleep 15
+          done
+          exit 1
       - name: Ping Supabase REST
+        if: always()
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
