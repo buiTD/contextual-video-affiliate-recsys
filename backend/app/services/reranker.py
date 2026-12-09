@@ -51,3 +51,39 @@ def compute_hybrid_scores(
     if pers is not None and n_u > 0:
         score = score + alpha(n_u) * W_PERS * min_max_local(pers)
     return score
+
+
+def mmr_diversify(
+    scores: np.ndarray,
+    centered: np.ndarray,
+    k: int = 5,
+    lam: float = 0.7,  # untuned default; Pareto frontier at N34
+    epsilon: float = 0.1,  # v1 explore rate for the last slot
+    rng: np.random.Generator | None = None,
+) -> tuple[list[int], list[float]]:
+    """Greedy MMR over R (plan 4.4); last slot epsilon-greedy. Returns (order, pi_0 per slot)."""
+    if scores.size == 0:
+        return [], []
+    rng = rng or np.random.default_rng()
+    rel = min_max_local(scores)
+    pair = centered @ centered.T
+    lo = pair.min()
+    sim = (pair - lo) / (pair.max() - lo + 1e-9)
+    order: list[int] = []
+    props: list[float] = []
+    for slot in range(k):
+        rem = np.asarray([i for i in range(scores.size) if i not in order])
+        if rem.size == 0:
+            break
+        redundancy = sim[np.ix_(rem, order)].max(axis=1) if order else np.zeros(rem.size)
+        mmr = lam * rel[rem] - (1 - lam) * redundancy
+        best = int(rem[int(np.argmax(mmr))])
+        last = slot == k - 1
+        explore = last and epsilon > 0 and rng.random() < epsilon
+        chosen = int(rng.choice(rem)) if explore else best
+        if last and epsilon > 0:
+            props.append((1 - epsilon) * float(chosen == best) + epsilon / rem.size)
+        else:
+            props.append(1.0)
+        order.append(chosen)
+    return order, props

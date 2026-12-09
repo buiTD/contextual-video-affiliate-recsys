@@ -12,6 +12,7 @@ from app.services.reranker import (
     beta_smooth,
     compute_hybrid_scores,
     min_max_local,
+    mmr_diversify,
 )
 
 
@@ -112,3 +113,63 @@ def test_empty_candidates_return_empty() -> None:
         n_impr=np.empty(0),
     )
     assert got.shape == (0,)
+
+
+def test_mmr_pure_relevance_when_vectors_identical() -> None:
+    centered = np.tile(np.array([1.0, 0.0]), (3, 1))
+    order, props = mmr_diversify(np.array([0.9, 0.5, 0.7]), centered, k=3, epsilon=0.0)
+    assert order == [0, 2, 1]
+    assert props == [1.0, 1.0, 1.0]
+
+
+def test_mmr_diversity_beats_twin_at_low_lambda() -> None:
+    centered = np.array([[1.0, 0.0], [1.0, 0.0], [0.0, 1.0]])
+    order, _ = mmr_diversify(np.array([0.9, 0.89, 0.88]), centered, k=2, lam=0.5, epsilon=0.0)
+    assert order == [0, 2]
+
+
+def test_mmr_truncates_to_catalog_size() -> None:
+    centered = np.eye(2)
+    order, props = mmr_diversify(np.array([0.9, 0.5]), centered, k=5, epsilon=0.0)
+    assert len(order) == 2
+    assert len(props) == 2
+
+
+def test_mmr_empty_candidates() -> None:
+    order, props = mmr_diversify(np.empty(0), np.empty((0, 2)), k=5)
+    assert order == []
+    assert props == []
+
+
+def test_mmr_ties_keep_catalog_order() -> None:
+    centered = np.tile(np.array([1.0, 0.0]), (3, 1))
+    order, _ = mmr_diversify(np.ones(3), centered, k=3, epsilon=0.0)
+    assert order == [0, 1, 2]
+
+
+def test_mmr_explore_slot_propensity_uniform() -> None:
+    centered = np.eye(3)
+    _, props = mmr_diversify(
+        np.array([0.9, 0.5, 0.7]), centered, k=1, epsilon=1.0, rng=np.random.default_rng(0)
+    )
+    assert props == [pytest.approx(1 / 3)]
+
+
+def test_mmr_explore_last_slot_two_remaining() -> None:
+    centered = np.eye(3)
+    order, props = mmr_diversify(
+        np.array([0.9, 0.5, 0.7]), centered, k=2, epsilon=1.0, rng=np.random.default_rng(1)
+    )
+    assert props[0] == 1.0
+    assert props[1] == pytest.approx(0.5)
+    assert len(set(order)) == 2
+
+
+def test_mmr_last_slot_propensity_formula() -> None:
+    centered = np.eye(3)
+    eps = 0.1
+    _, props = mmr_diversify(
+        np.array([0.9, 0.5, 0.7]), centered, k=2, epsilon=eps, rng=np.random.default_rng(7)
+    )
+    assert props[0] == 1.0
+    assert props[1] == pytest.approx(1 - eps + eps / 2) or props[1] == pytest.approx(eps / 2)
