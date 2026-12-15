@@ -95,3 +95,56 @@ revoke execute on function public.record_feedback(uuid, text, text, uuid)
   from public, anon, authenticated;
 grant execute on function public.record_feedback(uuid, text, text, uuid)
   to service_role;
+
+-- Atomic profile write: locks the row FOR UPDATE and rejects stale reads, so two
+-- concurrent feedbacks cannot lose an EMA update. Caller retries on 'profile conflict'.
+create or replace function public.update_profile_atomic(
+  p_user_id uuid,
+  p_pos extensions.vector(768),
+  p_neg extensions.vector(768),
+  p_n_events integer,
+  p_mean_version integer,
+  p_expected_updated_at timestamptz default null
+) returns void
+language plpgsql
+security invoker
+as $$
+declare
+  v_mv integer;
+  v_at timestamptz;
+begin
+  if p_expected_updated_at is null then
+    insert into public.user_profiles (user_id, pos_vec, neg_vec, n_events, mean_version)
+    values (p_user_id, p_pos, p_neg, p_n_events, p_mean_version)
+    on conflict (user_id) do nothing;
+    if not found then
+      raise exception 'profile conflict for user %', p_user_id;
+    end if;
+    return;
+  end if;
+
+  select mean_version, updated_at into v_mv, v_at
+  from public.user_profiles
+  where user_id = p_user_id
+  for update;
+
+  if not found then
+    raise exception 'profile conflict for user %', p_user_id;
+  end if;
+  if v_mv <> p_mean_version then
+    raise exception 'mean version mismatch for user %', p_user_id;
+  end if;
+  if v_at <> p_expected_updated_at then
+    raise exception 'profile conflict for user %', p_user_id;
+  end if;
+
+  update public.user_profiles
+  set pos_vec = p_pos, neg_vec = p_neg, n_events = p_n_events, updated_at = now()
+  where user_id = p_user_id;
+end;
+$$;
+
+revoke execute on function public.update_profile_atomic(uuid, extensions.vector, extensions.vector, integer, integer, timestamptz)
+  from public, anon, authenticated;
+grant execute on function public.update_profile_atomic(uuid, extensions.vector, extensions.vector, integer, integer, timestamptz)
+  to service_role;
