@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import time
 import uuid
 from typing import Annotated
 
@@ -42,7 +43,9 @@ def feed(
         raise HTTPException(status_code=404, detail="unknown script")
     script = res.data
     query = np.asarray(json.loads(script["emb_query"]), dtype=np.float32)
+    t0 = time.perf_counter()
     cand = soft_candidates(catalog, query, script["category"])
+    request.state.stages["retrieval_ms"] = round((time.perf_counter() - t0) * 1000, 3)
     weights = {w["category"]: w["weight"] for w in script["recommended_categories"] or []}
     affinity = np.asarray([weights.get(catalog.categories[i], 0.0) for i in cand])
     counters = {
@@ -54,6 +57,7 @@ def feed(
         .data
     }
     uid = claims["sub"]
+    request.state.user_id = uid
     prow = (
         svc.table("user_profiles")
         .select("pos_vec,neg_vec,n_events")
@@ -68,6 +72,7 @@ def feed(
         pers = personalization(
             _vec(prow.data["pos_vec"]), _vec(prow.data["neg_vec"]), catalog.emb_centered[cand]
         )
+    t0 = time.perf_counter()
     scores = compute_hybrid_scores(
         catalog.emb_ctx[cand] @ query,
         pers,
@@ -76,8 +81,12 @@ def feed(
         np.asarray([counters[catalog.ids[i]]["n_dislike"] for i in cand]),
         np.asarray([counters[catalog.ids[i]]["n_impr"] for i in cand]),
     )
+    request.state.stages["score_ms"] = round((time.perf_counter() - t0) * 1000, 3)
+    t0 = time.perf_counter()
     order, props = mmr_diversify(scores, catalog.emb_centered[cand])
+    request.state.stages["mmr_ms"] = round((time.perf_counter() - t0) * 1000, 3)
     request_id = str(uuid.uuid4())
+    t0 = time.perf_counter()
     svc.table("impressions").insert(
         [
             {
@@ -91,6 +100,7 @@ def feed(
             for slot, j in enumerate(order)
         ]
     ).execute()
+    request.state.stages["log_ms"] = round((time.perf_counter() - t0) * 1000, 3)
     items = [
         ProductCard(
             id=catalog.ids[cand[j]],

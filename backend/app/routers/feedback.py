@@ -21,6 +21,7 @@ def feedback(
 ) -> dict:
     svc = service_client()
     uid = claims["sub"]
+    request.state.user_id = uid
     try:
         logged = (
             svc.rpc(
