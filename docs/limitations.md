@@ -27,6 +27,11 @@
     có ý nghĩa ở 50k (v3). pgvector lưu float32 nên parity SQL ↔ NumPy lệch ~5e-7, không bit-exact.
 11. **40 golden scripts (24 dev / 16 test) chưa enrich latent-intent** → cột latent trong DB là
     NULL. Mọi ablation raw-vs-enriched trên golden phải chạy arm raw cho tới khi enrich xong.
+12. **Profile EMA có thể thiếu một event dưới contention hiếm:** `/feedback` log event qua RPC
+    trước rồi mới cập nhật profile; nếu `apply_event` vượt retry (5 conflict đồng thời) hoặc DB
+    lỗi, event vẫn nằm trong `interaction_logs` nhưng EMA thiếu tới khi replay (N35) dựng lại
+    profile. API trả 503 kèm detail "event logged but profile update failed; replay repairs"
+    để ops biết; replay là đường sửa chính thức, không retry feedback (sẽ nhận logged=false).
 
 ## Scope cuts (nếu tràn giờ)
 - Temporal video engine có thể hạ xuống 5 video demo.
