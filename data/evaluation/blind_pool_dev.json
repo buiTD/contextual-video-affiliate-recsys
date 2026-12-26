@@ -1,0 +1,3135 @@
+{
+  "split": "dev",
+  "rubric": "docs/labeling_rubric.md",
+  "instructions": "Thay null bằng 0 (không liên quan), 1 (liên quan một phần), hoặc 2 (đúng nhu cầu/ngữ cảnh).",
+  "scripts": [
+    {
+      "script_id": "book-09",
+      "category": "book",
+      "hook": "Người mới: Quà tặng cho người thích đọc.",
+      "scenes": [
+        "Gói quà mở ra cuốn sách bìa cứng.",
+        "Người nhận mỉm cười ôm sách."
+      ],
+      "voiceover": "Tặng sách là tặng một thế giới. Bắt đầu từ cái nhỏ nhất.",
+      "candidates": [
+        {
+          "product_id": "1929145667",
+          "name": "Acoustic & Digital Piano Buyer Fall 2017: Supplement to The Piano Book",
+          "category": "book",
+          "price": 8.48,
+          "description": "About the Author Larry Fine is the author of The Piano Book: Buying & Owning a New or Used Piano , for 30 years the standard consumer reference in the piano business. A Registered Piano Technician, Fine has been involved in the piano industry for more than 40 years. He lives in San Diego, California.",
+          "rel": 0
+        },
+        {
+          "product_id": "B00DYUL7OQ",
+          "name": "Gift Mate 21089-4 4-Piece Drawstring Gift Bags, Large, Diamond Green",
+          "category": "health",
+          "price": 8.55,
+          "description": "Gift Mate is an innovative gift wrap solution, that requires no tape-no ribbon and no scissors. Made from 2-ply specialist plastic film, these drawstring gift bags are stronger than paper gift bags with brighter colors, do not permanently wrinkle and are certified food safe. Holographic green finish with a diamond design. The pleated bottom allows the bag to stand up on its own for easy loading. Simply pull the inserted ribbon drawstrings tight and tie in a bow for the perfect presentation. Bonu",
+          "rel": 0
+        },
+        {
+          "product_id": "B07FRC49R4",
+          "name": "Estee Lauder Youth-Dew Rich Luxuries 2 Pcs Gift set (Perfume & Body satinee)",
+          "category": "perfume",
+          "price": 65.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "1505581125",
+          "name": "Goodnight Riley and the Moon, It's Almost Bedtime: Personalized Children’s Books, Personalized Gifts, and Bedtime Stories (A Magnificent Me! estorytime.com Series)",
+          "category": "book",
+          "price": 14.95,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "0435088432",
+          "name": "Sounds from the Heart: Learning to Listen to Girls",
+          "category": "book",
+          "price": 6.42,
+          "description": "About the Author MAUREEN BARBIERI has taught middle school in New Hampshire, Ohio, and South Carolina. Since coming to New York, she has been a staff developer in District 2 and a divisional head at Marymount, an all girls' independent school. In addition to frequent consulting, she now teaches literacy courses in the Department of Teaching and Learning at New York University's Steinhardt School of Education, where she co-directs the summer writing institute. Her book, Sounds from the Heart: Lea",
+          "rel": 1
+        },
+        {
+          "product_id": "B097K5HRRM",
+          "name": "FantasyDay All-in-one Holiday Make up Gift Set | Makeup Kit for Women Full Kit Essential Starter Bundle Include Eyeshadow Palette Lipstick Blush Foundation Concealer Face Powder Mascara Lipgloss Brush",
+          "category": "cosmetics",
+          "price": 27.99,
+          "description": "FantasyDay Pro Makeup Gift Set will surprise you with countless combinations of colours and high quality products, from eyeshadow, highlighters, nail polish, professional brushes and even manicure tools! Whether beginner or already a makeup expert, this vanity case is an excellent choice for home use, salons or for making sure you look impeccable during your travels and vacations! Features: Individual container for each color. Suitable for a variety of skin tones; Convenient to use, more easily",
+          "rel": 0
+        },
+        {
+          "product_id": "B0B9BJFTKX",
+          "name": "DXYXYO Mini Reading Glasses for Women Men 2 Pack Compact Small Pocket Metal Readers with Portable Case",
+          "category": "health",
+          "price": 11.99,
+          "description": "Product Dimension Lens width : 40 mm Bridge width : 16 mm Arm length: 131 mm Lens height: 13 mm Diopter available:+1.0/+1.5/+2.0/+2.5/+3.0/+3.5 Frame material: Metal Content:2 pair of reading glasses with case",
+          "rel": 1
+        },
+        {
+          "product_id": "B07S9H1G9W",
+          "name": "Hallmark Large Paper Gift Bag for Mothers Day, Birthdays, Weddings, Bridal Showers (Pink)",
+          "category": "health",
+          "price": 5.46,
+          "description": "Featuring a simple hot pink design, large gift bag is a fun way to wrap presents for your wife, husband, girlfriend, boyfriend, or a friend or family member. Crowd-pleasing design makes this large gift bag appropriate for a number of celebrations, from Valentine's Day to weddings, anniversaries, birthdays, and more, and the roomy bag is perfect for wrapping a variety of common gift items. The Hallmark brand is widely recognized as the very best for greeting cards, gift wrap, and more. For more t",
+          "rel": 0
+        },
+        {
+          "product_id": "1916260101",
+          "name": "Shane, Sheba and Sky: From Abandoned to Loved, How Three Rescue Dogs Transformed One Man's Life",
+          "category": "book",
+          "price": 5.51,
+          "description": "",
+          "rel": 2
+        },
+        {
+          "product_id": "0805005277",
+          "name": "Never Sniff a Gift Fish",
+          "category": "book",
+          "price": 26.0,
+          "description": "",
+          "rel": 2
+        },
+        {
+          "product_id": "158355128X",
+          "name": "Oregon Birds: A Folding Pocket Guide to Familiar Species (Wildlife and Nature Identification)",
+          "category": "book",
+          "price": 7.95,
+          "description": "From the Back Cover Oregon Birds, An Introduction to Familiar Species, is a must-have, reference guide for beginners and experts alike. Whether you're on a nature hike or in your own backyard, you'll want to take along a copy of this indispensable guide. The Pocket Naturalist(tm) series is an introduction to common plants and animals and natural phenomena. Each pocket-sized, folding guide highlights up to 150 species and most feature a map highlighting prominent sanctuaries and outstanding natur",
+          "rel": 1
+        },
+        {
+          "product_id": "B09MBKKT8M",
+          "name": "CAROLINA HERRERA GOOD GIRL 3 PCS MINI SET: GOOD GIRL 0.24 OZ EAU DE PARFUM + GOOD GIRL SUPREME 0.24 OZ EAU DE PARFUM + GOOD GIRL LEGERE 0.24 OZ EAU DE PARFUM (INDIVIDUALLY BOXED)",
+          "category": "perfume",
+          "price": 89.95,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "0780274164",
+          "name": "A Monster Sandwich (The Story Box - Level 1 - Set B - for Emergent Readers) [Paperback]",
+          "category": "book",
+          "price": 11.2,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B00WX2CO6G",
+          "name": "Andaz Press Photo Personalized Thank You Favor Gift Tags, Heart, Modern Style, 30-Pack - Custom Made Any Image",
+          "category": "health",
+          "price": 15.99,
+          "description": "",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "book-10",
+      "category": "book",
+      "hook": "Quà tặng: Quà tặng cho người thích đọc.",
+      "scenes": [
+        "Gói quà mở ra cuốn sách bìa cứng.",
+        "Người nhận mỉm cười ôm sách."
+      ],
+      "voiceover": "Tặng sách là tặng một thế giới. Gói lại là thành món quà tinh tế.",
+      "candidates": [
+        {
+          "product_id": "B07FRC49R4",
+          "name": "Estee Lauder Youth-Dew Rich Luxuries 2 Pcs Gift set (Perfume & Body satinee)",
+          "category": "perfume",
+          "price": 65.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07RJM1TD3",
+          "name": "Sansam 50pcs Grey Drawstrings Velvet Bags for Jewelry, Gift, Wedding Favors, Candy Bags, Party Favors,4.0x4.8''",
+          "category": "health",
+          "price": 15.15,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0039YD7FY",
+          "name": "Fun Express - Pastel Pink Paper Bags for Party - Party Supplies - Bags - Paper Treat Bags - Party - 12 Pieces",
+          "category": "health",
+          "price": 3.77,
+          "description": "Pastel Pink Gift Bags. These 10\" paper bags are perfect for a variety of uses. Create goody bags in colors that coordinate with your event. Use these pastel pink gift bags to create favors for a Valentine's Day party or a wedding reception.",
+          "rel": 0
+        },
+        {
+          "product_id": "0805005277",
+          "name": "Never Sniff a Gift Fish",
+          "category": "book",
+          "price": 26.0,
+          "description": "",
+          "rel": 2
+        },
+        {
+          "product_id": "B09MBKKT8M",
+          "name": "CAROLINA HERRERA GOOD GIRL 3 PCS MINI SET: GOOD GIRL 0.24 OZ EAU DE PARFUM + GOOD GIRL SUPREME 0.24 OZ EAU DE PARFUM + GOOD GIRL LEGERE 0.24 OZ EAU DE PARFUM (INDIVIDUALLY BOXED)",
+          "category": "perfume",
+          "price": 89.95,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0B9BJFTKX",
+          "name": "DXYXYO Mini Reading Glasses for Women Men 2 Pack Compact Small Pocket Metal Readers with Portable Case",
+          "category": "health",
+          "price": 11.99,
+          "description": "Product Dimension Lens width : 40 mm Bridge width : 16 mm Arm length: 131 mm Lens height: 13 mm Diopter available:+1.0/+1.5/+2.0/+2.5/+3.0/+3.5 Frame material: Metal Content:2 pair of reading glasses with case",
+          "rel": 1
+        },
+        {
+          "product_id": "B00WX2CO6G",
+          "name": "Andaz Press Photo Personalized Thank You Favor Gift Tags, Heart, Modern Style, 30-Pack - Custom Made Any Image",
+          "category": "health",
+          "price": 15.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B00DYUL7OQ",
+          "name": "Gift Mate 21089-4 4-Piece Drawstring Gift Bags, Large, Diamond Green",
+          "category": "health",
+          "price": 8.55,
+          "description": "Gift Mate is an innovative gift wrap solution, that requires no tape-no ribbon and no scissors. Made from 2-ply specialist plastic film, these drawstring gift bags are stronger than paper gift bags with brighter colors, do not permanently wrinkle and are certified food safe. Holographic green finish with a diamond design. The pleated bottom allows the bag to stand up on its own for easy loading. Simply pull the inserted ribbon drawstrings tight and tie in a bow for the perfect presentation. Bonu",
+          "rel": 0
+        },
+        {
+          "product_id": "B07S9H1G9W",
+          "name": "Hallmark Large Paper Gift Bag for Mothers Day, Birthdays, Weddings, Bridal Showers (Pink)",
+          "category": "health",
+          "price": 5.46,
+          "description": "Featuring a simple hot pink design, large gift bag is a fun way to wrap presents for your wife, husband, girlfriend, boyfriend, or a friend or family member. Crowd-pleasing design makes this large gift bag appropriate for a number of celebrations, from Valentine's Day to weddings, anniversaries, birthdays, and more, and the roomy bag is perfect for wrapping a variety of common gift items. The Hallmark brand is widely recognized as the very best for greeting cards, gift wrap, and more. For more t",
+          "rel": 0
+        },
+        {
+          "product_id": "B07YL4L81W",
+          "name": "TIFFANY & LOVE by Tiffany, EAU DE PARFUM SPRAY 1.7 OZ",
+          "category": "perfume",
+          "price": 87.14,
+          "description": "Tiffany & Love Eau de Parfum for Her is a woody floral fragrance, modern as well as feminine. Both pay tribute to modern love and share a common key element: the glaucous sequoia . This vibrant woody aroma unifies the two fragrances, in homage to the various ways in which love unites two people.",
+          "rel": 0
+        },
+        {
+          "product_id": "0780274164",
+          "name": "A Monster Sandwich (The Story Box - Level 1 - Set B - for Emergent Readers) [Paperback]",
+          "category": "book",
+          "price": 11.2,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "8477110190",
+          "name": "PQL 3 - Lola (Spanish Edition)",
+          "category": "book",
+          "price": 4.62,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B095JLTN3X",
+          "name": "BLEOUK A Court of Thorns and Roses Inspired Keychain Velaris Gift ACOMAF Night Court Gift",
+          "category": "fashion",
+          "price": 13.89,
+          "description": "We pay great attentions to the shopping experiences from the customers.Your satisfaction will be a great motivation for us.If you have any problem with the product,pleas contact us at first time.We will do our best to solve any problems and provide you with the best customer services IEAL GIFT CHOICE: This set is a great gift idea for any couple of any age. great gift for friends,lover or family on Christmas Day, Birthday, Valentines Day, Anniversary, Mothers Day,father's Day or even a gift for",
+          "rel": 1
+        },
+        {
+          "product_id": "B01IUMPGOE",
+          "name": "Andaz Press Gold Glitter Print Chocolate Drop Labels Stickers, Cheers 50, Happy 50th Birthday, Anniversary, Reunion, Black, 216-Pack, Not Real Glitter, for Kisses Party Favors",
+          "category": "health",
+          "price": 9.99,
+          "description": "Andaz Press is a premier designer and manufacturer of custom party decor and personalized gifts. Andaz Press products are always made with the highest quality paper, materials, and inks.",
+          "rel": 0
+        },
+        {
+          "product_id": "1929145667",
+          "name": "Acoustic & Digital Piano Buyer Fall 2017: Supplement to The Piano Book",
+          "category": "book",
+          "price": 8.48,
+          "description": "About the Author Larry Fine is the author of The Piano Book: Buying & Owning a New or Used Piano , for 30 years the standard consumer reference in the piano business. A Registered Piano Technician, Fine has been involved in the piano industry for more than 40 years. He lives in San Diego, California.",
+          "rel": 0
+        },
+        {
+          "product_id": "B0992WQFPQ",
+          "name": "VITENZI Sunglasses with Readers for Women Tinted Reading Sun Glasses, Gela",
+          "category": "health",
+          "price": 29.99,
+          "description": "The Gela Librarian Style Bifocal Reading Sunglasses for women are constructed for comfort and durability with designs inspired by modern Italian eye-wear. Featuring a lightweight yet strong frame, these comfortable yet premium glasses for women will hold up to the rigors of frequent use.FAQsWhat are bifocal sunglasses?Bifocal sunglasses are sunglasses with bifocals built-in on the lower part of the lens for outdoor reading.Are bifocal sunglasses any good and can I wear them all the time?VITENZI",
+          "rel": 1
+        },
+        {
+          "product_id": "B097K5HRRM",
+          "name": "FantasyDay All-in-one Holiday Make up Gift Set | Makeup Kit for Women Full Kit Essential Starter Bundle Include Eyeshadow Palette Lipstick Blush Foundation Concealer Face Powder Mascara Lipgloss Brush",
+          "category": "cosmetics",
+          "price": 27.99,
+          "description": "FantasyDay Pro Makeup Gift Set will surprise you with countless combinations of colours and high quality products, from eyeshadow, highlighters, nail polish, professional brushes and even manicure tools! Whether beginner or already a makeup expert, this vanity case is an excellent choice for home use, salons or for making sure you look impeccable during your travels and vacations! Features: Individual container for each color. Suitable for a variety of skin tones; Convenient to use, more easily",
+          "rel": 0
+        },
+        {
+          "product_id": "0500016550",
+          "name": "Les Chiens De Paris",
+          "category": "book",
+          "price": 8.84,
+          "description": "",
+          "rel": 2
+        },
+        {
+          "product_id": "1505581125",
+          "name": "Goodnight Riley and the Moon, It's Almost Bedtime: Personalized Children’s Books, Personalized Gifts, and Bedtime Stories (A Magnificent Me! estorytime.com Series)",
+          "category": "book",
+          "price": 14.95,
+          "description": "",
+          "rel": 1
+        }
+      ]
+    },
+    {
+      "script_id": "book-11",
+      "category": "book",
+      "hook": "Tiết kiệm: Quà tặng cho người thích đọc.",
+      "scenes": [
+        "Gói quà mở ra cuốn sách bìa cứng.",
+        "Người nhận mỉm cười ôm sách."
+      ],
+      "voiceover": "Tặng sách là tặng một thế giới. Chọn bản vừa túi tiền, vẫn đủ chất.",
+      "candidates": [
+        {
+          "product_id": "0805005277",
+          "name": "Never Sniff a Gift Fish",
+          "category": "book",
+          "price": 26.0,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B00WX2CO6G",
+          "name": "Andaz Press Photo Personalized Thank You Favor Gift Tags, Heart, Modern Style, 30-Pack - Custom Made Any Image",
+          "category": "health",
+          "price": 15.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "0435088432",
+          "name": "Sounds from the Heart: Learning to Listen to Girls",
+          "category": "book",
+          "price": 6.42,
+          "description": "About the Author MAUREEN BARBIERI has taught middle school in New Hampshire, Ohio, and South Carolina. Since coming to New York, she has been a staff developer in District 2 and a divisional head at Marymount, an all girls' independent school. In addition to frequent consulting, she now teaches literacy courses in the Department of Teaching and Learning at New York University's Steinhardt School of Education, where she co-directs the summer writing institute. Her book, Sounds from the Heart: Lea",
+          "rel": 1
+        },
+        {
+          "product_id": "B0BBFXMB3K",
+          "name": "MAYIWO Aocate Dial Adjustable Glasses Variable Focus For Reading Distance Vision Eyeglasses, Black, 28.0 grams",
+          "category": "health",
+          "price": 10.02,
+          "description": "Our reading eyewear is the fully adjustable eyeglasses that let you match your vision focus. It’s the perfect backup pair of glasses should something happen to your regular pair.Specifications:Gender: UnisexAdjustable Focus: -6.00 to +3.00Material: PCColor: BlackLens Height: 35mm/1.38inLens Width: 51mm/2.01inBridge: 16mm/0.63in Leg Height: 126mm/4.96inPackage included:1 x Adjustable Strength Lens Reading Glasses1 x glasses case1 x cleaning cloth1 x English User Manual Usage methodHyperopia:1. Pl",
+          "rel": 1
+        },
+        {
+          "product_id": "1933390352",
+          "name": "Behind the Wheel (Choose Your Own Adventure #35)(Paperback/Revised)",
+          "category": "book",
+          "price": 7.99,
+          "description": "About the Author R. A. MONTGOMERY attended Hopkins Grammar School, Williston-Northampton School and Williams College where he graduated in 1958. He pursued graduate studies in Religion and Economics at Yale and NYU. Montgomery was an adventurer all his life, climbing mountains in the Himalaya, skiing throughout Europe and scuba-diving wherever he could. His interests included education, macro-economics, geo-politics, mythology, history, mystery novels and music. He wrote his first interactive bo",
+          "rel": 1
+        },
+        {
+          "product_id": "1929145667",
+          "name": "Acoustic & Digital Piano Buyer Fall 2017: Supplement to The Piano Book",
+          "category": "book",
+          "price": 8.48,
+          "description": "About the Author Larry Fine is the author of The Piano Book: Buying & Owning a New or Used Piano , for 30 years the standard consumer reference in the piano business. A Registered Piano Technician, Fine has been involved in the piano industry for more than 40 years. He lives in San Diego, California.",
+          "rel": 0
+        },
+        {
+          "product_id": "B07S9H1G9W",
+          "name": "Hallmark Large Paper Gift Bag for Mothers Day, Birthdays, Weddings, Bridal Showers (Pink)",
+          "category": "health",
+          "price": 5.46,
+          "description": "Featuring a simple hot pink design, large gift bag is a fun way to wrap presents for your wife, husband, girlfriend, boyfriend, or a friend or family member. Crowd-pleasing design makes this large gift bag appropriate for a number of celebrations, from Valentine's Day to weddings, anniversaries, birthdays, and more, and the roomy bag is perfect for wrapping a variety of common gift items. The Hallmark brand is widely recognized as the very best for greeting cards, gift wrap, and more. For more t",
+          "rel": 0
+        },
+        {
+          "product_id": "B007BFRM26",
+          "name": "The Original Flexie Reading Glasses By Calabria (2.00, Ice)",
+          "category": "health",
+          "price": 15.95,
+          "description": "Flexies by Calabria are recognized worldwide for their unique material properties. Manufactured of pure TR-90 Grilamid from Switzerland, these frames are extremely flexible and lightweight. They can be bent and twisted without breaking and will always retain their original shape. This material is currently being used in models from practically every high-end sport sunglass brand and in high-end brand name eyeglass frames costing hundreds of dollars.",
+          "rel": 1
+        },
+        {
+          "product_id": "0780274164",
+          "name": "A Monster Sandwich (The Story Box - Level 1 - Set B - for Emergent Readers) [Paperback]",
+          "category": "book",
+          "price": 11.2,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B0B9BJFTKX",
+          "name": "DXYXYO Mini Reading Glasses for Women Men 2 Pack Compact Small Pocket Metal Readers with Portable Case",
+          "category": "health",
+          "price": 11.99,
+          "description": "Product Dimension Lens width : 40 mm Bridge width : 16 mm Arm length: 131 mm Lens height: 13 mm Diopter available:+1.0/+1.5/+2.0/+2.5/+3.0/+3.5 Frame material: Metal Content:2 pair of reading glasses with case",
+          "rel": 1
+        },
+        {
+          "product_id": "0531253090",
+          "name": "Egypt (Enchantment of the World)",
+          "category": "book",
+          "price": 38.63,
+          "description": "About the Author Heinrichs grew up in Fort Smith, Arkansas. She has written more than 50 books for children and young adults.",
+          "rel": 1
+        },
+        {
+          "product_id": "B098JWSP78",
+          "name": "The Promise of Love (The Book of Love)",
+          "category": "book",
+          "price": 11.99,
+          "description": "",
+          "rel": 2
+        },
+        {
+          "product_id": "1505581125",
+          "name": "Goodnight Riley and the Moon, It's Almost Bedtime: Personalized Children’s Books, Personalized Gifts, and Bedtime Stories (A Magnificent Me! estorytime.com Series)",
+          "category": "book",
+          "price": 14.95,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "0500016550",
+          "name": "Les Chiens De Paris",
+          "category": "book",
+          "price": 8.84,
+          "description": "",
+          "rel": 2
+        },
+        {
+          "product_id": "B09MBKKT8M",
+          "name": "CAROLINA HERRERA GOOD GIRL 3 PCS MINI SET: GOOD GIRL 0.24 OZ EAU DE PARFUM + GOOD GIRL SUPREME 0.24 OZ EAU DE PARFUM + GOOD GIRL LEGERE 0.24 OZ EAU DE PARFUM (INDIVIDUALLY BOXED)",
+          "category": "perfume",
+          "price": 89.95,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "158355128X",
+          "name": "Oregon Birds: A Folding Pocket Guide to Familiar Species (Wildlife and Nature Identification)",
+          "category": "book",
+          "price": 7.95,
+          "description": "From the Back Cover Oregon Birds, An Introduction to Familiar Species, is a must-have, reference guide for beginners and experts alike. Whether you're on a nature hike or in your own backyard, you'll want to take along a copy of this indispensable guide. The Pocket Naturalist(tm) series is an introduction to common plants and animals and natural phenomena. Each pocket-sized, folding guide highlights up to 150 species and most feature a map highlighting prominent sanctuaries and outstanding natur",
+          "rel": 1
+        },
+        {
+          "product_id": "1916260101",
+          "name": "Shane, Sheba and Sky: From Abandoned to Loved, How Three Rescue Dogs Transformed One Man's Life",
+          "category": "book",
+          "price": 5.51,
+          "description": "",
+          "rel": 2
+        }
+      ]
+    },
+    {
+      "script_id": "book-12",
+      "category": "book",
+      "hook": "Người mới: Sách kỹ năng cho người mới đi làm.",
+      "scenes": [
+        "Nhân vật bối rối trước email đầu tiên.",
+        "Đọc xong, tự tin trả lời."
+      ],
+      "voiceover": "Kỹ năng không tự nhiên mà có. Bắt đầu từ cái nhỏ nhất.",
+      "candidates": [
+        {
+          "product_id": "1929145667",
+          "name": "Acoustic & Digital Piano Buyer Fall 2017: Supplement to The Piano Book",
+          "category": "book",
+          "price": 8.48,
+          "description": "About the Author Larry Fine is the author of The Piano Book: Buying & Owning a New or Used Piano , for 30 years the standard consumer reference in the piano business. A Registered Piano Technician, Fine has been involved in the piano industry for more than 40 years. He lives in San Diego, California.",
+          "rel": 0
+        },
+        {
+          "product_id": "0544301358",
+          "name": "Steck-Vaughn GED: Test Prep 2014 GED Social Studies Spanish Student Workbook (Spanish Edition)",
+          "category": "book",
+          "price": 21.63,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "172028881X",
+          "name": "NICET Fire Alarm Systems Level 1 Study Guide",
+          "category": "book",
+          "price": 33.72,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B09WV945TZ",
+          "name": "LOVEVOOK Laptop Backpack for Women Work Travel Backpack College Backpack Purse Business Commuter Computer Bag Teacher Doctor Nurse Bags, 15.6 Inch, Blue-black",
+          "category": "tech",
+          "price": 39.98,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "0316185361",
+          "name": "Service: A Navy SEAL at War",
+          "category": "book",
+          "price": 17.17,
+          "description": "Review Praise for SERVICE\"An action-packed...reflective saga of contemporary military service.\"― Kirkus Reviews \"Marcus Luttrell, with James D. Hornfischer, has written another emotional story that the reader will not want to put down.\"― American Thinker About the Author Marcus Luttrell became a combat-trained Navy SEAL in 2002 and served in many dangerous Special Operations assignments around the world. He is the author of the New York Times bestseller Lone Survivor , and is a popular corporate",
+          "rel": 0
+        },
+        {
+          "product_id": "B097K5HRRM",
+          "name": "FantasyDay All-in-one Holiday Make up Gift Set | Makeup Kit for Women Full Kit Essential Starter Bundle Include Eyeshadow Palette Lipstick Blush Foundation Concealer Face Powder Mascara Lipgloss Brush",
+          "category": "cosmetics",
+          "price": 27.99,
+          "description": "FantasyDay Pro Makeup Gift Set will surprise you with countless combinations of colours and high quality products, from eyeshadow, highlighters, nail polish, professional brushes and even manicure tools! Whether beginner or already a makeup expert, this vanity case is an excellent choice for home use, salons or for making sure you look impeccable during your travels and vacations! Features: Individual container for each color. Suitable for a variety of skin tones; Convenient to use, more easily",
+          "rel": 0
+        },
+        {
+          "product_id": "B09X983942",
+          "name": "Macally 2.4G USB Wireless Keyboard for Laptop or Computer - Keep it Simple - Full Size Keyboard with Numeric Keypad & 13 Shortcut Keys - Plug and Play PC Keyboard Wireless - White Keyboard Cordless",
+          "category": "tech",
+          "price": 19.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B000VMGAD8",
+          "name": "Be Spontaneous by Avon Eau De Toilette Spray 1.7 oz",
+          "category": "perfume",
+          "price": 45.0,
+          "description": "Be Spontaneous by Avon Eau De Toilette Spray 1.7 oz",
+          "rel": 0
+        },
+        {
+          "product_id": "1575661810",
+          "name": "Fire Cracker",
+          "category": "book",
+          "price": 13.69,
+          "description": "From Booklist P. J. Gray, psychologist and computer whiz, is feeling pretty satisfied with herself after successfully solving her first case as head of the St. Louis Police Department's Computerized Homicide Investigations Project. But she doesn't have much time to rest on her laurels: someone is using brilliantly engineered computer scams to alter hospital records, making lethal adjustments in prescribed treatments and drug dosages that have caused the deaths of two patients. Using virtual-real",
+          "rel": 0
+        },
+        {
+          "product_id": "1981138609",
+          "name": "You Will Never Be Him",
+          "category": "book",
+          "price": 9.99,
+          "description": "About the Author K. Lee Schwartz was born, raised, and still resides in North Texas. She and her husband stay busy raising their two children. She's had a unique collection of jobs and hobbies including birth doula, photographer, professional body piercer, and now author.",
+          "rel": 0
+        },
+        {
+          "product_id": "1680450263",
+          "name": "Make: Electronics: Learning Through Discovery",
+          "category": "book",
+          "price": 13.43,
+          "description": "From the Author Make: Electronics is the book that I wish I had owned when I was a young teenager, struggling to learn the basics of electricity and electronics. My goal is to give readers today an easier learning experience than the one I had to go through. And I want it to be fun. About the Author Charles Platt is a Contributing Editor and regular columnist for Make magazine, where he writes about electronics. He is the author of the highly successful introductory hands-on book, Make:Electroni",
+          "rel": 1
+        },
+        {
+          "product_id": "0435088432",
+          "name": "Sounds from the Heart: Learning to Listen to Girls",
+          "category": "book",
+          "price": 6.42,
+          "description": "About the Author MAUREEN BARBIERI has taught middle school in New Hampshire, Ohio, and South Carolina. Since coming to New York, she has been a staff developer in District 2 and a divisional head at Marymount, an all girls' independent school. In addition to frequent consulting, she now teaches literacy courses in the Department of Teaching and Learning at New York University's Steinhardt School of Education, where she co-directs the summer writing institute. Her book, Sounds from the Heart: Lea",
+          "rel": 1
+        },
+        {
+          "product_id": "B0BYBG1PPD",
+          "name": "Gateway 15.6\" FHD Ultra Slim Budget Notebook, Intel Pentium Processor(4-Core, up to 3.1 GHz), 4GB RAM, 128GB Storage, Precision Touchpad, HDMI, Type-C Windows 10S, Microsoft 365 1 Year, Charcoal Black",
+          "category": "tech",
+          "price": 189.99,
+          "description": "Processor: Intel® Pentium® Silver N5030 Processor (1.10GHz, Up to 3.10GHz, 4M Cache) Display: 15.6” LCD IPS Display, (1920 x 1080) Operating system: Windows 10 Home 64-bit English in S mode Video Card: Intel UHD Graphics 605 Memory: 4 GB DDR4 RAM Hard drive Size: 128GB eMMC Wireless: Wi-Fi5 (802.11ac) for speeds up to 3x faster than 802.11n Ports: HDMI Output x 1, USB Type-C x 1, USB 3.0 x 2 Battery: Up to 8.5 hours of battery life Dimensions: 14.8” x 9.6” x 0.8” Inches Weight: 4.2lbs Color: Bla",
+          "rel": 0
+        },
+        {
+          "product_id": "0435088688",
+          "name": "Notes from a Kidwatcher",
+          "category": "book",
+          "price": 3.52,
+          "description": "About the Author SANDRA WILDE, Ph.D., is widely recognized for her expertise in developmental spelling and her advocacy of holistic approaches to spelling and phonics. She is Professor of Curriculum and Instruction at Portland State University in Oregon. She is best known for her work in invented spelling, phonics and miscue analysis. She specializes in showing teachers how kids' invented spellings and miscues can help us work with them in more sophisticated and learner-centered ways. Looking at",
+          "rel": 0
+        },
+        {
+          "product_id": "0780274164",
+          "name": "A Monster Sandwich (The Story Box - Level 1 - Set B - for Emergent Readers) [Paperback]",
+          "category": "book",
+          "price": 11.2,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "0990617211",
+          "name": "Need You Now - A Story of Hope",
+          "category": "book",
+          "price": 13.97,
+          "description": "About the Author Plumb: Recording artist, songwriter, performer, and now author Plumb has sold more than three million albums and singles worldwide, co-penned songs for numerous other artists, and established herself as a respected artist in genres as varied as Christian, pop, and EDM music. She is the proud mother of three and lives just outside of Nashville, Tennessee, with her husband, Jeremy. Susanna Foth Aughtmon: Author and speaker Susanna Foth Aughtmon is the mother of three and the wife",
+          "rel": 0
+        },
+        {
+          "product_id": "0130840963",
+          "name": "Behavior Principles in Everyday Life",
+          "category": "book",
+          "price": 6.74,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "0758209290",
+          "name": "One September Morning",
+          "category": "book",
+          "price": 13.41,
+          "description": "From Publishers Weekly Noonan's timely debut tells the Pat Tillmanesque tale of a football star turned soldier gunned down in Iraq by friendly fire. Abby, John Stanton's widowed wife, wants answers from the tight-lipped military who insist John was killed by an insurgent, and John's parents want him lauded in a hero's burial in Arlington cemetery. Meanwhile, the real killer, a psychopath in John's battalion, comes home and wants to take over John's once-charmed life. Written with great insight i",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BW2GGCNZ",
+          "name": "The Melancholy Strumpet Master",
+          "category": "book",
+          "price": 11.99,
+          "description": "Review ★★★★★ \"The writing in The Melancholy Strumpet Master by Zeb Beck is a perfect example of how an author can balance dark humor with emotional depth. It is crisp and engaging, filled with sharp wit and subtle humor that keeps the reader entertained throughout.\"  --The Bookish Elf★★★★★ \"Fans of dark humor will immensely enjoy this story, and those that are looking for action and intriguing plotlines will not be disappointed.\"   -- Literary Titan★★★★★ \"... impossible not to remain intrigued m",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "tech-09",
+      "category": "tech",
+      "hook": "Người mới: Chuột không dây cho cổ tay đỡ mỏi.",
+      "scenes": [
+        "Cổ tay đau vì chuột cũ.",
+        "Đổi chuột công thái học, thoải mái."
+      ],
+      "voiceover": "Sức khỏe cổ tay đáng đầu tư. Bắt đầu từ cái nhỏ nhất.",
+      "candidates": [
+        {
+          "product_id": "B07C4YHF4L",
+          "name": "AvimaBasics Ear Buds, Spare Kit Earloops Buds Compatible with Plantronics WH500 CS540 W440 Savi W740 - Includes: 3 Earloop, 3 Eartips Guarantee! (1 Pack)",
+          "category": "tech",
+          "price": 9.99,
+          "description": "Replacement Compatible with Plantronics WH500 CS540 W440 Savi W740 Earloops Kit Plantronics CS540 Earloops Kit The Plantronics 86540-01 Eartip with earloop is for use with WH500 CS540 W440 Savi W740 headsets. 86540-01 Features: Eartip w/ Earloop Kit For WH500 CS540 W440 Savi W740 headsets Smokey Color Ear Loop Made Of Nylon Material Includes: 1 small, 1 Medium, 1 Large Earloop & 1 small, 1 medium and 1 large Ear Tips NOTE: Foam Tube is NOT included!",
+          "rel": 0
+        },
+        {
+          "product_id": "B07PMHPYT4",
+          "name": "CHUANCI 1PC Disposable Professional Biopsy Dermal Puncher for Skin Piercing Body Jewelry Tool Easy Use Sterilized Dermal Anchor Punch",
+          "category": "cosmetics",
+          "price": 9.99,
+          "description": "The Size: 14g/1.5mm, 12g/2mm, 8g/3mm, 6g/4mm, 4g/5mm, 2g/6mm, 0g/8mm, 00g/10mm Notice: PLEASE DOUBLE CHECK THE SIZE BEFORE ORDERING",
+          "rel": 0
+        },
+        {
+          "product_id": "B0C4L5Y711",
+          "name": "InvoSpa Shiatsu Back Shoulder and Neck Massager with Heat - Deep Tissue Kneading Pillow Massage - Back Massager, Shoulder Massager, Electric Full Body Massager Gift - Massagers for Neck and Back",
+          "category": "health",
+          "price": 49.97,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07CRKJRT2",
+          "name": "Cuir Ally Women's Smart Clutch with Tracking Technology",
+          "category": "tech",
+          "price": 99.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B00IELVYK2",
+          "name": "Imak A10166 Mouse Wrist Cushion, Gray",
+          "category": "health",
+          "price": 17.5,
+          "description": "Designed by an orthopedic surgeon to help prevent carpal tunnel syndrome. Features ergoBeadsTM, which massage and support wrists in correct ergonomic position. Conforms to any mouse. Cool, comfortable and washable for easy care. Latex free.",
+          "rel": 1
+        },
+        {
+          "product_id": "B0C3VGYD86",
+          "name": "CKeep Kinesiology Tape, Uncut Cotton Elastic Sports Athletic Tape, Latex Free, 2inch x 16ft, Red",
+          "category": "health",
+          "price": 5.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07L4ZDPD4",
+          "name": "Body Back Manual Massage Roller Ball, Roller Massager, Self Massager, Lacrosse Ball Massager, Back Massage Tool, Self Massage Ball for Sore Muscle & Joint Pain (Blue)",
+          "category": "health",
+          "price": 6.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0B31Z29G3",
+          "name": "Pierced Owl - 14GA 316L Surgical Steel Burnished Silver Tree of Life Industrial Barbell with Leaf Ends",
+          "category": "fashion",
+          "price": 10.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B087RNKQ7J",
+          "name": "Dr. PAWPAW Multi-Purpose Balm | No Fragrance Balm, for Lips, Skin, Hair, Cuticles, Nails, and Beauty Finishing | 10 mL",
+          "category": "perfume",
+          "price": 9.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07MVKYVVL",
+          "name": "10-Pack Replacement Clamp Bluetooth Ear Hook Loop Clip Replacement - Set Of 5 Black SMALL Clamps + 5 Pack Black Large Clamps Shape Clear Hook for Samsung, Motorola, LG & Other Bluetooth Headsets",
+          "category": "tech",
+          "price": 3.49,
+          "description": "Description Replace your old ear hooks and ear tips, get your old Headset to look and feel like new!  The 10 Piece Set is super quality and ever lasting design ideal for most Plantronics Bluetooth models, also fits on lots of other Bluetooth. Very easy to adjust and clamp on your Bluetooth device. Universal replacement type - Small Clamp Clear Compatible with Motorola H 12 15 270 371 375 385 390 560 620 680 681 685 690 695 780 790 N136 HK 100 200 201 202 Samsung Wep 490 650 750 850 870 HM 1000 1",
+          "rel": 0
+        },
+        {
+          "product_id": "B08K8SVMNJ",
+          "name": "Massage Knife for Muscle Pain Relief – Polished Stainless Steel with Case - Professional Muscle Scraper for Gua Sha, Myofascial Release, Scraping Massage, Physical Therapy & IASTM (T6)",
+          "category": "health",
+          "price": 12.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B09X983942",
+          "name": "Macally 2.4G USB Wireless Keyboard for Laptop or Computer - Keep it Simple - Full Size Keyboard with Numeric Keypad & 13 Shortcut Keys - Plug and Play PC Keyboard Wireless - White Keyboard Cordless",
+          "category": "tech",
+          "price": 19.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B09H2JQD48",
+          "name": "KECOP Baby Pink USB Wire Keyboard with Rainbow LED Backlight Full 104 Keys Water-Resistant Mechanical Feeling Game Keyboard for Desktop, Computer, PC (Baby Pink)",
+          "category": "tech",
+          "price": 23.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07SJJ7JD4",
+          "name": "PEPPERLONELY 200pc Antiqued Silver Alloy Heart Celtic Knot Charms Pendants 6.5 x6.1mm(2/8\" x 2/8\")",
+          "category": "fashion",
+          "price": 16.79,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B094C5ZN1M",
+          "name": "luo Cherry MX RGB Switch Mute Pink Switch Mute Gray Switch Genuine German Cherry Switch (10PCS, Cherry RGB Mute Gray Switch)",
+          "category": "tech",
+          "price": 13.99,
+          "description": "Cherry powder: a quiet version of cherry red, commonly referred to as cherry powder Cherry gray: a quieter version of cherry black, usually called cherry gray",
+          "rel": 0
+        },
+        {
+          "product_id": "B07DQH92GR",
+          "name": "2Pcs Surgical Steel 16 Gauge 1/2 12mm Horseshoe Barbell Piercing Jewelry Eyebrow Nose Septum Cartilage Lip 3mm Ball M0572",
+          "category": "fashion",
+          "price": 10.66,
+          "description": "",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "tech-10",
+      "category": "tech",
+      "hook": "Quà tặng: Chuột không dây cho cổ tay đỡ mỏi.",
+      "scenes": [
+        "Cổ tay đau vì chuột cũ.",
+        "Đổi chuột công thái học, thoải mái."
+      ],
+      "voiceover": "Sức khỏe cổ tay đáng đầu tư. Gói lại là thành món quà tinh tế.",
+      "candidates": [
+        {
+          "product_id": "B087RNKQ7J",
+          "name": "Dr. PAWPAW Multi-Purpose Balm | No Fragrance Balm, for Lips, Skin, Hair, Cuticles, Nails, and Beauty Finishing | 10 mL",
+          "category": "perfume",
+          "price": 9.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0C4L5Y711",
+          "name": "InvoSpa Shiatsu Back Shoulder and Neck Massager with Heat - Deep Tissue Kneading Pillow Massage - Back Massager, Shoulder Massager, Electric Full Body Massager Gift - Massagers for Neck and Back",
+          "category": "health",
+          "price": 49.97,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B00DYUL7OQ",
+          "name": "Gift Mate 21089-4 4-Piece Drawstring Gift Bags, Large, Diamond Green",
+          "category": "health",
+          "price": 8.55,
+          "description": "Gift Mate is an innovative gift wrap solution, that requires no tape-no ribbon and no scissors. Made from 2-ply specialist plastic film, these drawstring gift bags are stronger than paper gift bags with brighter colors, do not permanently wrinkle and are certified food safe. Holographic green finish with a diamond design. The pleated bottom allows the bag to stand up on its own for easy loading. Simply pull the inserted ribbon drawstrings tight and tie in a bow for the perfect presentation. Bonu",
+          "rel": 0
+        },
+        {
+          "product_id": "B07L4ZDPD4",
+          "name": "Body Back Manual Massage Roller Ball, Roller Massager, Self Massager, Lacrosse Ball Massager, Back Massage Tool, Self Massage Ball for Sore Muscle & Joint Pain (Blue)",
+          "category": "health",
+          "price": 6.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B09X59S8VT",
+          "name": "Metatarsal-Pads-Ball-of-Foot Kit, 12pcs, Metatarsal Gel Sleeves, Silicone Metatarsal Pads & Free Inserts, Fast Foot Pain Relief & All day Comfort, Sizes for Men & Women",
+          "category": "health",
+          "price": 14.99,
+          "description": "LERAKO METATARSAL PADS BALL OF FOOT CUSHIONS FOR MEN AND WOMEN.",
+          "rel": 0
+        },
+        {
+          "product_id": "B08K8SVMNJ",
+          "name": "Massage Knife for Muscle Pain Relief – Polished Stainless Steel with Case - Professional Muscle Scraper for Gua Sha, Myofascial Release, Scraping Massage, Physical Therapy & IASTM (T6)",
+          "category": "health",
+          "price": 12.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B00PISPUWW",
+          "name": "Game of Thrones - Rubber Keychain / Keyring (The Stark House Crest / Sigli / Logo) (Size: 2\" x 2\")",
+          "category": "fashion",
+          "price": 6.86,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0B31Z29G3",
+          "name": "Pierced Owl - 14GA 316L Surgical Steel Burnished Silver Tree of Life Industrial Barbell with Leaf Ends",
+          "category": "fashion",
+          "price": 10.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B00IELVYK2",
+          "name": "Imak A10166 Mouse Wrist Cushion, Gray",
+          "category": "health",
+          "price": 17.5,
+          "description": "Designed by an orthopedic surgeon to help prevent carpal tunnel syndrome. Features ergoBeadsTM, which massage and support wrists in correct ergonomic position. Conforms to any mouse. Cool, comfortable and washable for easy care. Latex free.",
+          "rel": 1
+        },
+        {
+          "product_id": "B076CXR8WV",
+          "name": "Flents Hot & Cold Therapy Kit, With Cloth Ice Bag, Water Bottle, Brace, & Wrap, Value Pack",
+          "category": "health",
+          "price": 10.23,
+          "description": "The perfect self-care kit to help treat every day aches and pains as well as those unexpected injuries. Offers warm therapy solutions for soothing stiff joints and tired muscles. Offers cold therapy solutions for acute pain and to help reduce swelling. Kit contains a Acu-Life universal hot cold therapy support brace, Flents cloth ice bag, Flents water bottle and Acu-Life Ultra Wrap",
+          "rel": 0
+        },
+        {
+          "product_id": "B07CRKJRT2",
+          "name": "Cuir Ally Women's Smart Clutch with Tracking Technology",
+          "category": "tech",
+          "price": 99.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B095JLTN3X",
+          "name": "BLEOUK A Court of Thorns and Roses Inspired Keychain Velaris Gift ACOMAF Night Court Gift",
+          "category": "fashion",
+          "price": 13.89,
+          "description": "We pay great attentions to the shopping experiences from the customers.Your satisfaction will be a great motivation for us.If you have any problem with the product,pleas contact us at first time.We will do our best to solve any problems and provide you with the best customer services IEAL GIFT CHOICE: This set is a great gift idea for any couple of any age. great gift for friends,lover or family on Christmas Day, Birthday, Valentines Day, Anniversary, Mothers Day,father's Day or even a gift for",
+          "rel": 0
+        },
+        {
+          "product_id": "B094C5ZN1M",
+          "name": "luo Cherry MX RGB Switch Mute Pink Switch Mute Gray Switch Genuine German Cherry Switch (10PCS, Cherry RGB Mute Gray Switch)",
+          "category": "tech",
+          "price": 13.99,
+          "description": "Cherry powder: a quiet version of cherry red, commonly referred to as cherry powder Cherry gray: a quieter version of cherry black, usually called cherry gray",
+          "rel": 0
+        },
+        {
+          "product_id": "B09X983942",
+          "name": "Macally 2.4G USB Wireless Keyboard for Laptop or Computer - Keep it Simple - Full Size Keyboard with Numeric Keypad & 13 Shortcut Keys - Plug and Play PC Keyboard Wireless - White Keyboard Cordless",
+          "category": "tech",
+          "price": 19.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B09H2JQD48",
+          "name": "KECOP Baby Pink USB Wire Keyboard with Rainbow LED Backlight Full 104 Keys Water-Resistant Mechanical Feeling Game Keyboard for Desktop, Computer, PC (Baby Pink)",
+          "category": "tech",
+          "price": 23.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07Y6K1PRB",
+          "name": "Novelty Cute Cartoon USB 2.0 Flash Drive Data Storage Memory Stick Cartoon USB Stick Pendrive Gift (16GB, Camera Black)",
+          "category": "tech",
+          "price": 8.98,
+          "description": "This is a special usb stick that make as a cute camera shape.It is fun that use it to store photos and videos you tade;Or as a surprising gift for photographers. The perfect small size USB memory stick comes with a beaded key chain,you can hang it on something to decorate the thing you want,such as keychain/bag. Made out of soft rubber,shockproof, drop-proof Allow to store all of homework,course files,photos,favorite music and film. No need drive,only plug in. Easy to read and read in high speed",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "tech-11",
+      "category": "tech",
+      "hook": "Tiết kiệm: Chuột không dây cho cổ tay đỡ mỏi.",
+      "scenes": [
+        "Cổ tay đau vì chuột cũ.",
+        "Đổi chuột công thái học, thoải mái."
+      ],
+      "voiceover": "Sức khỏe cổ tay đáng đầu tư. Chọn bản vừa túi tiền, vẫn đủ chất.",
+      "candidates": [
+        {
+          "product_id": "B0C3VGYD86",
+          "name": "CKeep Kinesiology Tape, Uncut Cotton Elastic Sports Athletic Tape, Latex Free, 2inch x 16ft, Red",
+          "category": "health",
+          "price": 5.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07L4ZDPD4",
+          "name": "Body Back Manual Massage Roller Ball, Roller Massager, Self Massager, Lacrosse Ball Massager, Back Massage Tool, Self Massage Ball for Sore Muscle & Joint Pain (Blue)",
+          "category": "health",
+          "price": 6.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BYBG1PPD",
+          "name": "Gateway 15.6\" FHD Ultra Slim Budget Notebook, Intel Pentium Processor(4-Core, up to 3.1 GHz), 4GB RAM, 128GB Storage, Precision Touchpad, HDMI, Type-C Windows 10S, Microsoft 365 1 Year, Charcoal Black",
+          "category": "tech",
+          "price": 189.99,
+          "description": "Processor: Intel® Pentium® Silver N5030 Processor (1.10GHz, Up to 3.10GHz, 4M Cache) Display: 15.6” LCD IPS Display, (1920 x 1080) Operating system: Windows 10 Home 64-bit English in S mode Video Card: Intel UHD Graphics 605 Memory: 4 GB DDR4 RAM Hard drive Size: 128GB eMMC Wireless: Wi-Fi5 (802.11ac) for speeds up to 3x faster than 802.11n Ports: HDMI Output x 1, USB Type-C x 1, USB 3.0 x 2 Battery: Up to 8.5 hours of battery life Dimensions: 14.8” x 9.6” x 0.8” Inches Weight: 4.2lbs Color: Bla",
+          "rel": 0
+        },
+        {
+          "product_id": "B08K8SVMNJ",
+          "name": "Massage Knife for Muscle Pain Relief – Polished Stainless Steel with Case - Professional Muscle Scraper for Gua Sha, Myofascial Release, Scraping Massage, Physical Therapy & IASTM (T6)",
+          "category": "health",
+          "price": 12.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07C4YHF4L",
+          "name": "AvimaBasics Ear Buds, Spare Kit Earloops Buds Compatible with Plantronics WH500 CS540 W440 Savi W740 - Includes: 3 Earloop, 3 Eartips Guarantee! (1 Pack)",
+          "category": "tech",
+          "price": 9.99,
+          "description": "Replacement Compatible with Plantronics WH500 CS540 W440 Savi W740 Earloops Kit Plantronics CS540 Earloops Kit The Plantronics 86540-01 Eartip with earloop is for use with WH500 CS540 W440 Savi W740 headsets. 86540-01 Features: Eartip w/ Earloop Kit For WH500 CS540 W440 Savi W740 headsets Smokey Color Ear Loop Made Of Nylon Material Includes: 1 small, 1 Medium, 1 Large Earloop & 1 small, 1 medium and 1 large Ear Tips NOTE: Foam Tube is NOT included!",
+          "rel": 0
+        },
+        {
+          "product_id": "B089LYRV2J",
+          "name": "Love Your Feet Now Liquid Orthotic Inserts for Men/Women - Shoe Insoles for Plantar Fasciitis, Neuropathy & Sore Feet. ((S))",
+          "category": "health",
+          "price": 28.5,
+          "description": "END YOUR FOOT PAIN TODAY! Awesome for sore tired feet, back pain, poor circulation, Plantar Fasciitis and other medical conditions while SIGNIFICANTLY INCREASING CIRCULATION TO THE FEET. - Protects your ankles, knees, hips and lower back when standing or walking on hard surfaces , Glycerin provides 50 times the viscosity and support of the cheaper mineral based inserts. When Love Your Fee tNow! are worn the low parts of the foot, such as the ball and the heel, force the glycerin into all the hig",
+          "rel": 0
+        },
+        {
+          "product_id": "B07CRKJRT2",
+          "name": "Cuir Ally Women's Smart Clutch with Tracking Technology",
+          "category": "tech",
+          "price": 99.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B087RNKQ7J",
+          "name": "Dr. PAWPAW Multi-Purpose Balm | No Fragrance Balm, for Lips, Skin, Hair, Cuticles, Nails, and Beauty Finishing | 10 mL",
+          "category": "perfume",
+          "price": 9.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0B31Z29G3",
+          "name": "Pierced Owl - 14GA 316L Surgical Steel Burnished Silver Tree of Life Industrial Barbell with Leaf Ends",
+          "category": "fashion",
+          "price": 10.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B09X983942",
+          "name": "Macally 2.4G USB Wireless Keyboard for Laptop or Computer - Keep it Simple - Full Size Keyboard with Numeric Keypad & 13 Shortcut Keys - Plug and Play PC Keyboard Wireless - White Keyboard Cordless",
+          "category": "tech",
+          "price": 19.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B09H2JQD48",
+          "name": "KECOP Baby Pink USB Wire Keyboard with Rainbow LED Backlight Full 104 Keys Water-Resistant Mechanical Feeling Game Keyboard for Desktop, Computer, PC (Baby Pink)",
+          "category": "tech",
+          "price": 23.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0C4V9Y9VB",
+          "name": "Caltrate Chewables 600 Plus D3 Plus Minerals Calcium Vitamin D Supplement, Cherry, Orange And Fruit Punch - 155 Count",
+          "category": "health",
+          "price": 15.72,
+          "description": "Caltrate Chewables 600 Plus D3 Plus Minerals Calcium and Vitamin D Supplement contains a formula of calcium with vitamin D for bone strength, plus collagen-supporting minerals (3) to help your bones stay flexible. (2) Each bone supplement contains 600 mg of calcium carbonate, a concentrated form of calcium, to support healthy bones and muscles. (2) In addition to calcium, each mineral supplement contains key essential minerals like zinc, copper and manganese to help support collagen production t",
+          "rel": 0
+        },
+        {
+          "product_id": "B094C5ZN1M",
+          "name": "luo Cherry MX RGB Switch Mute Pink Switch Mute Gray Switch Genuine German Cherry Switch (10PCS, Cherry RGB Mute Gray Switch)",
+          "category": "tech",
+          "price": 13.99,
+          "description": "Cherry powder: a quiet version of cherry red, commonly referred to as cherry powder Cherry gray: a quieter version of cherry black, usually called cherry gray",
+          "rel": 0
+        },
+        {
+          "product_id": "B0C4L5Y711",
+          "name": "InvoSpa Shiatsu Back Shoulder and Neck Massager with Heat - Deep Tissue Kneading Pillow Massage - Back Massager, Shoulder Massager, Electric Full Body Massager Gift - Massagers for Neck and Back",
+          "category": "health",
+          "price": 49.97,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B00IELVYK2",
+          "name": "Imak A10166 Mouse Wrist Cushion, Gray",
+          "category": "health",
+          "price": 17.5,
+          "description": "Designed by an orthopedic surgeon to help prevent carpal tunnel syndrome. Features ergoBeadsTM, which massage and support wrists in correct ergonomic position. Conforms to any mouse. Cool, comfortable and washable for easy care. Latex free.",
+          "rel": 1
+        },
+        {
+          "product_id": "B09WHMND5W",
+          "name": "Newcally Natural Look Lashes Mink 3D Fluffy Wispy False Eyelashes Short Light Volume Fake Eye Lashes Pack 14 Pairs Reusable Soft Faux Mink Eyelashes",
+          "category": "cosmetics",
+          "price": 9.45,
+          "description": "",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "tech-12",
+      "category": "tech",
+      "hook": "Người mới: Webcam rõ nét cho họp online.",
+      "scenes": [
+        "Hình mờ khiến bạn thiếu chuyên nghiệp.",
+        "Webcam mới, hình sắc nét."
+      ],
+      "voiceover": "Ấn tượng đầu tiên qua camera. Bắt đầu từ cái nhỏ nhất.",
+      "candidates": [
+        {
+          "product_id": "B07XXVYW65",
+          "name": "Kate 10x6.5ft Dark Wood Photo Backdrop for Photographers Horizontal Wooden Texture Floor Backgrounds for Studio Photo Props",
+          "category": "tech",
+          "price": 78.0,
+          "description": "Package Note: Background Stands or Lights not included. Package List: 1x Microfiber Photography Backdrop(Folding). Features: 1. No reflection, Light-proof compared to vinyl or other materials.2. Digital printed, the pattern is realistic and vivid.3. Washable and ironable, no need to worry about cleaning.4. Reusable and durable, once purchase for using several times.5. Seamless, we make sure the integrity of products and no joint on any backdrops. About Shipping: 1. Shipping time: Usually 3-5 day",
+          "rel": 0
+        },
+        {
+          "product_id": "B08DP1YZP8",
+          "name": "Bindpo Electronic Eyepiece,1.25 Inch Digital Telescope Eyepiece with USB Port, Electronic Eyepiece Camera Accessory for Astrophotography,640x480 Pixels, Compatible for PC/Laptop,",
+          "category": "tech",
+          "price": 15.12,
+          "description": "Specification:Condition: Brand NewMaterial: PlasticColor: BluePixel: 300,000CMOS Chip Type: Color CMOS Image SensorVideo Format: 24 bit RGBInterface: USB 2.0Lens Port: 1.25\" / 31.7mmVideo: 640x480 pixels up to 15 frame/sec(VGA)Frame Rate: 320x240 up to 30 frame/sec(CIF)S/N Ratio: less than 48dBDynamic Range: less than 72dBAutomatic white background balanceAutomatic color compensateWeight: Approx. 150gSystem Requirements:IBM PC or compatible PC or laptop with USB portPentium 200 or higher CPUWIN",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BGMJX4RN",
+          "name": "GIGABYTE AERO 16 XE5-16\" 4K/UHD+ Samsung AMOLED, Intel Core i7-12700H, NVIDIA GeForce RTX 3070 Ti Laptop GPU 8GB GDDR6, 32GB DDR5 RAM, 2TB SSD,Win11 Pro Laptop (AERO 16 XE5-73US948HP)",
+          "category": "tech",
+          "price": 1749.0,
+          "description": "NVIDIA 30 Series GPU: NVIDIA GeForce RTX 3070 Ti Laptop GPU 8GB GDDR6, Boost Clock 1035 MHz, Maximum Graphics Power 105 W, Intel 12th Gen Ready: 12th Gen Intel Core i7-12700H (2.3GHz~4.7GHz), DDR5 Ready: DDR5 4800 16GB*2, 2x DDR5 Slots - Max 64GB, 2TB Storage, Cutting-Edge Display: 16\" Thin Bezel 4K/UHD+ 3840x2400 Samsung AMOLED Display, VESA DisplayHDR 500, 100% DCI-P3, Next Gen Interface: Windows 11 Pro, Intel Wi-Fi 6E AX210 (Gig+), Bluetooth V5.2, AERO Hub: External Adaptor with HDMI, miniDP,",
+          "rel": 0
+        },
+        {
+          "product_id": "B07VJXK7BV",
+          "name": "Ares Vision Universal mounting CCTV Security Camera Wall Junction Box Bracket with Hidden Compartment (1 Pack, Wall Dome)",
+          "category": "tech",
+          "price": 13.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B093N94GPG",
+          "name": "Polaroid Originals Now Viewfinder i-Type Instant Camera (White) Bundle with Color and B and W Instant Film and Reusable Vintage Photo Accessory (4 Items)",
+          "category": "tech",
+          "price": 179.99,
+          "description": "Polaroid Originals Now Viewfinder i-Type Instant Camera Polaroid’s new point-and-shoot analog instant camera has all you need to catch every life moment in an original Polaroid photograph. Now with autofocus, it’s simple to capture moments as you see them, so you can relive them forever in sharp, vivid color. Frame two moments in one with double exposure, or get yourself in the picture with self-timer and an accurate flash to make everyone look like they should. Simplicity Meets Functionality Th",
+          "rel": 0
+        },
+        {
+          "product_id": "B07QF5117Q",
+          "name": "NVIDIA NVS 310 by PNY 1 GB DDR3 PCI Express Gen 2 x16 DisplayPort 1.2 Multi-Display Professional Graphics Board, VCNVS310DP-PB (Renewed)",
+          "category": "tech",
+          "price": 34.98,
+          "description": "This pre-owned or refurbished product has been professionally inspected and tested to work and look like new. How a product becomes part of Amazon Renewed, your destination for pre-owned, refurbished products: A customer buys a new product and returns it or trades it in for a newer or different model. That product is inspected and tested to work and look like new by Amazon-qualified suppliers. Then, the product is sold as an Amazon Renewed product on Amazon. If not satisfied with the purchase, r",
+          "rel": 0
+        },
+        {
+          "product_id": "B07SM135LS",
+          "name": "Digi-Tatoo Decal Skin Compatible With MacBook Pro 13 inch (Model A2338/ A2289/ A2251) - Protective and Decorative Full Body Laptop Skin Decal Sticker, Anti-Scratch Vinly Skin Sticker Wrap [Fresh Marble]",
+          "category": "tech",
+          "price": 19.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B01KQNJCNG",
+          "name": "Gone in Sixty Seconds Instant Wrinkle Eraser",
+          "category": "cosmetics",
+          "price": 20.89,
+          "description": "What it is: Give us 15 seconds and we will give you 15 years. Gone In 60 Seconds is a powerful formula that activates on contact to visibly erase fine lines and deep wrinkles in just seconds.",
+          "rel": 0
+        },
+        {
+          "product_id": "B08JCZ3K4C",
+          "name": "PLOPLO Progressive Multifocal Multifocus Glasses Anti Blue Light Blocking Computer Reader Eyeglasses",
+          "category": "health",
+          "price": 14.99,
+          "description": "30 Days Free Return Policy: For people who wear multifocal glasses for the first time, it takes about one week to get used to it. Even so, Multifocal Glasses no 100% suitable for every person. If you don’t satisfy quality, Please Return it Within 30 days for Full refund",
+          "rel": 0
+        },
+        {
+          "product_id": "B07848ZT9T",
+          "name": "ANNKE 4K 16CH Security DVR Recorder with Human & Vehicle Detection and (16) 8MP Outdoor Bullet Cameras with IP67 Weatherproof, 100ft Night Vision with EXIR, Email Alert, NO Hard Drive",
+          "category": "tech",
+          "price": 909.99,
+          "description": "ANNKE 16 channel 4K DVR security camera system can deliver true 4K Ultra HD footages day or night. IP67 waterproof housing makes the outdoor bullet surveillance cameras withstand extreme weather, perfect for outdoor & indoor protection without limitation, including home, company, office, factory, warehouse, yard, ville, garage, etc. Key Features: 4K Ultra HD Clarity 100 ft EXIR Night Vision H.265+ Video Format Expandable 5-in-1 16CH DVR 5 Smart Detection Ways Multi-Level Encryptions Area Mask fo",
+          "rel": 0
+        },
+        {
+          "product_id": "B0B6MZ6PFK",
+          "name": "16Pcs Halloween Eyeshadow Eyeliner Sticker Spider Web Skull Bat Eye Shadow Decals for Women Halloween Masquerade Party Face Eye Realistic Makeup 3D Self- Adhesive Eye Art Decoration Tools",
+          "category": "cosmetics",
+          "price": 9.99,
+          "description": "Description:  Package Includes:8 pcs x Eye Stickers Features:  *1. Designed with black Halloween patterns, adding you a sense of mystery on the party.  *2. Easy to apply and remove. No glue needed. With the self-adhesive design, no harm to your skin.  *3. Fashion and unique patterns, help you to create big and shiny eyes instantly.  *4. Perfect for party, dress party, Halloween, dancing, and various occasions.",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BMXFDSKM",
+          "name": "HP 15.6\" Micro-Edge HD Laptop, Intel Core i3-1115G4 up to 4.1GHz (Beat i5-1035G4), 16GB RAM, 512GB PCIe SSD, Wi-Fi 6, Lightweight, Bluetooth, Webcam, Fast Charge, 11 Hours Battery Life, HDMI, Win11",
+          "category": "tech",
+          "price": 599.0,
+          "description": "We sells computers with upgraded configurations. If the computer has modifications (listed above), then the manufacturer box is opened for it to be tested and inspected and to install the upgrades to achieve the specifications as advertised. If no modifications are listed, the item is unopened and untested. Defects & blemishes are significantly reduced by our in depth inspection & testing. Processor: Intel Core i3-1115G4 (up to 4.1 GHz with Intel Turbo Boost Technology, 6 MB L3 cache, 2 cores, 4",
+          "rel": 1
+        },
+        {
+          "product_id": "B09WHMND5W",
+          "name": "Newcally Natural Look Lashes Mink 3D Fluffy Wispy False Eyelashes Short Light Volume Fake Eye Lashes Pack 14 Pairs Reusable Soft Faux Mink Eyelashes",
+          "category": "cosmetics",
+          "price": 9.45,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B09X983942",
+          "name": "Macally 2.4G USB Wireless Keyboard for Laptop or Computer - Keep it Simple - Full Size Keyboard with Numeric Keypad & 13 Shortcut Keys - Plug and Play PC Keyboard Wireless - White Keyboard Cordless",
+          "category": "tech",
+          "price": 19.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B08XQ8PS2J",
+          "name": "8x8ft Pink Rose Flower Theme Photography Backdrops 3D Pink Floral Newborn Kids Wedding Bridal Shower Photo Background Mother's Day Anniversary Ceremony Couple Photo Props Cake Table Banner",
+          "category": "tech",
+          "price": 38.9,
+          "description": "Details 1. The item color as the picture shown. 2. Made of vinyl cloth. Which is lightweight, thin, easy to carry, durable and wrinkle . 3. May have some creases, but it can be removed. 4. Cannot be washed. 5. Can be folded, easy to place. 6. Non-reflective. 7. The package just have one piece of backdrop. How to remove wrinkles (1)Hang naturally for a few days, no problem. (2) Heat it with a steam iron on the back of item, if necessary, please iron the back surface with steam iron but not dry ir",
+          "rel": 0
+        },
+        {
+          "product_id": "B00BGFTSGU",
+          "name": "GGS Swivi HD DSLR LCD Universal Foldable Viewfinder Version II with 3.0X Magnification",
+          "category": "tech",
+          "price": 149.0,
+          "description": "",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "cosmetics-08",
+      "category": "cosmetics",
+      "hook": "Người mới: Toner cấp ẩm cho da khô bong tróc.",
+      "scenes": [
+        "Da khô căng sau rửa mặt.",
+        "Toner vỗ nhẹ, da dịu tức thì."
+      ],
+      "voiceover": "Cấp ẩm trước, dưỡng sau. Bắt đầu từ cái nhỏ nhất.",
+      "candidates": [
+        {
+          "product_id": "B0B6QWCZ4P",
+          "name": "Kiehl's Ultra Facial Moisturizer 250ml, 8.5 Fl Oz",
+          "category": "cosmetics",
+          "price": 60.0,
+          "description": "Ultra Facial Moisturizer Easily absorbed moisturizer. This moisturizer is readily absorbed, leaving the surface area soft and nurtured. The moisturizing effects of this formulation are continued beneath the surface layers for daytime or anytime moisturizing and texturizing of the skin.",
+          "rel": 1
+        },
+        {
+          "product_id": "B06XK1TWD3",
+          "name": "Imari Perfumed Skin Softener lot 4 pcs.",
+          "category": "perfume",
+          "price": 24.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B098VDJWFT",
+          "name": "DevaCurl High Shine® Anti-Frizz Nourishing Oil, Bright Breeze, 1.7 fl. oz.",
+          "category": "cosmetics",
+          "price": 29.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B01N0YBUU2",
+          "name": "ROLDAN Exfoliating Soap with Apricot Seeds for Deep Cleaning Skin 3.5oz by Roldan",
+          "category": "cosmetics",
+          "price": 10.88,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B01KQNJCNG",
+          "name": "Gone in Sixty Seconds Instant Wrinkle Eraser",
+          "category": "cosmetics",
+          "price": 20.89,
+          "description": "What it is: Give us 15 seconds and we will give you 15 years. Gone In 60 Seconds is a powerful formula that activates on contact to visibly erase fine lines and deep wrinkles in just seconds.",
+          "rel": 0
+        },
+        {
+          "product_id": "B01IA99GSO",
+          "name": "Pretty Feet & Hands Exfoliant Rough Skin Remover 3 oz (Pack of 5)",
+          "category": "cosmetics",
+          "price": 39.06,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BQX3NNX8",
+          "name": "KEVIN MURPHY Smooth Again Wash and Rinse 8.4 Fl Oz with pH Labs Smooth Perfect Mask 10 ml",
+          "category": "cosmetics",
+          "price": 58.0,
+          "description": "PH Labs Smooth Perfect Mask: PH Labs Smooth Perfect Mask has taming and repluming effect taming mask for frizzy unruly hair enriched with monoi oil and magnolia extract. It is deeply active which eliminates fizziness and leaves hair silky and scented. Only apply towel-dried hair and massage and process for 3 to 5 minutes, and then rinse. Smooth Again Wash: You can fight frizz and tame unruly tresses with our Smooth Again Wash for fine hair. This silky operator is infused with nourishing oils and",
+          "rel": 0
+        },
+        {
+          "product_id": "B09NXPFFQN",
+          "name": "Jergens Natural Glow Face Fair to Medium with Jergens Natural Glow Firming Fair to Medium",
+          "category": "cosmetics",
+          "price": 20.46,
+          "description": "Sun protected skin is healthy skin, and a safe, natural looking glow is possible with Jergens Natural Glow Oil-Free Daily Moisturizer for Face with Broad Spectrum SPF 20. This lightweight, oil-free moisturizer that is specially formulated for the face uses color-enhancing ingredients, nourishing emollients, and broad spectrum sunscreen to deliver flawless, natural looking color to the skin while keeping it hydrated and protected from everyday exposure to the sun. Applying at least once a day wil",
+          "rel": 1
+        },
+        {
+          "product_id": "B002NZVONW",
+          "name": "NARS Sheer Matte Foundation, Deauville",
+          "category": "cosmetics",
+          "price": 68.0,
+          "description": "An oil-free, soft matte-finish foundation with sheer, buildable coverage that controls oil and shine throughout the day. Replete with skincare benefits and the NARS Complexion Brightening Formula, skin is more luminous, softer and smoother. Used daily, Sheer Matte Foundation improves skin brightness, radiance and texture. For normal to oily skin types.",
+          "rel": 0
+        },
+        {
+          "product_id": "B07SGYM9X4",
+          "name": "SEBAMED Extreme Dry Skin Relief Treatment Shampoo with 5% Urea for Dry Itchy Scalp (200mL)",
+          "category": "cosmetics",
+          "price": 15.95,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B071F78NNF",
+          "name": "Almay Clear Complexion Pressed Powder, Hypoallergenic, Cruelty Free, Oil Free, Fragrance Free, Dermatologist Tested",
+          "category": "perfume",
+          "price": 8.01,
+          "description": "Almay Clear Complexion Pressed Powder, helps absorb oil and clear and prevent blemishes and breakouts with a powerful dose of salicylic acid. It works great for oily, combination, and acne-prone skin.",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "cosmetics-09",
+      "category": "cosmetics",
+      "hook": "Quà tặng: Toner cấp ẩm cho da khô bong tróc.",
+      "scenes": [
+        "Da khô căng sau rửa mặt.",
+        "Toner vỗ nhẹ, da dịu tức thì."
+      ],
+      "voiceover": "Cấp ẩm trước, dưỡng sau. Gói lại là thành món quà tinh tế.",
+      "candidates": [
+        {
+          "product_id": "B002NZVONW",
+          "name": "NARS Sheer Matte Foundation, Deauville",
+          "category": "cosmetics",
+          "price": 68.0,
+          "description": "An oil-free, soft matte-finish foundation with sheer, buildable coverage that controls oil and shine throughout the day. Replete with skincare benefits and the NARS Complexion Brightening Formula, skin is more luminous, softer and smoother. Used daily, Sheer Matte Foundation improves skin brightness, radiance and texture. For normal to oily skin types.",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BQX3NNX8",
+          "name": "KEVIN MURPHY Smooth Again Wash and Rinse 8.4 Fl Oz with pH Labs Smooth Perfect Mask 10 ml",
+          "category": "cosmetics",
+          "price": 58.0,
+          "description": "PH Labs Smooth Perfect Mask: PH Labs Smooth Perfect Mask has taming and repluming effect taming mask for frizzy unruly hair enriched with monoi oil and magnolia extract. It is deeply active which eliminates fizziness and leaves hair silky and scented. Only apply towel-dried hair and massage and process for 3 to 5 minutes, and then rinse. Smooth Again Wash: You can fight frizz and tame unruly tresses with our Smooth Again Wash for fine hair. This silky operator is infused with nourishing oils and",
+          "rel": 0
+        },
+        {
+          "product_id": "B000J42LRW",
+          "name": "Rose Geranium Face and Body Wash 8oz/240ml",
+          "category": "cosmetics",
+          "price": 49.5,
+          "description": "Our Rose Geranium Face and Body Wash can be used on the entire body and face for radiant skin. Luxuriate in the deep, rich scent of Rose Geranium. Organic Herbal Infusions of Rose Geranium Flowers and Leaf clear congested pores and bring balance to your mind as well as your skin. This uplifting face and body wash will leave you feeling refreshed and beautiful, inside and out. Amber Plastic Flipcap Bottle.",
+          "rel": 0
+        },
+        {
+          "product_id": "B0B354J9G5",
+          "name": "Bath & Body Works Coconut Candy Apple Duo - Fine Fragrance Mist and Body Cream - Full Size",
+          "category": "perfume",
+          "price": 34.3,
+          "description": "Fine Fragrance Mist and Body Cream Set",
+          "rel": 0
+        },
+        {
+          "product_id": "B06XK1TWD3",
+          "name": "Imari Perfumed Skin Softener lot 4 pcs.",
+          "category": "perfume",
+          "price": 24.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B097K5HRRM",
+          "name": "FantasyDay All-in-one Holiday Make up Gift Set | Makeup Kit for Women Full Kit Essential Starter Bundle Include Eyeshadow Palette Lipstick Blush Foundation Concealer Face Powder Mascara Lipgloss Brush",
+          "category": "cosmetics",
+          "price": 27.99,
+          "description": "FantasyDay Pro Makeup Gift Set will surprise you with countless combinations of colours and high quality products, from eyeshadow, highlighters, nail polish, professional brushes and even manicure tools! Whether beginner or already a makeup expert, this vanity case is an excellent choice for home use, salons or for making sure you look impeccable during your travels and vacations! Features: Individual container for each color. Suitable for a variety of skin tones; Convenient to use, more easily",
+          "rel": 0
+        },
+        {
+          "product_id": "B07MR3PWVL",
+          "name": "KEEP COOL Soothe Cream 50ml / 1.69 fl.oz. | Phyto Greenpair(TM) Cream | Repair & Calming | Fragrance Free |",
+          "category": "perfume",
+          "price": 6.9,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B07FRC49R4",
+          "name": "Estee Lauder Youth-Dew Rich Luxuries 2 Pcs Gift set (Perfume & Body satinee)",
+          "category": "perfume",
+          "price": 65.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B01IA99GSO",
+          "name": "Pretty Feet & Hands Exfoliant Rough Skin Remover 3 oz (Pack of 5)",
+          "category": "cosmetics",
+          "price": 39.06,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0B6QWCZ4P",
+          "name": "Kiehl's Ultra Facial Moisturizer 250ml, 8.5 Fl Oz",
+          "category": "cosmetics",
+          "price": 60.0,
+          "description": "Ultra Facial Moisturizer Easily absorbed moisturizer. This moisturizer is readily absorbed, leaving the surface area soft and nurtured. The moisturizing effects of this formulation are continued beneath the surface layers for daytime or anytime moisturizing and texturizing of the skin.",
+          "rel": 1
+        },
+        {
+          "product_id": "B09MBKKT8M",
+          "name": "CAROLINA HERRERA GOOD GIRL 3 PCS MINI SET: GOOD GIRL 0.24 OZ EAU DE PARFUM + GOOD GIRL SUPREME 0.24 OZ EAU DE PARFUM + GOOD GIRL LEGERE 0.24 OZ EAU DE PARFUM (INDIVIDUALLY BOXED)",
+          "category": "perfume",
+          "price": 89.95,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B098VDJWFT",
+          "name": "DevaCurl High Shine® Anti-Frizz Nourishing Oil, Bright Breeze, 1.7 fl. oz.",
+          "category": "cosmetics",
+          "price": 29.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B00DK7FX4S",
+          "name": "Aerin Rose Hand & Body Cream 0.5 oz - Deluxe Travel Size",
+          "category": "cosmetics",
+          "price": 15.98,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B071F78NNF",
+          "name": "Almay Clear Complexion Pressed Powder, Hypoallergenic, Cruelty Free, Oil Free, Fragrance Free, Dermatologist Tested",
+          "category": "perfume",
+          "price": 8.01,
+          "description": "Almay Clear Complexion Pressed Powder, helps absorb oil and clear and prevent blemishes and breakouts with a powerful dose of salicylic acid. It works great for oily, combination, and acne-prone skin.",
+          "rel": 0
+        },
+        {
+          "product_id": "B01N0YBUU2",
+          "name": "ROLDAN Exfoliating Soap with Apricot Seeds for Deep Cleaning Skin 3.5oz by Roldan",
+          "category": "cosmetics",
+          "price": 10.88,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B09NXPFFQN",
+          "name": "Jergens Natural Glow Face Fair to Medium with Jergens Natural Glow Firming Fair to Medium",
+          "category": "cosmetics",
+          "price": 20.46,
+          "description": "Sun protected skin is healthy skin, and a safe, natural looking glow is possible with Jergens Natural Glow Oil-Free Daily Moisturizer for Face with Broad Spectrum SPF 20. This lightweight, oil-free moisturizer that is specially formulated for the face uses color-enhancing ingredients, nourishing emollients, and broad spectrum sunscreen to deliver flawless, natural looking color to the skin while keeping it hydrated and protected from everyday exposure to the sun. Applying at least once a day wil",
+          "rel": 1
+        }
+      ]
+    },
+    {
+      "script_id": "cosmetics-10",
+      "category": "cosmetics",
+      "hook": "Tiết kiệm: Toner cấp ẩm cho da khô bong tróc.",
+      "scenes": [
+        "Da khô căng sau rửa mặt.",
+        "Toner vỗ nhẹ, da dịu tức thì."
+      ],
+      "voiceover": "Cấp ẩm trước, dưỡng sau. Chọn bản vừa túi tiền, vẫn đủ chất.",
+      "candidates": [
+        {
+          "product_id": "B09NXPFFQN",
+          "name": "Jergens Natural Glow Face Fair to Medium with Jergens Natural Glow Firming Fair to Medium",
+          "category": "cosmetics",
+          "price": 20.46,
+          "description": "Sun protected skin is healthy skin, and a safe, natural looking glow is possible with Jergens Natural Glow Oil-Free Daily Moisturizer for Face with Broad Spectrum SPF 20. This lightweight, oil-free moisturizer that is specially formulated for the face uses color-enhancing ingredients, nourishing emollients, and broad spectrum sunscreen to deliver flawless, natural looking color to the skin while keeping it hydrated and protected from everyday exposure to the sun. Applying at least once a day wil",
+          "rel": 1
+        },
+        {
+          "product_id": "B002NZVONW",
+          "name": "NARS Sheer Matte Foundation, Deauville",
+          "category": "cosmetics",
+          "price": 68.0,
+          "description": "An oil-free, soft matte-finish foundation with sheer, buildable coverage that controls oil and shine throughout the day. Replete with skincare benefits and the NARS Complexion Brightening Formula, skin is more luminous, softer and smoother. Used daily, Sheer Matte Foundation improves skin brightness, radiance and texture. For normal to oily skin types.",
+          "rel": 0
+        },
+        {
+          "product_id": "B01IA99GSO",
+          "name": "Pretty Feet & Hands Exfoliant Rough Skin Remover 3 oz (Pack of 5)",
+          "category": "cosmetics",
+          "price": 39.06,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B01KQNJCNG",
+          "name": "Gone in Sixty Seconds Instant Wrinkle Eraser",
+          "category": "cosmetics",
+          "price": 20.89,
+          "description": "What it is: Give us 15 seconds and we will give you 15 years. Gone In 60 Seconds is a powerful formula that activates on contact to visibly erase fine lines and deep wrinkles in just seconds.",
+          "rel": 0
+        },
+        {
+          "product_id": "B00A991ESO",
+          "name": "Revlon Nearly Naked Pressed Powder No. 030 Medium for Women, 0.28 Ounce",
+          "category": "cosmetics",
+          "price": 9.99,
+          "description": "0.28 ounce powder.",
+          "rel": 0
+        },
+        {
+          "product_id": "B00DK7FX4S",
+          "name": "Aerin Rose Hand & Body Cream 0.5 oz - Deluxe Travel Size",
+          "category": "cosmetics",
+          "price": 15.98,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B098VDJWFT",
+          "name": "DevaCurl High Shine® Anti-Frizz Nourishing Oil, Bright Breeze, 1.7 fl. oz.",
+          "category": "cosmetics",
+          "price": 29.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B06XK1TWD3",
+          "name": "Imari Perfumed Skin Softener lot 4 pcs.",
+          "category": "perfume",
+          "price": 24.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0C52PWCV2",
+          "name": "Powder Foundation by Revlon, ColorStay Face Makeup, Longwearing, Oil Free, Fragrance Free, Noncomedogenic, Natural Ochre (290)",
+          "category": "perfume",
+          "price": 8.43,
+          "description": "A pressed powder unlike others, our ColorStay formula minimizes shine for a seamless finish-without drying or cracking-for up to 16 hours.",
+          "rel": 0
+        },
+        {
+          "product_id": "B0B6QWCZ4P",
+          "name": "Kiehl's Ultra Facial Moisturizer 250ml, 8.5 Fl Oz",
+          "category": "cosmetics",
+          "price": 60.0,
+          "description": "Ultra Facial Moisturizer Easily absorbed moisturizer. This moisturizer is readily absorbed, leaving the surface area soft and nurtured. The moisturizing effects of this formulation are continued beneath the surface layers for daytime or anytime moisturizing and texturizing of the skin.",
+          "rel": 1
+        },
+        {
+          "product_id": "B0BQX3NNX8",
+          "name": "KEVIN MURPHY Smooth Again Wash and Rinse 8.4 Fl Oz with pH Labs Smooth Perfect Mask 10 ml",
+          "category": "cosmetics",
+          "price": 58.0,
+          "description": "PH Labs Smooth Perfect Mask: PH Labs Smooth Perfect Mask has taming and repluming effect taming mask for frizzy unruly hair enriched with monoi oil and magnolia extract. It is deeply active which eliminates fizziness and leaves hair silky and scented. Only apply towel-dried hair and massage and process for 3 to 5 minutes, and then rinse. Smooth Again Wash: You can fight frizz and tame unruly tresses with our Smooth Again Wash for fine hair. This silky operator is infused with nourishing oils and",
+          "rel": 0
+        },
+        {
+          "product_id": "B01N0YBUU2",
+          "name": "ROLDAN Exfoliating Soap with Apricot Seeds for Deep Cleaning Skin 3.5oz by Roldan",
+          "category": "cosmetics",
+          "price": 10.88,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07MR3PWVL",
+          "name": "KEEP COOL Soothe Cream 50ml / 1.69 fl.oz. | Phyto Greenpair(TM) Cream | Repair & Calming | Fragrance Free |",
+          "category": "perfume",
+          "price": 6.9,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B071F78NNF",
+          "name": "Almay Clear Complexion Pressed Powder, Hypoallergenic, Cruelty Free, Oil Free, Fragrance Free, Dermatologist Tested",
+          "category": "perfume",
+          "price": 8.01,
+          "description": "Almay Clear Complexion Pressed Powder, helps absorb oil and clear and prevent blemishes and breakouts with a powerful dose of salicylic acid. It works great for oily, combination, and acne-prone skin.",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "cosmetics-11",
+      "category": "cosmetics",
+      "hook": "Người mới: Kem dưỡng ẩm ban đêm phục hồi da.",
+      "scenes": [
+        "Da mệt mỏi cuối ngày.",
+        "Thoa kem đêm, sáng da căng."
+      ],
+      "voiceover": "Da phục hồi khi bạn ngủ. Bắt đầu từ cái nhỏ nhất.",
+      "candidates": [
+        {
+          "product_id": "B01IA99GSO",
+          "name": "Pretty Feet & Hands Exfoliant Rough Skin Remover 3 oz (Pack of 5)",
+          "category": "cosmetics",
+          "price": 39.06,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07SGYM9X4",
+          "name": "SEBAMED Extreme Dry Skin Relief Treatment Shampoo with 5% Urea for Dry Itchy Scalp (200mL)",
+          "category": "cosmetics",
+          "price": 15.95,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B071F78NNF",
+          "name": "Almay Clear Complexion Pressed Powder, Hypoallergenic, Cruelty Free, Oil Free, Fragrance Free, Dermatologist Tested",
+          "category": "perfume",
+          "price": 8.01,
+          "description": "Almay Clear Complexion Pressed Powder, helps absorb oil and clear and prevent blemishes and breakouts with a powerful dose of salicylic acid. It works great for oily, combination, and acne-prone skin.",
+          "rel": 0
+        },
+        {
+          "product_id": "B01KQNJCNG",
+          "name": "Gone in Sixty Seconds Instant Wrinkle Eraser",
+          "category": "cosmetics",
+          "price": 20.89,
+          "description": "What it is: Give us 15 seconds and we will give you 15 years. Gone In 60 Seconds is a powerful formula that activates on contact to visibly erase fine lines and deep wrinkles in just seconds.",
+          "rel": 0
+        },
+        {
+          "product_id": "B097K5HRRM",
+          "name": "FantasyDay All-in-one Holiday Make up Gift Set | Makeup Kit for Women Full Kit Essential Starter Bundle Include Eyeshadow Palette Lipstick Blush Foundation Concealer Face Powder Mascara Lipgloss Brush",
+          "category": "cosmetics",
+          "price": 27.99,
+          "description": "FantasyDay Pro Makeup Gift Set will surprise you with countless combinations of colours and high quality products, from eyeshadow, highlighters, nail polish, professional brushes and even manicure tools! Whether beginner or already a makeup expert, this vanity case is an excellent choice for home use, salons or for making sure you look impeccable during your travels and vacations! Features: Individual container for each color. Suitable for a variety of skin tones; Convenient to use, more easily",
+          "rel": 0
+        },
+        {
+          "product_id": "B002NZVONW",
+          "name": "NARS Sheer Matte Foundation, Deauville",
+          "category": "cosmetics",
+          "price": 68.0,
+          "description": "An oil-free, soft matte-finish foundation with sheer, buildable coverage that controls oil and shine throughout the day. Replete with skincare benefits and the NARS Complexion Brightening Formula, skin is more luminous, softer and smoother. Used daily, Sheer Matte Foundation improves skin brightness, radiance and texture. For normal to oily skin types.",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BQX3NNX8",
+          "name": "KEVIN MURPHY Smooth Again Wash and Rinse 8.4 Fl Oz with pH Labs Smooth Perfect Mask 10 ml",
+          "category": "cosmetics",
+          "price": 58.0,
+          "description": "PH Labs Smooth Perfect Mask: PH Labs Smooth Perfect Mask has taming and repluming effect taming mask for frizzy unruly hair enriched with monoi oil and magnolia extract. It is deeply active which eliminates fizziness and leaves hair silky and scented. Only apply towel-dried hair and massage and process for 3 to 5 minutes, and then rinse. Smooth Again Wash: You can fight frizz and tame unruly tresses with our Smooth Again Wash for fine hair. This silky operator is infused with nourishing oils and",
+          "rel": 0
+        },
+        {
+          "product_id": "B00DK7FX4S",
+          "name": "Aerin Rose Hand & Body Cream 0.5 oz - Deluxe Travel Size",
+          "category": "cosmetics",
+          "price": 15.98,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B06XK1TWD3",
+          "name": "Imari Perfumed Skin Softener lot 4 pcs.",
+          "category": "perfume",
+          "price": 24.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B09NXPFFQN",
+          "name": "Jergens Natural Glow Face Fair to Medium with Jergens Natural Glow Firming Fair to Medium",
+          "category": "cosmetics",
+          "price": 20.46,
+          "description": "Sun protected skin is healthy skin, and a safe, natural looking glow is possible with Jergens Natural Glow Oil-Free Daily Moisturizer for Face with Broad Spectrum SPF 20. This lightweight, oil-free moisturizer that is specially formulated for the face uses color-enhancing ingredients, nourishing emollients, and broad spectrum sunscreen to deliver flawless, natural looking color to the skin while keeping it hydrated and protected from everyday exposure to the sun. Applying at least once a day wil",
+          "rel": 0
+        },
+        {
+          "product_id": "B08VLX2VZ2",
+          "name": "Alba Botanica Hemp Soothing Serum, 1 oz",
+          "category": "cosmetics",
+          "price": 5.28,
+          "description": "This calming concentrate absorbs quickly for an added boost of skin balancing hydration to supplement your favorite moisturizer. Formulated for sensitive skin with cold-pressed hemp seed oil and aloe vera, the lightweight, silky solution helps soothe skin for a brighter overall complexion & a radiant, healthy-looking glow.",
+          "rel": 1
+        },
+        {
+          "product_id": "B00N4LMZZK",
+          "name": "Cathy Doll L-Glutathione Magic Cream SPF 50 Whitening Sunscreen 138ml",
+          "category": "cosmetics",
+          "price": 14.99,
+          "description": "Extend the flawless, smooth complexion from face to the whole body. This super, magic cream is formulated with an additional 30% L-Gluthathione to brighten skin tones and hydrate skin. L-Gluthathione is known to effectively repair and restore skin, and prevent premature aging. Your body can now enjoy the full benefits of BB cream just like your face. To create a flawless beautiful skin, Cathy Doll L-Gluthathione Magic Cream provides high permeability with miraculous charm. Natural plant extracts",
+          "rel": 0
+        },
+        {
+          "product_id": "B0B6QWCZ4P",
+          "name": "Kiehl's Ultra Facial Moisturizer 250ml, 8.5 Fl Oz",
+          "category": "cosmetics",
+          "price": 60.0,
+          "description": "Ultra Facial Moisturizer Easily absorbed moisturizer. This moisturizer is readily absorbed, leaving the surface area soft and nurtured. The moisturizing effects of this formulation are continued beneath the surface layers for daytime or anytime moisturizing and texturizing of the skin.",
+          "rel": 1
+        }
+      ]
+    },
+    {
+      "script_id": "health-08",
+      "category": "health",
+      "hook": "Người mới: Vitamin tổng hợp cho người ăn thất thường.",
+      "scenes": [
+        "Bữa ăn vội, thiếu chất.",
+        "Viên vitamin bù phần thiếu."
+      ],
+      "voiceover": "Ăn đủ trước, viên uống chỉ bù đắp. Bắt đầu từ cái nhỏ nhất.",
+      "candidates": [
+        {
+          "product_id": "B002IRZKIK",
+          "name": "SOLARAY Calcium & Magnesium Citrate 2:1 Ratio w/Vitamin D-3, Healthy Bones, Muscle & Nervous System Support, High Absorption 180 Capsules",
+          "category": "health",
+          "price": 18.99,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B0C4V9Y9VB",
+          "name": "Caltrate Chewables 600 Plus D3 Plus Minerals Calcium Vitamin D Supplement, Cherry, Orange And Fruit Punch - 155 Count",
+          "category": "health",
+          "price": 15.72,
+          "description": "Caltrate Chewables 600 Plus D3 Plus Minerals Calcium and Vitamin D Supplement contains a formula of calcium with vitamin D for bone strength, plus collagen-supporting minerals (3) to help your bones stay flexible. (2) Each bone supplement contains 600 mg of calcium carbonate, a concentrated form of calcium, to support healthy bones and muscles. (2) In addition to calcium, each mineral supplement contains key essential minerals like zinc, copper and manganese to help support collagen production t",
+          "rel": 1
+        },
+        {
+          "product_id": "B01LYS06EF",
+          "name": "Life Extension Bio-Curcumin Elite 400 mg 60 Vegetarian Capsules (2 Pack)",
+          "category": "health",
+          "price": 46.98,
+          "description": "Life Extension Bio-Curcumin Elite protects free curcuminoids from conjugation by combining curcumin with fenugreek fibers. Doing so produces more bioavailability and tissue distribution of free curcuminoids than unformulated curcumin, and they last much longer in the bloodstream. That translates into more comprehensive whole-body health support from a curcumin supplement.",
+          "rel": 0
+        },
+        {
+          "product_id": "B00840399W",
+          "name": "Nutricology ZenMind - GABA, L-Theanine, Stress Relief and Sleep Support - 120 Vegetarian Capsules",
+          "category": "health",
+          "price": 59.69,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BXGS2BZY",
+          "name": "(20 Days) Heblis Good-Night S 20 Sticks, Stress Relief Supplement, Sleep Supplement, GABA, L-Theanine, Magnesium, Plant Based Amino-Acid",
+          "category": "health",
+          "price": 14.9,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B09XVMNX68",
+          "name": "Nature Made Vitamin B12 500 mcg, Dietary Supplement for Energy Metabolism Support, 200 Tablets, 200 Day Supply",
+          "category": "health",
+          "price": 18.09,
+          "description": "Product Description Nature Made Vitamin B12 500 mcg Tablets help break down food into energy that your body can use all day long. Sourced from high quality ingredients, this gluten free B12 supplement is a dietary supplement that has no color added, no artificial flavors and no preservatives. This Nature Made B12 500 mcg supplement helps support energy metabolism(1). B12 vitamins are important for vegetarians and vegans who may not consume enough from diet alone. Adults take one of these Vitamin",
+          "rel": 1
+        },
+        {
+          "product_id": "B0B1236V1Q",
+          "name": "Mushroom Revival, Organic, Calm Reishi Tincture, 2 Fluid Ounces, Non-GMO, Vegan, Kosher, Gluten Free, Keto, Dairy Free",
+          "category": "health",
+          "price": 34.95,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B01N7C1HZS",
+          "name": "Optimox Iodoral 12.5 mg - Original High Potency Lugol Solution Iodine Nutritional Supplement - Energy and Thyroid Support - 180 Tablets​",
+          "category": "health",
+          "price": 68.89,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BR2P19BK",
+          "name": "Celltrient Strength Drink Mix, Lemon, 14 Count",
+          "category": "health",
+          "price": 14.99,
+          "description": "Take care of the cells that take care of you. Celltrient Cellular Nutrition. A new range of supplements and beverages formulated with targeted cellular nutrients to help fight key sources of age-associated cellular decline and promote cell health.REWRITING THE RULES OF CELL AGING Did you know that your cells could be aging you? Science shows cellular health plays a key role in why and how we age. Celltrient provides cellular nutrients that target deep inside cells to help renew key natural proce",
+          "rel": 0
+        },
+        {
+          "product_id": "B0030JCRNQ",
+          "name": "ACU-Life Pill Crusher and Storage Container ?Grinds Tablets into Powder",
+          "category": "health",
+          "price": 6.99,
+          "description": "Pill crusher effortlessly turns tablets into powder, making it easier to take medication. It has built-in pill compartments for storage. Acu-Life is a world leader for innovative self-care products. For over 35 years Acu-Life has designed and developed self-care products that positively impact the lives of people throughout the world.",
+          "rel": 0
+        },
+        {
+          "product_id": "B078SH13CY",
+          "name": "Nootropics Depot Cognizin Citicoline Powder | 60 Grams | Choline Supplement | Brain Health Supplement | Supports Memory and Cognitive Function | Supports Attention, Focus and Recall",
+          "category": "health",
+          "price": 74.99,
+          "description": "",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "health-09",
+      "category": "health",
+      "hook": "Quà tặng: Vitamin tổng hợp cho người ăn thất thường.",
+      "scenes": [
+        "Bữa ăn vội, thiếu chất.",
+        "Viên vitamin bù phần thiếu."
+      ],
+      "voiceover": "Ăn đủ trước, viên uống chỉ bù đắp. Gói lại là thành món quà tinh tế.",
+      "candidates": [
+        {
+          "product_id": "B00840399W",
+          "name": "Nutricology ZenMind - GABA, L-Theanine, Stress Relief and Sleep Support - 120 Vegetarian Capsules",
+          "category": "health",
+          "price": 59.69,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B097K5HRRM",
+          "name": "FantasyDay All-in-one Holiday Make up Gift Set | Makeup Kit for Women Full Kit Essential Starter Bundle Include Eyeshadow Palette Lipstick Blush Foundation Concealer Face Powder Mascara Lipgloss Brush",
+          "category": "cosmetics",
+          "price": 27.99,
+          "description": "FantasyDay Pro Makeup Gift Set will surprise you with countless combinations of colours and high quality products, from eyeshadow, highlighters, nail polish, professional brushes and even manicure tools! Whether beginner or already a makeup expert, this vanity case is an excellent choice for home use, salons or for making sure you look impeccable during your travels and vacations! Features: Individual container for each color. Suitable for a variety of skin tones; Convenient to use, more easily",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BR2P19BK",
+          "name": "Celltrient Strength Drink Mix, Lemon, 14 Count",
+          "category": "health",
+          "price": 14.99,
+          "description": "Take care of the cells that take care of you. Celltrient Cellular Nutrition. A new range of supplements and beverages formulated with targeted cellular nutrients to help fight key sources of age-associated cellular decline and promote cell health.REWRITING THE RULES OF CELL AGING Did you know that your cells could be aging you? Science shows cellular health plays a key role in why and how we age. Celltrient provides cellular nutrients that target deep inside cells to help renew key natural proce",
+          "rel": 0
+        },
+        {
+          "product_id": "B00WX2CO6G",
+          "name": "Andaz Press Photo Personalized Thank You Favor Gift Tags, Heart, Modern Style, 30-Pack - Custom Made Any Image",
+          "category": "health",
+          "price": 15.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B01N7C1HZS",
+          "name": "Optimox Iodoral 12.5 mg - Original High Potency Lugol Solution Iodine Nutritional Supplement - Energy and Thyroid Support - 180 Tablets​",
+          "category": "health",
+          "price": 68.89,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B078SH13CY",
+          "name": "Nootropics Depot Cognizin Citicoline Powder | 60 Grams | Choline Supplement | Brain Health Supplement | Supports Memory and Cognitive Function | Supports Attention, Focus and Recall",
+          "category": "health",
+          "price": 74.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B09MBKKT8M",
+          "name": "CAROLINA HERRERA GOOD GIRL 3 PCS MINI SET: GOOD GIRL 0.24 OZ EAU DE PARFUM + GOOD GIRL SUPREME 0.24 OZ EAU DE PARFUM + GOOD GIRL LEGERE 0.24 OZ EAU DE PARFUM (INDIVIDUALLY BOXED)",
+          "category": "perfume",
+          "price": 89.95,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B002IRZKIK",
+          "name": "SOLARAY Calcium & Magnesium Citrate 2:1 Ratio w/Vitamin D-3, Healthy Bones, Muscle & Nervous System Support, High Absorption 180 Capsules",
+          "category": "health",
+          "price": 18.99,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B09XVMNX68",
+          "name": "Nature Made Vitamin B12 500 mcg, Dietary Supplement for Energy Metabolism Support, 200 Tablets, 200 Day Supply",
+          "category": "health",
+          "price": 18.09,
+          "description": "Product Description Nature Made Vitamin B12 500 mcg Tablets help break down food into energy that your body can use all day long. Sourced from high quality ingredients, this gluten free B12 supplement is a dietary supplement that has no color added, no artificial flavors and no preservatives. This Nature Made B12 500 mcg supplement helps support energy metabolism(1). B12 vitamins are important for vegetarians and vegans who may not consume enough from diet alone. Adults take one of these Vitamin",
+          "rel": 1
+        },
+        {
+          "product_id": "B0C4V9Y9VB",
+          "name": "Caltrate Chewables 600 Plus D3 Plus Minerals Calcium Vitamin D Supplement, Cherry, Orange And Fruit Punch - 155 Count",
+          "category": "health",
+          "price": 15.72,
+          "description": "Caltrate Chewables 600 Plus D3 Plus Minerals Calcium and Vitamin D Supplement contains a formula of calcium with vitamin D for bone strength, plus collagen-supporting minerals (3) to help your bones stay flexible. (2) Each bone supplement contains 600 mg of calcium carbonate, a concentrated form of calcium, to support healthy bones and muscles. (2) In addition to calcium, each mineral supplement contains key essential minerals like zinc, copper and manganese to help support collagen production t",
+          "rel": 1
+        },
+        {
+          "product_id": "B0831T9Q4P",
+          "name": "PLASTICPRO Disposable Round Crystal Clear Serving Bowls With Lids Party Snack or Salad Bowl, Plastic Clear Chip Bowls, Party Snack Bowls, Candy Dish, Salad (2, 150 OUNCE)",
+          "category": "health",
+          "price": 16.99,
+          "description": "Plasticpro Disposable Round Crystal Clear Serving Bowls With Lids Party Snack or Salad Bowl, Plastic Clear Chip Bowls, Party Snack Bowls, Candy Dish, Salad",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BXGS2BZY",
+          "name": "(20 Days) Heblis Good-Night S 20 Sticks, Stress Relief Supplement, Sleep Supplement, GABA, L-Theanine, Magnesium, Plant Based Amino-Acid",
+          "category": "health",
+          "price": 14.9,
+          "description": "",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "health-10",
+      "category": "health",
+      "hook": "Tiết kiệm: Vitamin tổng hợp cho người ăn thất thường.",
+      "scenes": [
+        "Bữa ăn vội, thiếu chất.",
+        "Viên vitamin bù phần thiếu."
+      ],
+      "voiceover": "Ăn đủ trước, viên uống chỉ bù đắp. Chọn bản vừa túi tiền, vẫn đủ chất.",
+      "candidates": [
+        {
+          "product_id": "B01N7C1HZS",
+          "name": "Optimox Iodoral 12.5 mg - Original High Potency Lugol Solution Iodine Nutritional Supplement - Energy and Thyroid Support - 180 Tablets​",
+          "category": "health",
+          "price": 68.89,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0C4V9Y9VB",
+          "name": "Caltrate Chewables 600 Plus D3 Plus Minerals Calcium Vitamin D Supplement, Cherry, Orange And Fruit Punch - 155 Count",
+          "category": "health",
+          "price": 15.72,
+          "description": "Caltrate Chewables 600 Plus D3 Plus Minerals Calcium and Vitamin D Supplement contains a formula of calcium with vitamin D for bone strength, plus collagen-supporting minerals (3) to help your bones stay flexible. (2) Each bone supplement contains 600 mg of calcium carbonate, a concentrated form of calcium, to support healthy bones and muscles. (2) In addition to calcium, each mineral supplement contains key essential minerals like zinc, copper and manganese to help support collagen production t",
+          "rel": 1
+        },
+        {
+          "product_id": "B09XVMNX68",
+          "name": "Nature Made Vitamin B12 500 mcg, Dietary Supplement for Energy Metabolism Support, 200 Tablets, 200 Day Supply",
+          "category": "health",
+          "price": 18.09,
+          "description": "Product Description Nature Made Vitamin B12 500 mcg Tablets help break down food into energy that your body can use all day long. Sourced from high quality ingredients, this gluten free B12 supplement is a dietary supplement that has no color added, no artificial flavors and no preservatives. This Nature Made B12 500 mcg supplement helps support energy metabolism(1). B12 vitamins are important for vegetarians and vegans who may not consume enough from diet alone. Adults take one of these Vitamin",
+          "rel": 1
+        },
+        {
+          "product_id": "B01LYS06EF",
+          "name": "Life Extension Bio-Curcumin Elite 400 mg 60 Vegetarian Capsules (2 Pack)",
+          "category": "health",
+          "price": 46.98,
+          "description": "Life Extension Bio-Curcumin Elite protects free curcuminoids from conjugation by combining curcumin with fenugreek fibers. Doing so produces more bioavailability and tissue distribution of free curcuminoids than unformulated curcumin, and they last much longer in the bloodstream. That translates into more comprehensive whole-body health support from a curcumin supplement.",
+          "rel": 0
+        },
+        {
+          "product_id": "B002IRZKIK",
+          "name": "SOLARAY Calcium & Magnesium Citrate 2:1 Ratio w/Vitamin D-3, Healthy Bones, Muscle & Nervous System Support, High Absorption 180 Capsules",
+          "category": "health",
+          "price": 18.99,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B0BR2P19BK",
+          "name": "Celltrient Strength Drink Mix, Lemon, 14 Count",
+          "category": "health",
+          "price": 14.99,
+          "description": "Take care of the cells that take care of you. Celltrient Cellular Nutrition. A new range of supplements and beverages formulated with targeted cellular nutrients to help fight key sources of age-associated cellular decline and promote cell health.REWRITING THE RULES OF CELL AGING Did you know that your cells could be aging you? Science shows cellular health plays a key role in why and how we age. Celltrient provides cellular nutrients that target deep inside cells to help renew key natural proce",
+          "rel": 0
+        },
+        {
+          "product_id": "B00840399W",
+          "name": "Nutricology ZenMind - GABA, L-Theanine, Stress Relief and Sleep Support - 120 Vegetarian Capsules",
+          "category": "health",
+          "price": 59.69,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BXGS2BZY",
+          "name": "(20 Days) Heblis Good-Night S 20 Sticks, Stress Relief Supplement, Sleep Supplement, GABA, L-Theanine, Magnesium, Plant Based Amino-Acid",
+          "category": "health",
+          "price": 14.9,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0030JCRNQ",
+          "name": "ACU-Life Pill Crusher and Storage Container ?Grinds Tablets into Powder",
+          "category": "health",
+          "price": 6.99,
+          "description": "Pill crusher effortlessly turns tablets into powder, making it easier to take medication. It has built-in pill compartments for storage. Acu-Life is a world leader for innovative self-care products. For over 35 years Acu-Life has designed and developed self-care products that positively impact the lives of people throughout the world.",
+          "rel": 0
+        },
+        {
+          "product_id": "B078SH13CY",
+          "name": "Nootropics Depot Cognizin Citicoline Powder | 60 Grams | Choline Supplement | Brain Health Supplement | Supports Memory and Cognitive Function | Supports Attention, Focus and Recall",
+          "category": "health",
+          "price": 74.99,
+          "description": "",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "health-11",
+      "category": "health",
+      "hook": "Người mới: Thảm yoga tại nhà cho người mới.",
+      "scenes": [
+        "Tập sàn cứng, đau đầu gối.",
+        "Thảm êm, tư thế vững."
+      ],
+      "voiceover": "Bắt đầu nhẹ, đều mới thắng. Bắt đầu từ cái nhỏ nhất.",
+      "candidates": [
+        {
+          "product_id": "B07L4ZDPD4",
+          "name": "Body Back Manual Massage Roller Ball, Roller Massager, Self Massager, Lacrosse Ball Massager, Back Massage Tool, Self Massage Ball for Sore Muscle & Joint Pain (Blue)",
+          "category": "health",
+          "price": 6.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0B1236V1Q",
+          "name": "Mushroom Revival, Organic, Calm Reishi Tincture, 2 Fluid Ounces, Non-GMO, Vegan, Kosher, Gluten Free, Keto, Dairy Free",
+          "category": "health",
+          "price": 34.95,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B08PFYDC1J",
+          "name": "CRZ YOGA Women's Long Sleeves Workout Shirts Quick Dry Running Clothes Mesh Back Athletic Yoga Tops Loose Fit",
+          "category": "fashion",
+          "price": 18.2,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B01N7I77HK",
+          "name": "AquaTeak Patented 24\" Asia Teak & Stainless Shower Bench with Shelf",
+          "category": "health",
+          "price": 239.95,
+          "description": "Dimensions: 24\" x 14\" x 18\" Weight: 27.5 lbs (Patented) This teak bench, complete with stainless steel accents, is the perfect teak shower seat. The extended length makes this teak shower stool convenient for use indoors or outdoors, with plenty of seating or storage space. Complete with a stainless steel accented shelf and rubber padded feet, the teak shower bench is both functional and beautiful in any location. Handcrafted using sustainably harvested solid wood, we are so confident that you w",
+          "rel": 0
+        },
+        {
+          "product_id": "B0C4L5Y711",
+          "name": "InvoSpa Shiatsu Back Shoulder and Neck Massager with Heat - Deep Tissue Kneading Pillow Massage - Back Massager, Shoulder Massager, Electric Full Body Massager Gift - Massagers for Neck and Back",
+          "category": "health",
+          "price": 49.97,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B00IELVYK2",
+          "name": "Imak A10166 Mouse Wrist Cushion, Gray",
+          "category": "health",
+          "price": 17.5,
+          "description": "Designed by an orthopedic surgeon to help prevent carpal tunnel syndrome. Features ergoBeadsTM, which massage and support wrists in correct ergonomic position. Conforms to any mouse. Cool, comfortable and washable for easy care. Latex free.",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BVMLJTFS",
+          "name": "Aoxjox Women's High Waist Workout Gym Vital Seamless Leggings Yoga Pants",
+          "category": "fashion",
+          "price": 26.99,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B099NGSNYC",
+          "name": "2 Pack 12 Inch Grab Bars,Grab Bars for Bathtubs and Showers,Shower Handles for Elderly,with Anti Slip Rubber Grip,304 Stainless Safety Bars for Howers and Walls",
+          "category": "health",
+          "price": 21.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B08K8SVMNJ",
+          "name": "Massage Knife for Muscle Pain Relief – Polished Stainless Steel with Case - Professional Muscle Scraper for Gua Sha, Myofascial Release, Scraping Massage, Physical Therapy & IASTM (T6)",
+          "category": "health",
+          "price": 12.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B00VMGV2DK",
+          "name": "DAWGS Women's Loudmouth Patterns Z Sandals | Lightweight | Ultra Soft | Arch Support | All Day Comfort",
+          "category": "health",
+          "price": 39.99,
+          "description": "The LoudMouth Z is DAWGS' most popular sandal in LoudMouth patterns! Getting its name from the \"Z\" strap pattern across the top of the shoe, this sandal was built for lasting comfort and arch support. Features include a massaging foot-bed, UltraThick sole and super lightweight design. The EVA material is odor resistant, non-marking, and extremely easy to clean. DAWGS Z's are open, airy and easy to slip on, making this sandal your perfect spring and summer staple. A great alternative to your aver",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BZ2KJ9JY",
+          "name": "Essential Oils Set - 10pc Organic Aromatherapy Oil in Portable Bag - Diffusers, Humidifiers, Yoga Room, Massages, Candle Making, Soaps - Peppermint, Tea Tree, Lavender, Eucalyptus, Lemongrass (10mL)",
+          "category": "health",
+          "price": 19.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B08LWYTPNB",
+          "name": "Lavender Relaxation Massage Oil with Massage Roller Ball - No Stain 100% Natural Blend of Spa Quality Oils for Calming, Aromatic, Soothing Massage Therapy",
+          "category": "health",
+          "price": 16.95,
+          "description": "",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "perfume-08",
+      "category": "perfume",
+      "hook": "Người mới: Mùi hương vanilla ngọt cho mùa đông.",
+      "scenes": [
+        "Gió lạnh, người co ro.",
+        "Hương vanilla ấm như ôm."
+      ],
+      "voiceover": "Mùa đông cần một mùi ấm. Bắt đầu từ cái nhỏ nhất.",
+      "candidates": [
+        {
+          "product_id": "B00NA4K3E6",
+          "name": "Shay & Blue Miniatures 5x10ml Fragrances",
+          "category": "perfume",
+          "price": 48.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B09C1RMC6Y",
+          "name": "Zara NIGHT POUR HOMME II NIGHT POUR HOMME III EDP 100 ML (3.4 FL. OZ) MEN'S LIMITED EDITION FRAGRANCE",
+          "category": "perfume",
+          "price": 62.62,
+          "description": "ZARA NIGHT POUR HOMME II + ZARA NIGHT POUR HOMME III EDP 100 ML (3.4 FL. OZ). EAU DE PARFUM DUO SET. THE SCENT REVEALS NOTES OF BERGAMOT, LAVENDER AND CEDAR (I) + CARDAMOM, IRIS AND AMBER (II).",
+          "rel": 0
+        },
+        {
+          "product_id": "B086H1VGC9",
+          "name": "instayum Women's Perfume Spray - Bubbly Berry, 1.7 oz 50 mL - Darling and Delectable Fragrance with the Notes of Champagne and Frozen Raspberry - Tru Fragrance & Beauty",
+          "category": "perfume",
+          "price": 27.99,
+          "description": "instayum is a fragrance made for Foodies who appreciate the delicacies of a good bite. This fragrance translates the foodie experience into a fine fragrance with the notes of Champagne and Frozen Raspberry.",
+          "rel": 0
+        },
+        {
+          "product_id": "B09FWCYD43",
+          "name": "Bath & Body Works Midsummer Dream Signature Collection Fragrance Mist 8 Fl Oz (Midsummer Dream)",
+          "category": "perfume",
+          "price": 18.99,
+          "description": "What it smells like: the moment when bright beach days fade into dreamy starlit nights Fragrance notes: salted pear, fresh nectarine and seaside lily.",
+          "rel": 0
+        },
+        {
+          "product_id": "B09MBKKT8M",
+          "name": "CAROLINA HERRERA GOOD GIRL 3 PCS MINI SET: GOOD GIRL 0.24 OZ EAU DE PARFUM + GOOD GIRL SUPREME 0.24 OZ EAU DE PARFUM + GOOD GIRL LEGERE 0.24 OZ EAU DE PARFUM (INDIVIDUALLY BOXED)",
+          "category": "perfume",
+          "price": 89.95,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B0B354J9G5",
+          "name": "Bath & Body Works Coconut Candy Apple Duo - Fine Fragrance Mist and Body Cream - Full Size",
+          "category": "perfume",
+          "price": 34.3,
+          "description": "Fine Fragrance Mist and Body Cream Set",
+          "rel": 1
+        },
+        {
+          "product_id": "B072N95X6P",
+          "name": "Vanilla by Body Fantasies, 3 Pack 8 oz Fragrance Body Spray for Women",
+          "category": "perfume",
+          "price": 27.99,
+          "description": "Body Fantasies Signature Vanilla by Parfums de Coeur is a Floral Fruity Gourmand fragrance for women launched during the 2000's. The fragrance features vanilla, jasmine, apple and musk.",
+          "rel": 2
+        },
+        {
+          "product_id": "B07X1TK3VS",
+          "name": "VIROCHEMISTRY Pheromones For Women (Elixir) - Elegant, Ultra Strength Organic Fragrance Body Perfume (1 Fl. Oz)",
+          "category": "perfume",
+          "price": 29.8,
+          "description": "The Most Amazingly Effective and Fantastic Smelling Women Pheromone Perfume with Human Pheromones Available Anywhere, Hands Down. “Elixir” – A Uniquely Blended Scent with Hints of Green Mandarin, Water Jasmine, Fiery Ginger Lily, Salted Vanilla, Sandalwood, Cashmere, and Ambergris. ViroChemistry Pheromone Perfume for Women utilizes a formula proven in our Los Angeles based laboratory to not only have an enticing scent but was also designed to specifically target a Man's attraction receptors with",
+          "rel": 1
+        },
+        {
+          "product_id": "B07SJCPZ3D",
+          "name": "Jafra Adorisse Night Eau de Parfum The NIght Perfum For Womens",
+          "category": "perfume",
+          "price": 19.99,
+          "description": "The night begins with your arrival in this intoxicating scent made for the night. Spellbinding notes of Bergamot captivate his senses while the whisper of Neroli and the addictive haze of creamy white chocolate have them hanging on your every word. Linger to the dawn in the beautifully bold Adorisse Night. Eau de Parfum. | 1.7 fl. oz.",
+          "rel": 1
+        },
+        {
+          "product_id": "B01G9SEDAE",
+          "name": "Victoria's Secret Fantasies Coconut Sky Fragrance Mist",
+          "category": "perfume",
+          "price": 49.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07FRC49R4",
+          "name": "Estee Lauder Youth-Dew Rich Luxuries 2 Pcs Gift set (Perfume & Body satinee)",
+          "category": "perfume",
+          "price": 65.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B01BNHLX3G",
+          "name": "JE T'AIME (ELIXIR) - Eau de parfum for Women - 3.4 oz",
+          "category": "perfume",
+          "price": 17.95,
+          "description": "Let yourself be tempted by the fruity explosion of Je T'aime Elixir followed by generous notes combining the sweetness of the rose and the strength of black tea. TOP NOTES: Black cherry, bergamot, red berries, almond HEART NOTES: Bulgarian Rose, Turkish Rose, Black Tea BASE NOTES: Anise, Tonka Bean, Vanilla, Iris, Patchouli Volume: 100 ml. Composition: Alcohol Denat. , PARFUM (FRAGRANCE) AQUA (WATER) BENZYL ALCOHOL CITRAL CITRONELLOL COUMARIN EUGENOL GERANIOL LIMONENE LINALOOL. After opening: 36",
+          "rel": 2
+        },
+        {
+          "product_id": "B08K97DCYR",
+          "name": "Warm Vanilla Sugar Fine Fragrance Mist Gold 2020",
+          "category": "perfume",
+          "price": 12.61,
+          "description": "A cozy, enveloping, irresistible blend of vanilla, white orchid & sparkling sugar",
+          "rel": 2
+        },
+        {
+          "product_id": "B07R7YWQKW",
+          "name": "Armáf Täg Hïm Colognė For Men 3.4 oz Eau De Toilette Spray",
+          "category": "perfume",
+          "price": 24.84,
+          "description": "Tag Him is an eau de toilette for men from our extensive fragrance selections. It is a warm masculine fragrance that has spicy notes with woody undertones. There is a hint of fresh citruses and mint in the aroma. The spice and wood make this fragrance rich and warm, while citruses lend a coolness to balance out the aroma. Top Notes: Pink Pepper, Lemon, Grapefruit, Bergamot Middle Notes: Mint, Ginger, Nutmeg Base Notes: Tobacco, Leather, Vetiver",
+          "rel": 0
+        },
+        {
+          "product_id": "B08M5JJ1G4",
+          "name": "HAIKU EAU DE PARFUM SPRAY CHRISTMAS TREE EDITION LIMITED 2.5 OZ",
+          "category": "perfume",
+          "price": 19.05,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B01JXQFEDO",
+          "name": "SWEET CINNAMON PUMPKIN Fine Fragrance Mist 8 fl oz / 236 mL for 2015",
+          "category": "perfume",
+          "price": 13.9,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B00XYMCRA2",
+          "name": "2 oz, Light Gold - Bargz Perfume - Angel Gold Body Oil For Women by Victoria's Secret Scented Fragrance",
+          "category": "perfume",
+          "price": 13.99,
+          "description": "",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "perfume-09",
+      "category": "perfume",
+      "hook": "Quà tặng: Mùi hương vanilla ngọt cho mùa đông.",
+      "scenes": [
+        "Gió lạnh, người co ro.",
+        "Hương vanilla ấm như ôm."
+      ],
+      "voiceover": "Mùa đông cần một mùi ấm. Gói lại là thành món quà tinh tế.",
+      "candidates": [
+        {
+          "product_id": "B01LF8FVQS",
+          "name": "Linha Humor Natura - Agua de Colonia Masculina Humor a Dois (Humor 2) 75 Ml - (Natura Mood Collection - Mood For Two (Mood 2) Eau De Cologne For Men 2.53 Fl Oz)",
+          "category": "perfume",
+          "price": 37.7,
+          "description": "Espalhe Seu Humor. O Provocante Do Picante Envolvidos Por Notas Amadeiradas Com Um Toque De Breu Branco E Priprioca, Ingredientes Naturais Da Biodiversidade Brasileira. Porque Se Humor É Bom, Humor A Dois É Bom Demais!",
+          "rel": 0
+        },
+        {
+          "product_id": "B01BNHLX3G",
+          "name": "JE T'AIME (ELIXIR) - Eau de parfum for Women - 3.4 oz",
+          "category": "perfume",
+          "price": 17.95,
+          "description": "Let yourself be tempted by the fruity explosion of Je T'aime Elixir followed by generous notes combining the sweetness of the rose and the strength of black tea. TOP NOTES: Black cherry, bergamot, red berries, almond HEART NOTES: Bulgarian Rose, Turkish Rose, Black Tea BASE NOTES: Anise, Tonka Bean, Vanilla, Iris, Patchouli Volume: 100 ml. Composition: Alcohol Denat. , PARFUM (FRAGRANCE) AQUA (WATER) BENZYL ALCOHOL CITRAL CITRONELLOL COUMARIN EUGENOL GERANIOL LIMONENE LINALOOL. After opening: 36",
+          "rel": 2
+        },
+        {
+          "product_id": "B07FRC49R4",
+          "name": "Estee Lauder Youth-Dew Rich Luxuries 2 Pcs Gift set (Perfume & Body satinee)",
+          "category": "perfume",
+          "price": 65.0,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B08K97DCYR",
+          "name": "Warm Vanilla Sugar Fine Fragrance Mist Gold 2020",
+          "category": "perfume",
+          "price": 12.61,
+          "description": "A cozy, enveloping, irresistible blend of vanilla, white orchid & sparkling sugar",
+          "rel": 2
+        },
+        {
+          "product_id": "B072N95X6P",
+          "name": "Vanilla by Body Fantasies, 3 Pack 8 oz Fragrance Body Spray for Women",
+          "category": "perfume",
+          "price": 27.99,
+          "description": "Body Fantasies Signature Vanilla by Parfums de Coeur is a Floral Fruity Gourmand fragrance for women launched during the 2000's. The fragrance features vanilla, jasmine, apple and musk.",
+          "rel": 1
+        },
+        {
+          "product_id": "B07SJCPZ3D",
+          "name": "Jafra Adorisse Night Eau de Parfum The NIght Perfum For Womens",
+          "category": "perfume",
+          "price": 19.99,
+          "description": "The night begins with your arrival in this intoxicating scent made for the night. Spellbinding notes of Bergamot captivate his senses while the whisper of Neroli and the addictive haze of creamy white chocolate have them hanging on your every word. Linger to the dawn in the beautifully bold Adorisse Night. Eau de Parfum. | 1.7 fl. oz.",
+          "rel": 1
+        },
+        {
+          "product_id": "B00NA4K3E6",
+          "name": "Shay & Blue Miniatures 5x10ml Fragrances",
+          "category": "perfume",
+          "price": 48.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07F8JLNZW",
+          "name": "IDOLE LA NUIT BY GEMINA B GEPARLYS COLOGNE FOR MEN 3.0 OZ / 90 ML EAU DE TOILETTE SPRAY",
+          "category": "perfume",
+          "price": 49.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07YL4L81W",
+          "name": "TIFFANY & LOVE by Tiffany, EAU DE PARFUM SPRAY 1.7 OZ",
+          "category": "perfume",
+          "price": 87.14,
+          "description": "Tiffany & Love Eau de Parfum for Her is a woody floral fragrance, modern as well as feminine. Both pay tribute to modern love and share a common key element: the glaucous sequoia . This vibrant woody aroma unifies the two fragrances, in homage to the various ways in which love unites two people.",
+          "rel": 0
+        },
+        {
+          "product_id": "B07X1TK3VS",
+          "name": "VIROCHEMISTRY Pheromones For Women (Elixir) - Elegant, Ultra Strength Organic Fragrance Body Perfume (1 Fl. Oz)",
+          "category": "perfume",
+          "price": 29.8,
+          "description": "The Most Amazingly Effective and Fantastic Smelling Women Pheromone Perfume with Human Pheromones Available Anywhere, Hands Down. “Elixir” – A Uniquely Blended Scent with Hints of Green Mandarin, Water Jasmine, Fiery Ginger Lily, Salted Vanilla, Sandalwood, Cashmere, and Ambergris. ViroChemistry Pheromone Perfume for Women utilizes a formula proven in our Los Angeles based laboratory to not only have an enticing scent but was also designed to specifically target a Man's attraction receptors with",
+          "rel": 1
+        },
+        {
+          "product_id": "B0B354J9G5",
+          "name": "Bath & Body Works Coconut Candy Apple Duo - Fine Fragrance Mist and Body Cream - Full Size",
+          "category": "perfume",
+          "price": 34.3,
+          "description": "Fine Fragrance Mist and Body Cream Set",
+          "rel": 1
+        },
+        {
+          "product_id": "B01FTE3EWC",
+          "name": "EAU DE VACANCES eau de toilette (200ml) gilded alu natural spray by FRAGONARD 100% authentic original from PARIS FRANCE",
+          "category": "perfume",
+          "price": 65.0,
+          "description": "Eau des Vacances EAU DE TOILETTE , Limited edition A sun-drenched passport to fresh, feminine holidays, this eau de toilette zings with bergamot and mandarin head notes, radiates on a heart note of ginger, orange-flower, rose and bay, and is grounded on a base note of cedar and musk. A true summer fragrance…",
+          "rel": 0
+        },
+        {
+          "product_id": "B09MBKKT8M",
+          "name": "CAROLINA HERRERA GOOD GIRL 3 PCS MINI SET: GOOD GIRL 0.24 OZ EAU DE PARFUM + GOOD GIRL SUPREME 0.24 OZ EAU DE PARFUM + GOOD GIRL LEGERE 0.24 OZ EAU DE PARFUM (INDIVIDUALLY BOXED)",
+          "category": "perfume",
+          "price": 89.95,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B08M5JJ1G4",
+          "name": "HAIKU EAU DE PARFUM SPRAY CHRISTMAS TREE EDITION LIMITED 2.5 OZ",
+          "category": "perfume",
+          "price": 19.05,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B07R7YWQKW",
+          "name": "Armáf Täg Hïm Colognė For Men 3.4 oz Eau De Toilette Spray",
+          "category": "perfume",
+          "price": 24.84,
+          "description": "Tag Him is an eau de toilette for men from our extensive fragrance selections. It is a warm masculine fragrance that has spicy notes with woody undertones. There is a hint of fresh citruses and mint in the aroma. The spice and wood make this fragrance rich and warm, while citruses lend a coolness to balance out the aroma. Top Notes: Pink Pepper, Lemon, Grapefruit, Bergamot Middle Notes: Mint, Ginger, Nutmeg Base Notes: Tobacco, Leather, Vetiver",
+          "rel": 0
+        },
+        {
+          "product_id": "B00XYMCRA2",
+          "name": "2 oz, Light Gold - Bargz Perfume - Angel Gold Body Oil For Women by Victoria's Secret Scented Fragrance",
+          "category": "perfume",
+          "price": 13.99,
+          "description": "",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "perfume-10",
+      "category": "perfume",
+      "hook": "Tiết kiệm: Mùi hương vanilla ngọt cho mùa đông.",
+      "scenes": [
+        "Gió lạnh, người co ro.",
+        "Hương vanilla ấm như ôm."
+      ],
+      "voiceover": "Mùa đông cần một mùi ấm. Chọn bản vừa túi tiền, vẫn đủ chất.",
+      "candidates": [
+        {
+          "product_id": "B09C1RMC6Y",
+          "name": "Zara NIGHT POUR HOMME II NIGHT POUR HOMME III EDP 100 ML (3.4 FL. OZ) MEN'S LIMITED EDITION FRAGRANCE",
+          "category": "perfume",
+          "price": 62.62,
+          "description": "ZARA NIGHT POUR HOMME II + ZARA NIGHT POUR HOMME III EDP 100 ML (3.4 FL. OZ). EAU DE PARFUM DUO SET. THE SCENT REVEALS NOTES OF BERGAMOT, LAVENDER AND CEDAR (I) + CARDAMOM, IRIS AND AMBER (II).",
+          "rel": 0
+        },
+        {
+          "product_id": "B09FWCYD43",
+          "name": "Bath & Body Works Midsummer Dream Signature Collection Fragrance Mist 8 Fl Oz (Midsummer Dream)",
+          "category": "perfume",
+          "price": 18.99,
+          "description": "What it smells like: the moment when bright beach days fade into dreamy starlit nights Fragrance notes: salted pear, fresh nectarine and seaside lily.",
+          "rel": 0
+        },
+        {
+          "product_id": "B07SJCPZ3D",
+          "name": "Jafra Adorisse Night Eau de Parfum The NIght Perfum For Womens",
+          "category": "perfume",
+          "price": 19.99,
+          "description": "The night begins with your arrival in this intoxicating scent made for the night. Spellbinding notes of Bergamot captivate his senses while the whisper of Neroli and the addictive haze of creamy white chocolate have them hanging on your every word. Linger to the dawn in the beautifully bold Adorisse Night. Eau de Parfum. | 1.7 fl. oz.",
+          "rel": 1
+        },
+        {
+          "product_id": "B07X1TK3VS",
+          "name": "VIROCHEMISTRY Pheromones For Women (Elixir) - Elegant, Ultra Strength Organic Fragrance Body Perfume (1 Fl. Oz)",
+          "category": "perfume",
+          "price": 29.8,
+          "description": "The Most Amazingly Effective and Fantastic Smelling Women Pheromone Perfume with Human Pheromones Available Anywhere, Hands Down. “Elixir” – A Uniquely Blended Scent with Hints of Green Mandarin, Water Jasmine, Fiery Ginger Lily, Salted Vanilla, Sandalwood, Cashmere, and Ambergris. ViroChemistry Pheromone Perfume for Women utilizes a formula proven in our Los Angeles based laboratory to not only have an enticing scent but was also designed to specifically target a Man's attraction receptors with",
+          "rel": 1
+        },
+        {
+          "product_id": "B01JXQFEDO",
+          "name": "SWEET CINNAMON PUMPKIN Fine Fragrance Mist 8 fl oz / 236 mL for 2015",
+          "category": "perfume",
+          "price": 13.9,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B00NA4K3E6",
+          "name": "Shay & Blue Miniatures 5x10ml Fragrances",
+          "category": "perfume",
+          "price": 48.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07FRC49R4",
+          "name": "Estee Lauder Youth-Dew Rich Luxuries 2 Pcs Gift set (Perfume & Body satinee)",
+          "category": "perfume",
+          "price": 65.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B072N95X6P",
+          "name": "Vanilla by Body Fantasies, 3 Pack 8 oz Fragrance Body Spray for Women",
+          "category": "perfume",
+          "price": 27.99,
+          "description": "Body Fantasies Signature Vanilla by Parfums de Coeur is a Floral Fruity Gourmand fragrance for women launched during the 2000's. The fragrance features vanilla, jasmine, apple and musk.",
+          "rel": 2
+        },
+        {
+          "product_id": "B07CH3JRGR",
+          "name": "Nest Black Tulip Eau De Parfum ~ Travel Size Splash Top ~ 0.25 fl oz",
+          "category": "perfume",
+          "price": 21.45,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B09MBKKT8M",
+          "name": "CAROLINA HERRERA GOOD GIRL 3 PCS MINI SET: GOOD GIRL 0.24 OZ EAU DE PARFUM + GOOD GIRL SUPREME 0.24 OZ EAU DE PARFUM + GOOD GIRL LEGERE 0.24 OZ EAU DE PARFUM (INDIVIDUALLY BOXED)",
+          "category": "perfume",
+          "price": 89.95,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B086H1VGC9",
+          "name": "instayum Women's Perfume Spray - Bubbly Berry, 1.7 oz 50 mL - Darling and Delectable Fragrance with the Notes of Champagne and Frozen Raspberry - Tru Fragrance & Beauty",
+          "category": "perfume",
+          "price": 27.99,
+          "description": "instayum is a fragrance made for Foodies who appreciate the delicacies of a good bite. This fragrance translates the foodie experience into a fine fragrance with the notes of Champagne and Frozen Raspberry.",
+          "rel": 0
+        },
+        {
+          "product_id": "B01M6DODFW",
+          "name": "Victoria's Secret Scandalous Dare Fragrance Mist",
+          "category": "perfume",
+          "price": 39.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B08K97DCYR",
+          "name": "Warm Vanilla Sugar Fine Fragrance Mist Gold 2020",
+          "category": "perfume",
+          "price": 12.61,
+          "description": "A cozy, enveloping, irresistible blend of vanilla, white orchid & sparkling sugar",
+          "rel": 2
+        },
+        {
+          "product_id": "B09P6TC59D",
+          "name": "Bath & Body Works - Canyon – Men’s Collection -2- pc Bundle - Cologne - 3.4 fl oz and Mini Cologne - 0.5 fl oz. 2021",
+          "category": "perfume",
+          "price": 56.71,
+          "description": "Bath & Body Works - Canyon – Men’s Collection -2- pc Bundle - Cologne - 3.4 fl oz and Mini Cologne - 0.5 fl oz. 2021",
+          "rel": 0
+        },
+        {
+          "product_id": "B01FTE3EWC",
+          "name": "EAU DE VACANCES eau de toilette (200ml) gilded alu natural spray by FRAGONARD 100% authentic original from PARIS FRANCE",
+          "category": "perfume",
+          "price": 65.0,
+          "description": "Eau des Vacances EAU DE TOILETTE , Limited edition A sun-drenched passport to fresh, feminine holidays, this eau de toilette zings with bergamot and mandarin head notes, radiates on a heart note of ginger, orange-flower, rose and bay, and is grounded on a base note of cedar and musk. A true summer fragrance…",
+          "rel": 0
+        },
+        {
+          "product_id": "B01BNHLX3G",
+          "name": "JE T'AIME (ELIXIR) - Eau de parfum for Women - 3.4 oz",
+          "category": "perfume",
+          "price": 17.95,
+          "description": "Let yourself be tempted by the fruity explosion of Je T'aime Elixir followed by generous notes combining the sweetness of the rose and the strength of black tea. TOP NOTES: Black cherry, bergamot, red berries, almond HEART NOTES: Bulgarian Rose, Turkish Rose, Black Tea BASE NOTES: Anise, Tonka Bean, Vanilla, Iris, Patchouli Volume: 100 ml. Composition: Alcohol Denat. , PARFUM (FRAGRANCE) AQUA (WATER) BENZYL ALCOHOL CITRAL CITRONELLOL COUMARIN EUGENOL GERANIOL LIMONENE LINALOOL. After opening: 36",
+          "rel": 2
+        },
+        {
+          "product_id": "B00XYMCRA2",
+          "name": "2 oz, Light Gold - Bargz Perfume - Angel Gold Body Oil For Women by Victoria's Secret Scented Fragrance",
+          "category": "perfume",
+          "price": 13.99,
+          "description": "",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "perfume-11",
+      "category": "perfume",
+      "hook": "Người mới: Nước hoa unisex cho cặp đôi.",
+      "scenes": [
+        "Hai người cùng một mùi hương.",
+        "Áo khoác thoảng hương chung."
+      ],
+      "voiceover": "Mùi hương chung là kỷ niệm. Bắt đầu từ cái nhỏ nhất.",
+      "candidates": [
+        {
+          "product_id": "B09MBKKT8M",
+          "name": "CAROLINA HERRERA GOOD GIRL 3 PCS MINI SET: GOOD GIRL 0.24 OZ EAU DE PARFUM + GOOD GIRL SUPREME 0.24 OZ EAU DE PARFUM + GOOD GIRL LEGERE 0.24 OZ EAU DE PARFUM (INDIVIDUALLY BOXED)",
+          "category": "perfume",
+          "price": 89.95,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B01LF8FVQS",
+          "name": "Linha Humor Natura - Agua de Colonia Masculina Humor a Dois (Humor 2) 75 Ml - (Natura Mood Collection - Mood For Two (Mood 2) Eau De Cologne For Men 2.53 Fl Oz)",
+          "category": "perfume",
+          "price": 37.7,
+          "description": "Espalhe Seu Humor. O Provocante Do Picante Envolvidos Por Notas Amadeiradas Com Um Toque De Breu Branco E Priprioca, Ingredientes Naturais Da Biodiversidade Brasileira. Porque Se Humor É Bom, Humor A Dois É Bom Demais!",
+          "rel": 1
+        },
+        {
+          "product_id": "B07R7YWQKW",
+          "name": "Armáf Täg Hïm Colognė For Men 3.4 oz Eau De Toilette Spray",
+          "category": "perfume",
+          "price": 24.84,
+          "description": "Tag Him is an eau de toilette for men from our extensive fragrance selections. It is a warm masculine fragrance that has spicy notes with woody undertones. There is a hint of fresh citruses and mint in the aroma. The spice and wood make this fragrance rich and warm, while citruses lend a coolness to balance out the aroma. Top Notes: Pink Pepper, Lemon, Grapefruit, Bergamot Middle Notes: Mint, Ginger, Nutmeg Base Notes: Tobacco, Leather, Vetiver",
+          "rel": 0
+        },
+        {
+          "product_id": "B074TVGC4W",
+          "name": "Avon Today - Tomorrow - Always - Eau de Perfume Mini Trio Collection Set 4ml 0.14 oz each",
+          "category": "perfume",
+          "price": 22.0,
+          "description": "Avon Today - Tomorrow - Always - Eau de Perfume Mini Trio Collection Set 4ml 0.14 oz each (Minor wear on Box)",
+          "rel": 0
+        },
+        {
+          "product_id": "B07QNGTSYY",
+          "name": "SERGE LUTENS PARFUMS La Fille De Berlin, Mini.03 oz",
+          "category": "perfume",
+          "price": 9.9,
+          "description": "SERGE LUTENS PARFUMS La Fille De Berlin, Mini.03 oz",
+          "rel": 2
+        },
+        {
+          "product_id": "B079ZG8SB4",
+          "name": "Panier des Sens Eau de Toilette - Made in France (Jasmine)",
+          "category": "perfume",
+          "price": 36.0,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B09C1RMC6Y",
+          "name": "Zara NIGHT POUR HOMME II NIGHT POUR HOMME III EDP 100 ML (3.4 FL. OZ) MEN'S LIMITED EDITION FRAGRANCE",
+          "category": "perfume",
+          "price": 62.62,
+          "description": "ZARA NIGHT POUR HOMME II + ZARA NIGHT POUR HOMME III EDP 100 ML (3.4 FL. OZ). EAU DE PARFUM DUO SET. THE SCENT REVEALS NOTES OF BERGAMOT, LAVENDER AND CEDAR (I) + CARDAMOM, IRIS AND AMBER (II).",
+          "rel": 0
+        },
+        {
+          "product_id": "B07SJCPZ3D",
+          "name": "Jafra Adorisse Night Eau de Parfum The NIght Perfum For Womens",
+          "category": "perfume",
+          "price": 19.99,
+          "description": "The night begins with your arrival in this intoxicating scent made for the night. Spellbinding notes of Bergamot captivate his senses while the whisper of Neroli and the addictive haze of creamy white chocolate have them hanging on your every word. Linger to the dawn in the beautifully bold Adorisse Night. Eau de Parfum. | 1.7 fl. oz.",
+          "rel": 0
+        },
+        {
+          "product_id": "B07FRC49R4",
+          "name": "Estee Lauder Youth-Dew Rich Luxuries 2 Pcs Gift set (Perfume & Body satinee)",
+          "category": "perfume",
+          "price": 65.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B09P6TC59D",
+          "name": "Bath & Body Works - Canyon – Men’s Collection -2- pc Bundle - Cologne - 3.4 fl oz and Mini Cologne - 0.5 fl oz. 2021",
+          "category": "perfume",
+          "price": 56.71,
+          "description": "Bath & Body Works - Canyon – Men’s Collection -2- pc Bundle - Cologne - 3.4 fl oz and Mini Cologne - 0.5 fl oz. 2021",
+          "rel": 0
+        },
+        {
+          "product_id": "B07YL4L81W",
+          "name": "TIFFANY & LOVE by Tiffany, EAU DE PARFUM SPRAY 1.7 OZ",
+          "category": "perfume",
+          "price": 87.14,
+          "description": "Tiffany & Love Eau de Parfum for Her is a woody floral fragrance, modern as well as feminine. Both pay tribute to modern love and share a common key element: the glaucous sequoia . This vibrant woody aroma unifies the two fragrances, in homage to the various ways in which love unites two people.",
+          "rel": 1
+        },
+        {
+          "product_id": "B00733ZHNW",
+          "name": "Kenzo Amour Eau De Parfum Spray for Women, 3.4 Ounce",
+          "category": "perfume",
+          "price": 49.99,
+          "description": "Eau de parfum spray 3.4 oz (fuchsia edition) (unboxed) design house: kenzo year introduced: 2006 fragrance notes: blossom, rice, frangipani, rice, vanilla, white tea, cherry blossom, thanaka wood, frankincense recommended use: casual",
+          "rel": 0
+        },
+        {
+          "product_id": "B07X1TK3VS",
+          "name": "VIROCHEMISTRY Pheromones For Women (Elixir) - Elegant, Ultra Strength Organic Fragrance Body Perfume (1 Fl. Oz)",
+          "category": "perfume",
+          "price": 29.8,
+          "description": "The Most Amazingly Effective and Fantastic Smelling Women Pheromone Perfume with Human Pheromones Available Anywhere, Hands Down. “Elixir” – A Uniquely Blended Scent with Hints of Green Mandarin, Water Jasmine, Fiery Ginger Lily, Salted Vanilla, Sandalwood, Cashmere, and Ambergris. ViroChemistry Pheromone Perfume for Women utilizes a formula proven in our Los Angeles based laboratory to not only have an enticing scent but was also designed to specifically target a Man's attraction receptors with",
+          "rel": 0
+        },
+        {
+          "product_id": "B00NA4K3E6",
+          "name": "Shay & Blue Miniatures 5x10ml Fragrances",
+          "category": "perfume",
+          "price": 48.0,
+          "description": "",
+          "rel": 2
+        },
+        {
+          "product_id": "B07F4F9K8J",
+          "name": "Yves Rocher Comme une Evidence Eau de Parfum - Travel Size 15 ml./0.5 fl. oz. Spray.",
+          "category": "perfume",
+          "price": 24.99,
+          "description": "Yves Rocher Comme une Evidence Eau de Parfum - Travel Size 15 ml./0.5 fl. oz. Spray. There are times when everything is clear and simple, when everything around you exudes harmony and amplitude… These moments have their fragrance: Comme une Evidence… Clear, harmonious, essential and profound, it enfolds you in utter well-being. It all begins with the tender green emotion of slightly crumpled violet leaves. Then, rose, jasmine and wild lily of the valley blossom easily into the soft caress of an",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BV1KNVV4",
+          "name": "N°5 Eau De Parfum Spray for Women, 3.4 Ounce/100ml",
+          "category": "perfume",
+          "price": 99.0,
+          "description": "product Since its creation in 1921, N°5 has exuded the very essence of femininity. The abstract, mysterious scent—alive with countless subtle facets—radiates an extravagant floral richness. In 1986, Jacques Polge reinterpreted his predecessor Ernest Beaux’s composition to create a fuller, more voluminous version of the now and forever fragrance: the Eau de Parfum. composition With its unprecedented use of aldehydes and layers of complexity, N°5 was the world’s first abstract fragrance. The Eau d",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "fashion-08",
+      "category": "fashion",
+      "hook": "Người mới: Váy hoa nhí cho buổi dạo phố.",
+      "scenes": [
+        "Phối đồ rối, không ra chất.",
+        "Váy hoa nhí và sandals, gọn gàng."
+      ],
+      "voiceover": "Một món đúng, cả set sáng. Bắt đầu từ cái nhỏ nhất.",
+      "candidates": [
+        {
+          "product_id": "B019ED4856",
+          "name": "Carter's Girl French Terry Skirt; Grey; 18 Months",
+          "category": "fashion",
+          "price": 9.88,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B075LLJQZY",
+          "name": "Gypsy Jewels 4 Row Layered Bib Bubble Statement Silver Tone Necklace & Earrings Set",
+          "category": "fashion",
+          "price": 21.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0867FF3TT",
+          "name": "Maison Margiela Replica Springtime In A Park Eau de Toilette Sample Spray 0.04oz",
+          "category": "perfume",
+          "price": 7.5,
+          "description": "This perfume smells so pretty and feminine! The lily notes give it a beautiful floral hint and it's not too sweet. Definitely a great every day perfume.",
+          "rel": 0
+        },
+        {
+          "product_id": "B00NA4K3E6",
+          "name": "Shay & Blue Miniatures 5x10ml Fragrances",
+          "category": "perfume",
+          "price": 48.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B00GYYSGGQ",
+          "name": "Twister M & F Western Girls Sancho Straw Cowboy Hat Pink Medium",
+          "category": "fashion",
+          "price": 30.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0B6FJZXTS",
+          "name": "42 PCS Candy-colored Baby Hair Clips Rainbow Flower Fruit Dessert Patterns Barrettes Cute Toddler Hairpin Hair Accessories for Girls Women Teenager (style 1)",
+          "category": "cosmetics",
+          "price": 8.99,
+          "description": "42 PCS Candy-colored Baby Hair Clips Rainbow Flower Fruit Dessert Patterns Barrettes Cute Toddler Hairpin Hair Accessories for Girls Women Teenager",
+          "rel": 0
+        },
+        {
+          "product_id": "B01HE180YU",
+          "name": "Gymnastic Leotard Sparkle Majestic leotard for girls by Look-It Activewear (Child X-Large (size 12-14)",
+          "category": "fashion",
+          "price": 61.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0039YD7FY",
+          "name": "Fun Express - Pastel Pink Paper Bags for Party - Party Supplies - Bags - Paper Treat Bags - Party - 12 Pieces",
+          "category": "health",
+          "price": 3.77,
+          "description": "Pastel Pink Gift Bags. These 10\" paper bags are perfect for a variety of uses. Create goody bags in colors that coordinate with your event. Use these pastel pink gift bags to create favors for a Valentine's Day party or a wedding reception.",
+          "rel": 0
+        },
+        {
+          "product_id": "B0C15CW8PK",
+          "name": "evzosrz Linen Pants for Women Wide Leg Pant Summer Casual High Waisted Palazzo Baggy Beach Lounge Trousers with Pockets",
+          "category": "fashion",
+          "price": 5.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B08XQ8PS2J",
+          "name": "8x8ft Pink Rose Flower Theme Photography Backdrops 3D Pink Floral Newborn Kids Wedding Bridal Shower Photo Background Mother's Day Anniversary Ceremony Couple Photo Props Cake Table Banner",
+          "category": "tech",
+          "price": 38.9,
+          "description": "Details 1. The item color as the picture shown. 2. Made of vinyl cloth. Which is lightweight, thin, easy to carry, durable and wrinkle . 3. May have some creases, but it can be removed. 4. Cannot be washed. 5. Can be folded, easy to place. 6. Non-reflective. 7. The package just have one piece of backdrop. How to remove wrinkles (1)Hang naturally for a few days, no problem. (2) Heat it with a steam iron on the back of item, if necessary, please iron the back surface with steam iron but not dry ir",
+          "rel": 0
+        },
+        {
+          "product_id": "B01D99TYSM",
+          "name": "Women's Blue Floral Dance Skirt (Pet/Sm)",
+          "category": "fashion",
+          "price": 16.7,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B015WXZSZ6",
+          "name": "Bandolino Women's BERTA Platform Pump",
+          "category": "fashion",
+          "price": 59.95,
+          "description": "A modest platform heightens this go-to dress pump For the latest in fashion and function, check out the Bandolino line of footwear. With its perfect pairing of quality and style, Bandolino serves your desire for fashion with versatility. This brand embraces a modern design aesthetic that features built-in function and wearability, while delivering a fashion-forward product that is infused with style and color, all at an affordable price.",
+          "rel": 0
+        },
+        {
+          "product_id": "B09MBKKT8M",
+          "name": "CAROLINA HERRERA GOOD GIRL 3 PCS MINI SET: GOOD GIRL 0.24 OZ EAU DE PARFUM + GOOD GIRL SUPREME 0.24 OZ EAU DE PARFUM + GOOD GIRL LEGERE 0.24 OZ EAU DE PARFUM (INDIVIDUALLY BOXED)",
+          "category": "perfume",
+          "price": 89.95,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BTV92SQP",
+          "name": "XIOLKI Ricky Bobby Jumpsuit Set Talladega Nights Clothing suitable for Adults and Children",
+          "category": "fashion",
+          "price": 65.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B097K5HRRM",
+          "name": "FantasyDay All-in-one Holiday Make up Gift Set | Makeup Kit for Women Full Kit Essential Starter Bundle Include Eyeshadow Palette Lipstick Blush Foundation Concealer Face Powder Mascara Lipgloss Brush",
+          "category": "cosmetics",
+          "price": 27.99,
+          "description": "FantasyDay Pro Makeup Gift Set will surprise you with countless combinations of colours and high quality products, from eyeshadow, highlighters, nail polish, professional brushes and even manicure tools! Whether beginner or already a makeup expert, this vanity case is an excellent choice for home use, salons or for making sure you look impeccable during your travels and vacations! Features: Individual container for each color. Suitable for a variety of skin tones; Convenient to use, more easily",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "fashion-09",
+      "category": "fashion",
+      "hook": "Quà tặng: Váy hoa nhí cho buổi dạo phố.",
+      "scenes": [
+        "Phối đồ rối, không ra chất.",
+        "Váy hoa nhí và sandals, gọn gàng."
+      ],
+      "voiceover": "Một món đúng, cả set sáng. Gói lại là thành món quà tinh tế.",
+      "candidates": [
+        {
+          "product_id": "B00NA4K3E6",
+          "name": "Shay & Blue Miniatures 5x10ml Fragrances",
+          "category": "perfume",
+          "price": 48.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07FRC49R4",
+          "name": "Estee Lauder Youth-Dew Rich Luxuries 2 Pcs Gift set (Perfume & Body satinee)",
+          "category": "perfume",
+          "price": 65.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0039YD7FY",
+          "name": "Fun Express - Pastel Pink Paper Bags for Party - Party Supplies - Bags - Paper Treat Bags - Party - 12 Pieces",
+          "category": "health",
+          "price": 3.77,
+          "description": "Pastel Pink Gift Bags. These 10\" paper bags are perfect for a variety of uses. Create goody bags in colors that coordinate with your event. Use these pastel pink gift bags to create favors for a Valentine's Day party or a wedding reception.",
+          "rel": 0
+        },
+        {
+          "product_id": "B00B3L3HPU",
+          "name": "Allmygold Long Stem Dipped 24K Gold Trim Genuine Green Rose in Gold Gift Box",
+          "category": "fashion",
+          "price": 99.0,
+          "description": "These beautiful real roses are hand-picked then treated through a very delicate electro-form process to protect and preserve their natural beauty. Each one is then individually dipped in 24k gold. Packaged in a lovely gift box, these unique, natural flowers create a gift that will be treasured for years to come. Create a colorful rose bouquet for Mom with the birthstone colors for every child and grandchild. Perfect gift for anniversaries, birthdays, weddings, graduations, housewarming, etc.",
+          "rel": 0
+        },
+        {
+          "product_id": "B097K5HRRM",
+          "name": "FantasyDay All-in-one Holiday Make up Gift Set | Makeup Kit for Women Full Kit Essential Starter Bundle Include Eyeshadow Palette Lipstick Blush Foundation Concealer Face Powder Mascara Lipgloss Brush",
+          "category": "cosmetics",
+          "price": 27.99,
+          "description": "FantasyDay Pro Makeup Gift Set will surprise you with countless combinations of colours and high quality products, from eyeshadow, highlighters, nail polish, professional brushes and even manicure tools! Whether beginner or already a makeup expert, this vanity case is an excellent choice for home use, salons or for making sure you look impeccable during your travels and vacations! Features: Individual container for each color. Suitable for a variety of skin tones; Convenient to use, more easily",
+          "rel": 0
+        },
+        {
+          "product_id": "B0867FF3TT",
+          "name": "Maison Margiela Replica Springtime In A Park Eau de Toilette Sample Spray 0.04oz",
+          "category": "perfume",
+          "price": 7.5,
+          "description": "This perfume smells so pretty and feminine! The lily notes give it a beautiful floral hint and it's not too sweet. Definitely a great every day perfume.",
+          "rel": 0
+        },
+        {
+          "product_id": "B09MBKKT8M",
+          "name": "CAROLINA HERRERA GOOD GIRL 3 PCS MINI SET: GOOD GIRL 0.24 OZ EAU DE PARFUM + GOOD GIRL SUPREME 0.24 OZ EAU DE PARFUM + GOOD GIRL LEGERE 0.24 OZ EAU DE PARFUM (INDIVIDUALLY BOXED)",
+          "category": "perfume",
+          "price": 89.95,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B095JLTN3X",
+          "name": "BLEOUK A Court of Thorns and Roses Inspired Keychain Velaris Gift ACOMAF Night Court Gift",
+          "category": "fashion",
+          "price": 13.89,
+          "description": "We pay great attentions to the shopping experiences from the customers.Your satisfaction will be a great motivation for us.If you have any problem with the product,pleas contact us at first time.We will do our best to solve any problems and provide you with the best customer services IEAL GIFT CHOICE: This set is a great gift idea for any couple of any age. great gift for friends,lover or family on Christmas Day, Birthday, Valentines Day, Anniversary, Mothers Day,father's Day or even a gift for",
+          "rel": 0
+        },
+        {
+          "product_id": "B00DYUL7OQ",
+          "name": "Gift Mate 21089-4 4-Piece Drawstring Gift Bags, Large, Diamond Green",
+          "category": "health",
+          "price": 8.55,
+          "description": "Gift Mate is an innovative gift wrap solution, that requires no tape-no ribbon and no scissors. Made from 2-ply specialist plastic film, these drawstring gift bags are stronger than paper gift bags with brighter colors, do not permanently wrinkle and are certified food safe. Holographic green finish with a diamond design. The pleated bottom allows the bag to stand up on its own for easy loading. Simply pull the inserted ribbon drawstrings tight and tie in a bow for the perfect presentation. Bonu",
+          "rel": 0
+        },
+        {
+          "product_id": "B019ED4856",
+          "name": "Carter's Girl French Terry Skirt; Grey; 18 Months",
+          "category": "fashion",
+          "price": 9.88,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BTV92SQP",
+          "name": "XIOLKI Ricky Bobby Jumpsuit Set Talladega Nights Clothing suitable for Adults and Children",
+          "category": "fashion",
+          "price": 65.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B075LLJQZY",
+          "name": "Gypsy Jewels 4 Row Layered Bib Bubble Statement Silver Tone Necklace & Earrings Set",
+          "category": "fashion",
+          "price": 21.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B01BZ0ELIU",
+          "name": "12pcs Mickey and Minnie Inspired Headband Ears Birthday Party Favors",
+          "category": "fashion",
+          "price": 16.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07S9H1G9W",
+          "name": "Hallmark Large Paper Gift Bag for Mothers Day, Birthdays, Weddings, Bridal Showers (Pink)",
+          "category": "health",
+          "price": 5.46,
+          "description": "Featuring a simple hot pink design, large gift bag is a fun way to wrap presents for your wife, husband, girlfriend, boyfriend, or a friend or family member. Crowd-pleasing design makes this large gift bag appropriate for a number of celebrations, from Valentine's Day to weddings, anniversaries, birthdays, and more, and the roomy bag is perfect for wrapping a variety of common gift items. The Hallmark brand is widely recognized as the very best for greeting cards, gift wrap, and more. For more t",
+          "rel": 0
+        },
+        {
+          "product_id": "B07RJM1TD3",
+          "name": "Sansam 50pcs Grey Drawstrings Velvet Bags for Jewelry, Gift, Wedding Favors, Candy Bags, Party Favors,4.0x4.8''",
+          "category": "health",
+          "price": 15.15,
+          "description": "",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "fashion-10",
+      "category": "fashion",
+      "hook": "Tiết kiệm: Váy hoa nhí cho buổi dạo phố.",
+      "scenes": [
+        "Phối đồ rối, không ra chất.",
+        "Váy hoa nhí và sandals, gọn gàng."
+      ],
+      "voiceover": "Một món đúng, cả set sáng. Chọn bản vừa túi tiền, vẫn đủ chất.",
+      "candidates": [
+        {
+          "product_id": "B075LLJQZY",
+          "name": "Gypsy Jewels 4 Row Layered Bib Bubble Statement Silver Tone Necklace & Earrings Set",
+          "category": "fashion",
+          "price": 21.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B09MBKKT8M",
+          "name": "CAROLINA HERRERA GOOD GIRL 3 PCS MINI SET: GOOD GIRL 0.24 OZ EAU DE PARFUM + GOOD GIRL SUPREME 0.24 OZ EAU DE PARFUM + GOOD GIRL LEGERE 0.24 OZ EAU DE PARFUM (INDIVIDUALLY BOXED)",
+          "category": "perfume",
+          "price": 89.95,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0B6FJZXTS",
+          "name": "42 PCS Candy-colored Baby Hair Clips Rainbow Flower Fruit Dessert Patterns Barrettes Cute Toddler Hairpin Hair Accessories for Girls Women Teenager (style 1)",
+          "category": "cosmetics",
+          "price": 8.99,
+          "description": "42 PCS Candy-colored Baby Hair Clips Rainbow Flower Fruit Dessert Patterns Barrettes Cute Toddler Hairpin Hair Accessories for Girls Women Teenager",
+          "rel": 0
+        },
+        {
+          "product_id": "B019ED4856",
+          "name": "Carter's Girl French Terry Skirt; Grey; 18 Months",
+          "category": "fashion",
+          "price": 9.88,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0B8R3BVHF",
+          "name": "Bozanly Women's Fashion Long Sleeve Button Down Wool Blend Plaid Shacket Jacket Dress with Belt",
+          "category": "fashion",
+          "price": 19.99,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B0039YD7FY",
+          "name": "Fun Express - Pastel Pink Paper Bags for Party - Party Supplies - Bags - Paper Treat Bags - Party - 12 Pieces",
+          "category": "health",
+          "price": 3.77,
+          "description": "Pastel Pink Gift Bags. These 10\" paper bags are perfect for a variety of uses. Create goody bags in colors that coordinate with your event. Use these pastel pink gift bags to create favors for a Valentine's Day party or a wedding reception.",
+          "rel": 0
+        },
+        {
+          "product_id": "B00NA4K3E6",
+          "name": "Shay & Blue Miniatures 5x10ml Fragrances",
+          "category": "perfume",
+          "price": 48.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B097K5HRRM",
+          "name": "FantasyDay All-in-one Holiday Make up Gift Set | Makeup Kit for Women Full Kit Essential Starter Bundle Include Eyeshadow Palette Lipstick Blush Foundation Concealer Face Powder Mascara Lipgloss Brush",
+          "category": "cosmetics",
+          "price": 27.99,
+          "description": "FantasyDay Pro Makeup Gift Set will surprise you with countless combinations of colours and high quality products, from eyeshadow, highlighters, nail polish, professional brushes and even manicure tools! Whether beginner or already a makeup expert, this vanity case is an excellent choice for home use, salons or for making sure you look impeccable during your travels and vacations! Features: Individual container for each color. Suitable for a variety of skin tones; Convenient to use, more easily",
+          "rel": 0
+        },
+        {
+          "product_id": "B01D99TYSM",
+          "name": "Women's Blue Floral Dance Skirt (Pet/Sm)",
+          "category": "fashion",
+          "price": 16.7,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B0BTV92SQP",
+          "name": "XIOLKI Ricky Bobby Jumpsuit Set Talladega Nights Clothing suitable for Adults and Children",
+          "category": "fashion",
+          "price": 65.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0867FF3TT",
+          "name": "Maison Margiela Replica Springtime In A Park Eau de Toilette Sample Spray 0.04oz",
+          "category": "perfume",
+          "price": 7.5,
+          "description": "This perfume smells so pretty and feminine! The lily notes give it a beautiful floral hint and it's not too sweet. Definitely a great every day perfume.",
+          "rel": 0
+        },
+        {
+          "product_id": "B07YBG8JCW",
+          "name": "Goodthreads Women's Heritage Fleece Basic Jogger Pant",
+          "category": "fashion",
+          "price": 27.92,
+          "description": "An Amazon Brand - This casual jogger features elasticized waistband with drawstring, pockets, and rib cuff. The perfect pant for all of your adventures From our hand-selected fabrics to our wide range of fits, you can rely on Goodthreads to be effortless, stylish, and crafted with care.",
+          "rel": 0
+        },
+        {
+          "product_id": "B00GYYSGGQ",
+          "name": "Twister M & F Western Girls Sancho Straw Cowboy Hat Pink Medium",
+          "category": "fashion",
+          "price": 30.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B015WXZSZ6",
+          "name": "Bandolino Women's BERTA Platform Pump",
+          "category": "fashion",
+          "price": 59.95,
+          "description": "A modest platform heightens this go-to dress pump For the latest in fashion and function, check out the Bandolino line of footwear. With its perfect pairing of quality and style, Bandolino serves your desire for fashion with versatility. This brand embraces a modern design aesthetic that features built-in function and wearability, while delivering a fashion-forward product that is infused with style and color, all at an affordable price.",
+          "rel": 0
+        },
+        {
+          "product_id": "B0C15CW8PK",
+          "name": "evzosrz Linen Pants for Women Wide Leg Pant Summer Casual High Waisted Palazzo Baggy Beach Lounge Trousers with Pockets",
+          "category": "fashion",
+          "price": 5.99,
+          "description": "",
+          "rel": 0
+        }
+      ]
+    },
+    {
+      "script_id": "fashion-11",
+      "category": "fashion",
+      "hook": "Người mới: Túi tote canvas đựng cả thế giới.",
+      "scenes": [
+        "Túi nhỏ không đựng nổi laptop.",
+        "Tote canvas đựng laptop và sổ."
+      ],
+      "voiceover": "Đựng được nhiều, vẫn gọn. Bắt đầu từ cái nhỏ nhất.",
+      "candidates": [
+        {
+          "product_id": "B0BYBG1PPD",
+          "name": "Gateway 15.6\" FHD Ultra Slim Budget Notebook, Intel Pentium Processor(4-Core, up to 3.1 GHz), 4GB RAM, 128GB Storage, Precision Touchpad, HDMI, Type-C Windows 10S, Microsoft 365 1 Year, Charcoal Black",
+          "category": "tech",
+          "price": 189.99,
+          "description": "Processor: Intel® Pentium® Silver N5030 Processor (1.10GHz, Up to 3.10GHz, 4M Cache) Display: 15.6” LCD IPS Display, (1920 x 1080) Operating system: Windows 10 Home 64-bit English in S mode Video Card: Intel UHD Graphics 605 Memory: 4 GB DDR4 RAM Hard drive Size: 128GB eMMC Wireless: Wi-Fi5 (802.11ac) for speeds up to 3x faster than 802.11n Ports: HDMI Output x 1, USB Type-C x 1, USB 3.0 x 2 Battery: Up to 8.5 hours of battery life Dimensions: 14.8” x 9.6” x 0.8” Inches Weight: 4.2lbs Color: Bla",
+          "rel": 0
+        },
+        {
+          "product_id": "B00NA4K3E6",
+          "name": "Shay & Blue Miniatures 5x10ml Fragrances",
+          "category": "perfume",
+          "price": 48.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0BXKWKH5Z",
+          "name": "Kinmac 360° Protective Waterproof Laptop Case Bag Sleeve with Handle for MacBook Pro 16, and 15 inch-15.6 inch Laptop (Banana Leaf)",
+          "category": "tech",
+          "price": 21.38,
+          "description": "",
+          "rel": 1
+        },
+        {
+          "product_id": "B0BRMQBJR3",
+          "name": "Fumete 8 Pcs Silver Storage Bags Anti Tarnish Storage Bags 6\" x 6\" 9\" x 12\" 15\" x 15\" Zippered Silver Protector Bags for Silverware Jewelry Keeper Silverplate Flatware Resistant Tarnish",
+          "category": "fashion",
+          "price": 18.59,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B01E7UJB3K",
+          "name": "Sea Bags Recycled Sail Cloth Octopus Wristlet Zip Top Wristlet Clutch Zippered Wallet with Strap",
+          "category": "fashion",
+          "price": 40.0,
+          "description": "This dramatic wristlet features an artful illustration of one of the most mysterious creatures of the sea. Our octopus is printed with ink as dark as his own; on sails that have known the sea. Wear the comfy cord around your wrist, or use the pouch as a clutch or change purse. Printed on recycled sails.",
+          "rel": 0
+        },
+        {
+          "product_id": "B078HGGX7N",
+          "name": "MICHAEL Michael Kors Large East/West Crossbody Optic White Multi One Size",
+          "category": "fashion",
+          "price": 178.0,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07RJM1TD3",
+          "name": "Sansam 50pcs Grey Drawstrings Velvet Bags for Jewelry, Gift, Wedding Favors, Candy Bags, Party Favors,4.0x4.8''",
+          "category": "health",
+          "price": 15.15,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B07DYJR44S",
+          "name": "13-15.6 Inch Laptop Sleeve Case Women Men Shoulder Bag Briefcase Messenger Bag Portable Handbag",
+          "category": "tech",
+          "price": 14.88,
+          "description": "15-15.6 Inch Laptop Computer Case Cover Sleeve Shoulder Strap Bag Internal Dimensions: 15.94 x 11.81 x 1.2 inch (40.5 mm x 300 mm x 30 mm). Compatible With: Acer: Acer Aspire E 15 E5-575 , E5-575G / Acer Aspire E 15,Aspire 5 / Acer Predator Helios 300 / Acer Nitro 5 / Acer Flagship CB3-532 / Acer Chromebook 15 CB5-571 , C910 , CB3-531,Acer Swift 3 Laptop 15.6 \" , 2018 Newest Acer 15.6” ,Acer Aspire VX 15 Gaming Laptop,Acer 15.6\" Chromebook and etc. ASUS: ASUS ZenBook Pro UX501VW 15.6\" / ASUS K50",
+          "rel": 1
+        },
+        {
+          "product_id": "B0B6NBRXSM",
+          "name": "AWEELON 12Pcs Christmas Tote Bags Large Christmas Gift Bags with Handles Multifunctional Non-Woven Christmas Bags for Holiday Xmas Event Party,6 Design",
+          "category": "health",
+          "price": 14.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B0722JDG4Q",
+          "name": "Makeup Bag,Leather Double Layer Large Makeup Organizer Bag,Travel Accessories Dorm Room Essentials Toiletry Bag for Women,Travel Essentials Cosmetic Bag Makeup Case,Mothers Day Gifts Graduation Gifts",
+          "category": "cosmetics",
+          "price": 15.99,
+          "description": "",
+          "rel": 0
+        },
+        {
+          "product_id": "B00DYUL7OQ",
+          "name": "Gift Mate 21089-4 4-Piece Drawstring Gift Bags, Large, Diamond Green",
+          "category": "health",
+          "price": 8.55,
+          "description": "Gift Mate is an innovative gift wrap solution, that requires no tape-no ribbon and no scissors. Made from 2-ply specialist plastic film, these drawstring gift bags are stronger than paper gift bags with brighter colors, do not permanently wrinkle and are certified food safe. Holographic green finish with a diamond design. The pleated bottom allows the bag to stand up on its own for easy loading. Simply pull the inserted ribbon drawstrings tight and tie in a bow for the perfect presentation. Bonu",
+          "rel": 0
+        },
+        {
+          "product_id": "B09WV945TZ",
+          "name": "LOVEVOOK Laptop Backpack for Women Work Travel Backpack College Backpack Purse Business Commuter Computer Bag Teacher Doctor Nurse Bags, 15.6 Inch, Blue-black",
+          "category": "tech",
+          "price": 39.98,
+          "description": "",
+          "rel": 1
+        }
+      ]
+    }
+  ]
+}

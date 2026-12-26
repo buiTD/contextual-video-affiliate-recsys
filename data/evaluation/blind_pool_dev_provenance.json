@@ -1,0 +1,1738 @@
+{
+  "split": "dev",
+  "depth": 10,
+  "seed": 42,
+  "arms": [
+    "raw_global",
+    "ctx_global",
+    "soft_hybrid",
+    "soft_hybrid_mmr"
+  ],
+  "n_scripts": 24,
+  "total_pairs": 355,
+  "pool_sizes": {
+    "min": 10,
+    "median": 15.5,
+    "max": 19
+  },
+  "provenance": {
+    "book-09": {
+      "0435088432": [
+        "raw_global"
+      ],
+      "0780274164": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "0805005277": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "1505581125": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "158355128X": [
+        "raw_global"
+      ],
+      "1916260101": [
+        "soft_hybrid_mmr"
+      ],
+      "1929145667": [
+        "raw_global"
+      ],
+      "B00DYUL7OQ": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid"
+      ],
+      "B00WX2CO6G": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07FRC49R4": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07S9H1G9W": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B097K5HRRM": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B09MBKKT8M": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B9BJFTKX": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ]
+    },
+    "book-10": {
+      "0500016550": [
+        "soft_hybrid"
+      ],
+      "0780274164": [
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "0805005277": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "1505581125": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "1929145667": [
+        "raw_global"
+      ],
+      "8477110190": [
+        "soft_hybrid_mmr"
+      ],
+      "B0039YD7FY": [
+        "raw_global"
+      ],
+      "B00DYUL7OQ": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B00WX2CO6G": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01IUMPGOE": [
+        "raw_global"
+      ],
+      "B07FRC49R4": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07RJM1TD3": [
+        "ctx_global"
+      ],
+      "B07S9H1G9W": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07YL4L81W": [
+        "raw_global"
+      ],
+      "B095JLTN3X": [
+        "raw_global"
+      ],
+      "B097K5HRRM": [
+        "ctx_global"
+      ],
+      "B0992WQFPQ": [
+        "raw_global"
+      ],
+      "B09MBKKT8M": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B9BJFTKX": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ]
+    },
+    "book-11": {
+      "0435088432": [
+        "raw_global"
+      ],
+      "0500016550": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "0531253090": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "0780274164": [
+        "soft_hybrid_mmr"
+      ],
+      "0805005277": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "1505581125": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "158355128X": [
+        "raw_global"
+      ],
+      "1916260101": [
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "1929145667": [
+        "raw_global"
+      ],
+      "1933390352": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B007BFRM26": [
+        "ctx_global"
+      ],
+      "B00WX2CO6G": [
+        "ctx_global",
+        "raw_global"
+      ],
+      "B07S9H1G9W": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B098JWSP78": [
+        "soft_hybrid"
+      ],
+      "B09MBKKT8M": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B9BJFTKX": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BBFXMB3K": [
+        "raw_global"
+      ]
+    },
+    "book-12": {
+      "0130840963": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "0316185361": [
+        "raw_global"
+      ],
+      "0435088432": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "0435088688": [
+        "raw_global"
+      ],
+      "0544301358": [
+        "soft_hybrid_mmr"
+      ],
+      "0758209290": [
+        "raw_global"
+      ],
+      "0780274164": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "0990617211": [
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "1575661810": [
+        "raw_global"
+      ],
+      "1680450263": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "172028881X": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "1929145667": [
+        "raw_global"
+      ],
+      "1981138609": [
+        "soft_hybrid"
+      ],
+      "B000VMGAD8": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B097K5HRRM": [
+        "ctx_global",
+        "soft_hybrid_mmr"
+      ],
+      "B09WV945TZ": [
+        "ctx_global"
+      ],
+      "B09X983942": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BW2GGCNZ": [
+        "raw_global"
+      ],
+      "B0BYBG1PPD": [
+        "ctx_global",
+        "soft_hybrid"
+      ]
+    },
+    "tech-09": {
+      "B00IELVYK2": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07C4YHF4L": [
+        "soft_hybrid"
+      ],
+      "B07CRKJRT2": [
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07DQH92GR": [
+        "raw_global"
+      ],
+      "B07L4ZDPD4": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07MVKYVVL": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07PMHPYT4": [
+        "raw_global"
+      ],
+      "B07SJJ7JD4": [
+        "ctx_global"
+      ],
+      "B087RNKQ7J": [
+        "ctx_global",
+        "soft_hybrid_mmr"
+      ],
+      "B08K8SVMNJ": [
+        "ctx_global",
+        "raw_global"
+      ],
+      "B094C5ZN1M": [
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B09H2JQD48": [
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B09X983942": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B31Z29G3": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0C3VGYD86": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid_mmr"
+      ],
+      "B0C4L5Y711": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid"
+      ]
+    },
+    "tech-10": {
+      "B00DYUL7OQ": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B00IELVYK2": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B00PISPUWW": [
+        "ctx_global",
+        "soft_hybrid_mmr"
+      ],
+      "B076CXR8WV": [
+        "raw_global"
+      ],
+      "B07CRKJRT2": [
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07L4ZDPD4": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07Y6K1PRB": [
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B087RNKQ7J": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B08K8SVMNJ": [
+        "ctx_global",
+        "raw_global"
+      ],
+      "B094C5ZN1M": [
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B095JLTN3X": [
+        "ctx_global",
+        "raw_global"
+      ],
+      "B09H2JQD48": [
+        "soft_hybrid"
+      ],
+      "B09X59S8VT": [
+        "ctx_global",
+        "raw_global"
+      ],
+      "B09X983942": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B31Z29G3": [
+        "raw_global"
+      ],
+      "B0C4L5Y711": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ]
+    },
+    "tech-11": {
+      "B00IELVYK2": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07C4YHF4L": [
+        "soft_hybrid_mmr"
+      ],
+      "B07CRKJRT2": [
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07L4ZDPD4": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B087RNKQ7J": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B089LYRV2J": [
+        "raw_global"
+      ],
+      "B08K8SVMNJ": [
+        "raw_global"
+      ],
+      "B094C5ZN1M": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B09H2JQD48": [
+        "soft_hybrid"
+      ],
+      "B09WHMND5W": [
+        "ctx_global",
+        "raw_global"
+      ],
+      "B09X983942": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B31Z29G3": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BYBG1PPD": [
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0C3VGYD86": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0C4L5Y711": [
+        "ctx_global"
+      ],
+      "B0C4V9Y9VB": [
+        "ctx_global",
+        "raw_global"
+      ]
+    },
+    "tech-12": {
+      "B00BGFTSGU": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01KQNJCNG": [
+        "ctx_global"
+      ],
+      "B07848ZT9T": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07QF5117Q": [
+        "raw_global"
+      ],
+      "B07SM135LS": [
+        "soft_hybrid_mmr"
+      ],
+      "B07VJXK7BV": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07XXVYW65": [
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B08DP1YZP8": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B08JCZ3K4C": [
+        "raw_global"
+      ],
+      "B08XQ8PS2J": [
+        "ctx_global",
+        "soft_hybrid"
+      ],
+      "B093N94GPG": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B09WHMND5W": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid_mmr"
+      ],
+      "B09X983942": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B6MZ6PFK": [
+        "raw_global"
+      ],
+      "B0BGMJX4RN": [
+        "soft_hybrid"
+      ],
+      "B0BMXFDSKM": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ]
+    },
+    "cosmetics-08": {
+      "B002NZVONW": [
+        "raw_global"
+      ],
+      "B01IA99GSO": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01KQNJCNG": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01N0YBUU2": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B06XK1TWD3": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B071F78NNF": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07SGYM9X4": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B098VDJWFT": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B09NXPFFQN": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B6QWCZ4P": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BQX3NNX8": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ]
+    },
+    "cosmetics-09": {
+      "B000J42LRW": [
+        "raw_global"
+      ],
+      "B002NZVONW": [
+        "raw_global"
+      ],
+      "B00DK7FX4S": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01IA99GSO": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01N0YBUU2": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B06XK1TWD3": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B071F78NNF": [
+        "raw_global"
+      ],
+      "B07FRC49R4": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07MR3PWVL": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B097K5HRRM": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B098VDJWFT": [
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B09MBKKT8M": [
+        "ctx_global"
+      ],
+      "B09NXPFFQN": [
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B354J9G5": [
+        "ctx_global"
+      ],
+      "B0B6QWCZ4P": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BQX3NNX8": [
+        "raw_global"
+      ]
+    },
+    "cosmetics-10": {
+      "B002NZVONW": [
+        "raw_global"
+      ],
+      "B00A991ESO": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B00DK7FX4S": [
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01IA99GSO": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01KQNJCNG": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01N0YBUU2": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B06XK1TWD3": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B071F78NNF": [
+        "ctx_global",
+        "raw_global"
+      ],
+      "B07MR3PWVL": [
+        "raw_global"
+      ],
+      "B098VDJWFT": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B09NXPFFQN": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B6QWCZ4P": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BQX3NNX8": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0C52PWCV2": [
+        "raw_global"
+      ]
+    },
+    "cosmetics-11": {
+      "B002NZVONW": [
+        "raw_global"
+      ],
+      "B00DK7FX4S": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B00N4LMZZK": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01IA99GSO": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01KQNJCNG": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B06XK1TWD3": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B071F78NNF": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07SGYM9X4": [
+        "raw_global"
+      ],
+      "B08VLX2VZ2": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B097K5HRRM": [
+        "raw_global"
+      ],
+      "B09NXPFFQN": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B6QWCZ4P": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BQX3NNX8": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ]
+    },
+    "health-08": {
+      "B002IRZKIK": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0030JCRNQ": [
+        "raw_global"
+      ],
+      "B00840399W": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01LYS06EF": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01N7C1HZS": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B078SH13CY": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B09XVMNX68": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B1236V1Q": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BR2P19BK": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BXGS2BZY": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0C4V9Y9VB": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ]
+    },
+    "health-09": {
+      "B002IRZKIK": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid"
+      ],
+      "B00840399W": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B00WX2CO6G": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01N7C1HZS": [
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B078SH13CY": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0831T9Q4P": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B097K5HRRM": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B09MBKKT8M": [
+        "ctx_global"
+      ],
+      "B09XVMNX68": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BR2P19BK": [
+        "raw_global",
+        "soft_hybrid_mmr"
+      ],
+      "B0BXGS2BZY": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0C4V9Y9VB": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ]
+    },
+    "health-10": {
+      "B002IRZKIK": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0030JCRNQ": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B00840399W": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01LYS06EF": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01N7C1HZS": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B078SH13CY": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B09XVMNX68": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BR2P19BK": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BXGS2BZY": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0C4V9Y9VB": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ]
+    },
+    "health-11": {
+      "B00IELVYK2": [
+        "soft_hybrid_mmr"
+      ],
+      "B00VMGV2DK": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01N7I77HK": [
+        "raw_global"
+      ],
+      "B07L4ZDPD4": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B08K8SVMNJ": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B08LWYTPNB": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B08PFYDC1J": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid"
+      ],
+      "B099NGSNYC": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B1236V1Q": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BVMLJTFS": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BZ2KJ9JY": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0C4L5Y711": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ]
+    },
+    "perfume-08": {
+      "B00NA4K3E6": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B00XYMCRA2": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01BNHLX3G": [
+        "raw_global"
+      ],
+      "B01G9SEDAE": [
+        "ctx_global",
+        "soft_hybrid"
+      ],
+      "B01JXQFEDO": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B072N95X6P": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07FRC49R4": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07R7YWQKW": [
+        "raw_global"
+      ],
+      "B07SJCPZ3D": [
+        "raw_global"
+      ],
+      "B07X1TK3VS": [
+        "raw_global"
+      ],
+      "B086H1VGC9": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B08K97DCYR": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B08M5JJ1G4": [
+        "soft_hybrid_mmr"
+      ],
+      "B09C1RMC6Y": [
+        "raw_global"
+      ],
+      "B09FWCYD43": [
+        "raw_global"
+      ],
+      "B09MBKKT8M": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B354J9G5": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ]
+    },
+    "perfume-09": {
+      "B00NA4K3E6": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B00XYMCRA2": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01BNHLX3G": [
+        "raw_global"
+      ],
+      "B01FTE3EWC": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid"
+      ],
+      "B01LF8FVQS": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B072N95X6P": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07F8JLNZW": [
+        "soft_hybrid_mmr"
+      ],
+      "B07FRC49R4": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07R7YWQKW": [
+        "raw_global"
+      ],
+      "B07SJCPZ3D": [
+        "raw_global"
+      ],
+      "B07X1TK3VS": [
+        "raw_global"
+      ],
+      "B07YL4L81W": [
+        "raw_global"
+      ],
+      "B08K97DCYR": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B08M5JJ1G4": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B09MBKKT8M": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B354J9G5": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ]
+    },
+    "perfume-10": {
+      "B00NA4K3E6": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B00XYMCRA2": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01BNHLX3G": [
+        "raw_global"
+      ],
+      "B01FTE3EWC": [
+        "raw_global"
+      ],
+      "B01JXQFEDO": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01M6DODFW": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B072N95X6P": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07CH3JRGR": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07FRC49R4": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07SJCPZ3D": [
+        "raw_global"
+      ],
+      "B07X1TK3VS": [
+        "raw_global"
+      ],
+      "B086H1VGC9": [
+        "ctx_global",
+        "soft_hybrid"
+      ],
+      "B08K97DCYR": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B09C1RMC6Y": [
+        "raw_global"
+      ],
+      "B09FWCYD43": [
+        "raw_global"
+      ],
+      "B09MBKKT8M": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B09P6TC59D": [
+        "soft_hybrid_mmr"
+      ]
+    },
+    "perfume-11": {
+      "B00733ZHNW": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B00NA4K3E6": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01LF8FVQS": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B074TVGC4W": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B079ZG8SB4": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07F4F9K8J": [
+        "raw_global"
+      ],
+      "B07FRC49R4": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07QNGTSYY": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07R7YWQKW": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07SJCPZ3D": [
+        "raw_global"
+      ],
+      "B07X1TK3VS": [
+        "raw_global"
+      ],
+      "B07YL4L81W": [
+        "raw_global"
+      ],
+      "B09C1RMC6Y": [
+        "raw_global"
+      ],
+      "B09MBKKT8M": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B09P6TC59D": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BV1KNVV4": [
+        "raw_global"
+      ]
+    },
+    "fashion-08": {
+      "B0039YD7FY": [
+        "raw_global"
+      ],
+      "B00GYYSGGQ": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B00NA4K3E6": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B015WXZSZ6": [
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B019ED4856": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01D99TYSM": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01HE180YU": [
+        "soft_hybrid_mmr"
+      ],
+      "B075LLJQZY": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0867FF3TT": [
+        "raw_global"
+      ],
+      "B08XQ8PS2J": [
+        "raw_global"
+      ],
+      "B097K5HRRM": [
+        "ctx_global",
+        "raw_global"
+      ],
+      "B09MBKKT8M": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid"
+      ],
+      "B0B6FJZXTS": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BTV92SQP": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0C15CW8PK": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ]
+    },
+    "fashion-09": {
+      "B0039YD7FY": [
+        "raw_global"
+      ],
+      "B00B3L3HPU": [
+        "raw_global"
+      ],
+      "B00DYUL7OQ": [
+        "ctx_global",
+        "raw_global"
+      ],
+      "B00NA4K3E6": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B019ED4856": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01BZ0ELIU": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B075LLJQZY": [
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07FRC49R4": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07RJM1TD3": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07S9H1G9W": [
+        "ctx_global",
+        "raw_global"
+      ],
+      "B0867FF3TT": [
+        "raw_global"
+      ],
+      "B095JLTN3X": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B097K5HRRM": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B09MBKKT8M": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BTV92SQP": [
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ]
+    },
+    "fashion-10": {
+      "B0039YD7FY": [
+        "raw_global"
+      ],
+      "B00GYYSGGQ": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B00NA4K3E6": [
+        "ctx_global",
+        "raw_global"
+      ],
+      "B015WXZSZ6": [
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B019ED4856": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01D99TYSM": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B075LLJQZY": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07YBG8JCW": [
+        "raw_global"
+      ],
+      "B0867FF3TT": [
+        "raw_global"
+      ],
+      "B097K5HRRM": [
+        "raw_global"
+      ],
+      "B09MBKKT8M": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B6FJZXTS": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B8R3BVHF": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BTV92SQP": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0C15CW8PK": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ]
+    },
+    "fashion-11": {
+      "B00DYUL7OQ": [
+        "ctx_global",
+        "raw_global"
+      ],
+      "B00NA4K3E6": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B01E7UJB3K": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0722JDG4Q": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B078HGGX7N": [
+        "ctx_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07DYJR44S": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B07RJM1TD3": [
+        "raw_global"
+      ],
+      "B09WV945TZ": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0B6NBRXSM": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BRMQBJR3": [
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BXKWKH5Z": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ],
+      "B0BYBG1PPD": [
+        "ctx_global",
+        "raw_global",
+        "soft_hybrid",
+        "soft_hybrid_mmr"
+      ]
+    }
+  }
+}
